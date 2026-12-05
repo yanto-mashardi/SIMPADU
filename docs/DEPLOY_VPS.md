@@ -119,3 +119,14 @@ NEXT_TELEMETRY_DISABLED=1 node node_modules/next/dist/bin/next build --webpack
 Build standalone dan API diuji pada lingkungan pengembangan. Instalasi Docker, DNS, sertifikat serta konektivitas pada VPS tujuan harus diverifikasi saat penerapan; tidak ada perubahan VPS/domain yang dilakukan melalui push kode ini.
 
 Referensi teknis: [Next.js self-hosting](https://nextjs.org/docs/app/guides/self-hosting), [Node.js SQLite](https://nodejs.org/api/sqlite.html), [Caddy basic_auth](https://caddyserver.com/docs/caddyfile/directives/basic_auth), dan [reverse_proxy](https://caddyserver.com/docs/caddyfile/directives/reverse_proxy).
+
+
+## Pembaruan login dan dasbor peran
+
+Rute `/login` menampilkan identitas dan peran yang terdaftar. `/dashboard` membuka ruang kerja aktual secara langsung. Mode contoh tersedia pada `/demo`. Dosen dan Kalab melihat tugas akun masing-masing; Kaprodi menelaah prodi; Kajur melihat ringkasan dua prodi dan pengaturan akun.
+
+Di Sites, autentikasi menggunakan ChatGPT dan email admin utama ditetapkan melalui secret `SIMPADU_ADMIN_EMAIL`. Pengunjung terautentikasi yang belum terdaftar tidak memperoleh akses data institusi. Aktivasi admin dibatasi ke email yang dikonfigurasi.
+
+Distribusi VPS masih memakai gateway Basic Auth yang dikonfigurasi pada Caddyfile. Konfigurasi bawaan gateway menyediakan satu identitas admin. Login beberapa pelaksana pada VPS memerlukan penyedia identitas/gateway per pengguna yang mengirim identitas tervalidasi; menambahkan anggota di aplikasi belum membuat kata sandi gateway. Tombol keluar pada distribusi ini tidak menghapus kredensial Basic Auth yang disimpan browser.
+
+Sebelum sinkronisasi GitHub, versi ini dibangun dan diterbitkan pada Sites. Pengujian lintas peran menggunakan simulasi data dummy dan pengujian API; uji masuk beberapa akun nyata perlu akses situs bagi akun terkait.

@@ -10,12 +10,14 @@ const DB={prepare(sql){let args=[];return {bind(...a){args=a;return this},async 
 function evaluate(path,loader){const source=ts.transpileModule(readFileSync(path,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;const exports={};new Function('exports','require',source)(exports,loader);return exports;}
 const instrument=evaluate('lib/instrument.ts',require);
 let currentUser=null;
-const api=evaluate('app/api/workspace/route.ts',name=>name==='cloudflare:workers'?{env:{DB}}:name.includes('chatgpt-auth')?{getChatGPTUser:async()=>currentUser}:name.includes('instrument')?instrument:require(name));
+const api=evaluate('app/api/workspace/route.ts',name=>name==='cloudflare:workers'?{env:{DB,SIMPADU_ADMIN_EMAIL:'owner-test@example.invalid'}}:name.includes('chatgpt-auth')?{getChatGPTUser:async()=>currentUser}:name.includes('instrument')?instrument:require(name));
 const origin='https://local-test.invalid';
 async function call(email,body){currentUser=email?{userId:'test-'+email,email,displayName:email}:null;const request=new Request(origin+'/api/workspace',{method:body?'POST':'GET',headers:{'Content-Type':'application/json',Origin:origin},...(body?{body:JSON.stringify(body)}:{})});const r=body?await api.POST(request):await api.GET();return {status:r.status,data:await r.json()};}
 assert.equal((await call(null)).status,401);
 assert.equal((await call(null,{action:'initialize'})).status,401);
 const owner='owner-test@example.invalid',lecturer='lecturer-test@example.invalid',head='head-test@example.invalid',lab='lab-test@example.invalid';
+assert.equal((await call('outsider@example.invalid',{action:'initialize'})).status,403);
+assert.equal(database.prepare('SELECT COUNT(*) AS n FROM members').get().n,0);
 assert.equal((await call(owner,{action:'initialize'})).status,200);
 for(const [email,role] of [[lecturer,'Dosen'],[head,'Kaprodi'],[lab,'Kalab']])assert.equal((await call(owner,{action:'member',name:role,email,role,scope:'D3 Nautika'})).status,200);
 assert.equal((await call(lecturer,{action:'member',name:'forbidden',email:'new@example.invalid',role:'Kajur',scope:'UPPS'})).status,403);

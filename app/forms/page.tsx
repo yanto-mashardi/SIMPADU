@@ -1,2 +1,3 @@
-import Portal from '../portal';
-export default function Forms(){return <Portal initialPage="Formulir pelaksana"/>;}
+import WorkspacePage from '../workspace-page';
+export const dynamic='force-dynamic';
+export default function Page(){return <WorkspacePage page="Formulir pelaksana"/>;}

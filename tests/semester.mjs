@@ -13,7 +13,7 @@ const requirements=evaluate('lib/indicator-requirements.ts',n=>n.includes('templ
 const work=evaluate('lib/semester.ts',n=>n.includes('indicator-requirements')?requirements:n.includes('accreditation')?acc:n.includes('evidence-templates')?templates:require(n));
 const general=evaluate('lib/general-roles.ts',require);
 const instrument=evaluate('lib/instrument.ts',require);let user=null;
-const loader=n=>n==='cloudflare:workers'?{env:{DB}}:n.includes('chatgpt-auth')?{getChatGPTUser:async()=>user}:n.includes('general-roles')?general:n.includes('/semester')?work:n.includes('instrument')?instrument:require(n);
+const loader=n=>n==='cloudflare:workers'?{env:{DB,SIMPADU_ADMIN_EMAIL:'kajur@test.invalid'}}:n.includes('chatgpt-auth')?{getChatGPTUser:async()=>user}:n.includes('general-roles')?general:n.includes('/semester')?work:n.includes('instrument')?instrument:require(n);
 const api=evaluate('app/api/semester/route.ts',loader),base=evaluate('app/api/workspace/route.ts',loader),origin='https://semester-test.invalid';
 async function request(email,b,route=api){user=email?{email,userId:email,displayName:email}:null;const req=new Request(origin+'/api/semester',{method:b?'POST':'GET',headers:{Origin:origin,'Content-Type':'application/json'},...(b?{body:JSON.stringify(b)}:{})});const r=b?await route.POST(req):await route.GET();return {status:r.status,data:await r.json()};}
 const admin='kajur@test.invalid',head='kaprodi@test.invalid',dosen='dosen@test.invalid',lab='kalab@test.invalid',kpn='kpn@test.invalid';

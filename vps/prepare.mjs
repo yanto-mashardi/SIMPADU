@@ -2,7 +2,7 @@ import {mkdirSync,cpSync,readFileSync,writeFileSync,existsSync} from 'node:fs';
 import {resolve,relative,dirname,join} from 'node:path';
 const root=resolve(import.meta.dirname,'..'),out=resolve(root,'.vps-build');mkdirSync(out,{recursive:true});
 for(const name of ['app','components','hooks','lib','db','drizzle','public','vps','vendor','package.json','package-lock.json','.npmrc','postcss.config.mjs','cloudflare-env.d.ts'])cpSync(join(root,name),join(out,name),{recursive:true});
-for(const name of ['app/api/workspace/route.ts','app/api/accreditation/route.ts','app/api/semester/route.ts','db/index.ts']){
+for(const name of ['app/api/workspace/route.ts','app/api/accreditation/route.ts','app/api/semester/route.ts','db/index.ts','lib/workspace-session.ts']){
  const target=join(out,name);let importPath=relative(dirname(target),join(out,'vps/runtime.mjs')).replaceAll('\\','/');if(!importPath.startsWith('.'))importPath='./'+importPath;
  const text=readFileSync(target,'utf8').replaceAll('new URL(req.url).origin','new URL(process.env.SIMPADU_PUBLIC_ORIGIN||req.url).origin').replace(/from\s*(['"])cloudflare:workers\1/g,`from '${importPath}'`);if(text.includes('cloudflare:workers'))throw Error('Unconverted Cloudflare import: '+name);writeFileSync(target,text);
 }

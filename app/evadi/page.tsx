@@ -1,2 +1,3 @@
-import Portal from '../portal';
-export default function Evadi(){return <Portal initialPage="Evadi semester"/>;}
+import WorkspacePage from '../workspace-page';
+export const dynamic='force-dynamic';
+export default function Page(){return <WorkspacePage page="Evadi semester"/>;}
