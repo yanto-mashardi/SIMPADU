@@ -1,0 +1,137 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-NAUTIKA-MITRA",
+  "title": "DUMMY - Portofolio kerja sama dan manfaat - D3 Nautika",
+  "type": "MITRA",
+  "scope": "D3 Nautika",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "MITRA-S1": "DATA DUMMY - D3 Nautika. Register contoh berisi 5 kerja sama aktif: 1 internasional, 3 nasional, 1 wilayah. Setiap kerja sama memiliki nomor fiktif, periode, tujuan dan bidang tridharma.",
+    "MITRA-S2": "DATA DUMMY - D3 Nautika. Pelaksanaan contoh: 2 kuliah industri, 1 riset bersama dan 1 PkM keselamatan. Manfaat: akses simulator, masukan kompetensi serta penguatan kinerja dosen dan mahasiswa.",
+    "MITRA-S3": "DATA DUMMY - D3 Nautika. Empat dari 20 MK kompetensi melibatkan praktisi. Dasar contoh: surat tugas DUMMY-PRAKTISI/2026, pengalaman industri dan rekap 32 jam mengajar.",
+    "MITRA-S4": "DATA DUMMY - D3 Nautika. Adopsi contoh: 2 produk DTPS dan 2 karya mahasiswa berupa prosedur inspeksi dan aplikasi logbook. Mitra fiktif menandatangani berita acara uji/pemakaian Mei 2026.",
+    "MITRA-S5": "DATA DUMMY - D3 Nautika. Survei 5 mitra contoh menghasilkan rerata 3,4/4; target 3,5. Kaprodi menindaklanjuti ketepatan jadwal kegiatan dan menilai ulang Oktober 2026."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-MITRA D3 Nautika",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_MITRA.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [
+    {
+      "sectionId": "MITRA-S3",
+      "key": "mk_praktisi",
+      "value": 4,
+      "unit": "MK",
+      "denominator": 20
+    },
+    {
+      "sectionId": "MITRA-S4",
+      "key": "adopsi_dtps",
+      "value": 2,
+      "unit": "produk"
+    },
+    {
+      "sectionId": "MITRA-S4",
+      "key": "adopsi_mahasiswa",
+      "value": 2,
+      "unit": "karya"
+    }
+  ],
+  "links": [
+    {
+      "indicatorId": "6",
+      "prodi": "D3 Nautika",
+      "types": [
+        "MITRA"
+      ],
+      "locator": "MITRA-S1, MITRA-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 6; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "7",
+      "prodi": "D3 Nautika",
+      "types": [
+        "MITRA"
+      ],
+      "locator": "MITRA-S2, MITRA-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 7; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "27",
+      "prodi": "D3 Nautika",
+      "types": [
+        "MITRA"
+      ],
+      "locator": "MITRA-S3, MITRA-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 27; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "34",
+      "prodi": "D3 Nautika",
+      "types": [
+        "MITRA"
+      ],
+      "locator": "MITRA-S4, MITRA-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 34; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "41",
+      "prodi": "D3 Nautika",
+      "types": [
+        "MITRA"
+      ],
+      "locator": "MITRA-S4, MITRA-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 41; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "MITRA-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.MITRA-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_MITRA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "MITRA-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.MITRA-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_MITRA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "MITRA-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.MITRA-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_MITRA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "MITRA-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.MITRA-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_MITRA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "MITRA-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.MITRA-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_MITRA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kaprodi-0@contoh.invalid",
+  "authors": [
+    "kaprodi-0@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

@@ -1,0 +1,123 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-NAUTIKA-TRACER",
+  "title": "DUMMY - Tracer study dan data karier - D3 Nautika",
+  "type": "TRACER",
+  "scope": "D3 Nautika",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "TRACER-S1": "DATA DUMMY - D3 Nautika. Tracer fiktif dikoordinasikan tingkat PT, dilakukan tahunan. Sasaran lulusan TS-2 sampai TS-1: 50 orang, respons valid 30 (60%). Kuesioner mencakup pertanyaan inti dan pertanyaan kompetensi.",
+    "TRACER-S2": "DATA DUMMY - D3 Nautika. Jumlah waktu tunggu 90 bulan dari 30 responden contoh menghasilkan rerata 3 bulan. Kode lulusan, tanggal lulus/kerja pertama dan kasus bekerja sebelum lulus dipisah dalam register.",
+    "TRACER-S3": "DATA DUMMY - D3 Nautika. Pekerjaan pertama 24 dari 30 responden contoh sesuai bidang (80%). Kategori didasarkan tugas pekerjaan dan kompetensi, dengan bukti jawaban kuesioner fiktif.",
+    "TRACER-S4": "DATA DUMMY - D3 Nautika. Tempat kerja contoh: 3 internasional, 18 nasional/berizin dan 9 wilayah/lokal. Setiap kategori memiliki dasar klasifikasi serta jumlah lulusan yang direkonsiliasi.",
+    "TRACER-S5": "DATA DUMMY - D3 Nautika. Respons contoh 60% memenuhi target internal 60%; waktu tunggu 3 bulan perlu pemantauan. Hasil dibahas pada FGD untuk meningkatkan latihan komunikasi dan layanan karier."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-TRACER D3 Nautika",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_TRACER.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [
+    {
+      "sectionId": "TRACER-S2",
+      "key": "waktu_tunggu",
+      "value": 90,
+      "unit": "bulan",
+      "denominator": 30
+    },
+    {
+      "sectionId": "TRACER-S3",
+      "key": "sesuai_bidang",
+      "value": 24,
+      "unit": "responden",
+      "denominator": 30
+    }
+  ],
+  "links": [
+    {
+      "indicatorId": "44",
+      "prodi": "D3 Nautika",
+      "types": [
+        "TRACER"
+      ],
+      "locator": "TRACER-S1, TRACER-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 44; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "45",
+      "prodi": "D3 Nautika",
+      "types": [
+        "TRACER"
+      ],
+      "locator": "TRACER-S1, TRACER-S2, TRACER-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 45; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "46",
+      "prodi": "D3 Nautika",
+      "types": [
+        "TRACER"
+      ],
+      "locator": "TRACER-S1, TRACER-S3, TRACER-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 46; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "47",
+      "prodi": "D3 Nautika",
+      "types": [
+        "TRACER"
+      ],
+      "locator": "TRACER-S1, TRACER-S4, TRACER-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 47; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "TRACER-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.TRACER-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_TRACER.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "TRACER-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.TRACER-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_TRACER.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "TRACER-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.TRACER-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_TRACER.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "TRACER-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.TRACER-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_TRACER.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "TRACER-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.TRACER-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_TRACER.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kaprodi-0@contoh.invalid",
+  "authors": [
+    "kaprodi-0@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

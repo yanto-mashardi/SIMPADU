@@ -1,0 +1,99 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-NAUTIKA-ORG",
+  "title": "DUMMY - Struktur organisasi dan penugasan - D3 Nautika",
+  "type": "ORG",
+  "scope": "D3 Nautika",
+  "kind": "Berlaku",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "ORG-S1": "DATA DUMMY - D3 Nautika. Struktur contoh mengacu SK DUMMY-ORG/2025; tersedia bagan UPPS, prodi, laboratorium dan unit mutu. Masa berlaku sampai 2029.",
+    "ORG-S2": "DATA DUMMY - D3 Nautika. Kajur mengoordinasikan sumber daya; Kaprodi mengelola kurikulum dan capaian; Dosen melaksanakan tridharma; Kalab mengelola kesiapan sarana serta K3L. Seluruh penetapan bersifat contoh.",
+    "ORG-S3": "DATA DUMMY - D3 Nautika. Pelaksanaan contoh: 6 rapat koordinasi, register keputusan, pengendalian anggaran dan pembaruan data. Keputusan ditelusuri melalui penanggung jawab dan tenggat.",
+    "ORG-S4": "DATA DUMMY - D3 Nautika. Kepemimpinan contoh mengalokasikan 2 sesi koordinasi mitra dan 3 kegiatan pengembangan staf. Pemantauan layanan menggunakan log permintaan dan penyelesaian.",
+    "ORG-S5": "DATA DUMMY - D3 Nautika. Unit mutu contoh memiliki surat tugas dan auditor berbeda dari pelaksana. Hasil AMI dibahas dalam RTM; 2 temuan administratif memerlukan tindakan lanjutan."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-ORG D3 Nautika",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_ORG.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "4",
+      "prodi": "D3 Nautika",
+      "types": [
+        "ORG"
+      ],
+      "locator": "ORG-S1, ORG-S2, ORG-S3, ORG-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 4; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "49",
+      "prodi": "D3 Nautika",
+      "types": [
+        "ORG"
+      ],
+      "locator": "ORG-S1, ORG-S2, ORG-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 49; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "5",
+      "prodi": "D3 Nautika",
+      "types": [
+        "ORG"
+      ],
+      "locator": "ORG-S2, ORG-S3, ORG-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 5; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "ORG-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.ORG-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_ORG.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "ORG-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.ORG-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_ORG.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "ORG-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.ORG-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_ORG.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "ORG-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.ORG-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_ORG.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "ORG-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.ORG-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_ORG.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kajur@contoh.invalid",
+  "authors": [
+    "kajur@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "penelaah-upps@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

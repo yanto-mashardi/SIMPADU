@@ -1,0 +1,117 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-KPN-DANA",
+  "title": "DUMMY - Anggaran dan realisasi tridharma - D3 KPN",
+  "type": "DANA",
+  "scope": "D3 KPN",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "DANA-S1": "DATA DUMMY - D3 KPN. Register anggaran contoh memisahkan dana pendidikan, penelitian dan PkM; sumber internal dan mitra. Nilai bersifat simulasi dan bukan data keuangan institusi.",
+    "DANA-S2": "DATA DUMMY - D3 KPN. Contoh realisasi operasional: 2024 Rp1,92 miliar/128 mahasiswa; 2025 Rp2,04 miliar/136; Januari-Juni 2026 Rp1,08 miliar/144. Tahun berjalan belum merupakan realisasi setahun.",
+    "DANA-S3": "DATA DUMMY - D3 KPN. Contoh dana penelitian: 2024 Rp80 juta; 2025 Rp100 juta; Januari-Juni 2026 Rp120 juta. PkM masing-masing Rp40 juta, Rp50 juta, Rp60 juta. Populasi DTPS 8; kontrak diberi kode unik.",
+    "DANA-S4": "DATA DUMMY - D3 KPN. Contoh pengendalian meliputi rekonsiliasi kontrak, buku kas, pemeriksaan otorisasi dan audit. Dua selisih klasifikasi belanja dicatat dan diperbaiki melalui jurnal koreksi contoh.",
+    "DANA-S5": "DATA DUMMY - D3 KPN. Rencana contoh mengalokasikan Rp50 juta untuk kalibrasi dan pelatihan; Kajur memastikan kecukupan sumber daya. Realisasi program dipantau bulanan sampai Desember 2026."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-DANA D3 KPN",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_DANA.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "8",
+      "prodi": "D3 KPN",
+      "types": [
+        "DANA"
+      ],
+      "locator": "DANA-S1, DANA-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 8; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "9",
+      "prodi": "D3 KPN",
+      "types": [
+        "DANA"
+      ],
+      "locator": "DANA-S2",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 9; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "10",
+      "prodi": "D3 KPN",
+      "types": [
+        "DANA"
+      ],
+      "locator": "DANA-S3",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 10; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "11",
+      "prodi": "D3 KPN",
+      "types": [
+        "DANA"
+      ],
+      "locator": "DANA-S3",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 11; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "56",
+      "prodi": "D3 KPN",
+      "types": [
+        "DANA"
+      ],
+      "locator": "DANA-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 56; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "DANA-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.DANA-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_DANA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "DANA-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.DANA-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_DANA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "DANA-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.DANA-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_DANA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "DANA-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.DANA-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_DANA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "DANA-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.DANA-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_DANA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kajur@contoh.invalid",
+  "authors": [
+    "kajur@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "penelaah-upps@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

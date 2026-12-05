@@ -1,0 +1,144 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-KPN-RTM",
+  "title": "DUMMY - Rapat tinjauan manajemen - D3 KPN",
+  "type": "RTM",
+  "scope": "D3 KPN",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "RTM-S1": "DATA DUMMY - D3 KPN. RTM contoh 25 Juni 2026 diikuti Kajur, Kaprodi, Kalab dan unit mutu. Masukan: CPL, AMI, kepuasan layanan, anggaran dan kesiapan laboratorium.",
+    "RTM-S2": "DATA DUMMY - D3 KPN. Capaian contoh: CPL 78% dari target 75%; respons tracer 60%; kepuasan mahasiswa 78% dari target 80%. Hasil dipilah per prodi dan periode.",
+    "RTM-S3": "DATA DUMMY - D3 KPN. Realisasi pendidikan contoh Rp2,16 miliar; dana penelitian Rp120 juta; PkM Rp60 juta. Kebutuhan laboratorium diprioritaskan pada kalibrasi dan perangkat keselamatan.",
+    "RTM-S4": "DATA DUMMY - D3 KPN. Akar masalah contoh: jadwal kalibrasi bertabrakan dengan praktik dan umpan balik layanan terlambat. Keputusan: kalender terpadu serta batas respons layanan 3 hari kerja.",
+    "RTM-S5": "DATA DUMMY - D3 KPN. Kalab menyelesaikan kalender kalibrasi 30 September; Kaprodi menutup tindak lanjut survei 31 Oktober; Kajur memantau setiap bulan. Status awal: sedang dilaksanakan."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-RTM D3 KPN",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_RTM.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "3",
+      "prodi": "D3 KPN",
+      "types": [
+        "RTM"
+      ],
+      "locator": "RTM-S1, RTM-S2",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 3; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "4",
+      "prodi": "D3 KPN",
+      "types": [
+        "RTM"
+      ],
+      "locator": "RTM-S1, RTM-S3",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 4; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "5",
+      "prodi": "D3 KPN",
+      "types": [
+        "RTM"
+      ],
+      "locator": "RTM-S1, RTM-S3",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 5; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "51",
+      "prodi": "D3 KPN",
+      "types": [
+        "RTM"
+      ],
+      "locator": "RTM-S1, RTM-S4, RTM-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 51; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "50",
+      "prodi": "D3 KPN",
+      "types": [
+        "RTM"
+      ],
+      "locator": "RTM-S2, RTM-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 50; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "52",
+      "prodi": "D3 KPN",
+      "types": [
+        "RTM"
+      ],
+      "locator": "RTM-S2, RTM-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 52; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "8",
+      "prodi": "D3 KPN",
+      "types": [
+        "RTM"
+      ],
+      "locator": "RTM-S3",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 8; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "56",
+      "prodi": "D3 KPN",
+      "types": [
+        "RTM"
+      ],
+      "locator": "RTM-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 56; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "RTM-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RTM-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_RTM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RTM-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RTM-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_RTM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RTM-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RTM-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_RTM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RTM-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RTM-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_RTM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RTM-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RTM-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_RTM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kajur@contoh.invalid",
+  "authors": [
+    "kajur@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "penelaah-upps@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

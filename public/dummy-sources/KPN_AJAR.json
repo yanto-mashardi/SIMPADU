@@ -1,0 +1,90 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-KPN-AJAR",
+  "title": "DUMMY - Pelaksanaan pembelajaran dan praktik - D3 KPN",
+  "type": "AJAR",
+  "scope": "D3 KPN",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "AJAR-S1": "DATA DUMMY - D3 KPN. Pelaksanaan contoh MK DUMMY-NAU-101, 24 mahasiswa, 16 pertemuan. Rencana mengacu RPS v1.1 dan jadwal yang ditetapkan Kaprodi.",
+    "AJAR-S2": "DATA DUMMY - D3 KPN. Contoh realisasi: 16 dari 16 pertemuan; 2 pertemuan bergeser dengan persetujuan. Metode: studi kasus, simulasi, diskusi dan demonstrasi prosedur.",
+    "AJAR-S3": "DATA DUMMY - D3 KPN. Praktik contoh meliputi 6 skenario di laboratorium; daftar hadir dan log alat tersedia. Setiap kelompok menjalankan prosedur keselamatan sebelum praktik.",
+    "AJAR-S4": "DATA DUMMY - D3 KPN. Penilaian contoh memakai rubrik tugas, praktik dan ujian; 24 nilai individu direkap. Umpan balik diberikan pada kesalahan komunikasi dan urutan tindakan.",
+    "AJAR-S5": "DATA DUMMY - D3 KPN. Monitoring contoh menunjukkan CPMK prosedur 82%, komunikasi 72%. Dosen menambah satu latihan umpan balik; perubahan disiapkan untuk semester berikut."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-AJAR D3 KPN",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_AJAR.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "16",
+      "prodi": "D3 KPN",
+      "types": [
+        "AJAR"
+      ],
+      "locator": "AJAR-S1, AJAR-S2, AJAR-S4, AJAR-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 16; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "18",
+      "prodi": "D3 KPN",
+      "types": [
+        "AJAR"
+      ],
+      "locator": "AJAR-S3",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 18; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "AJAR-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AJAR-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_AJAR.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "AJAR-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AJAR-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_AJAR.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "AJAR-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AJAR-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_AJAR.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "AJAR-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AJAR-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_AJAR.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "AJAR-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AJAR-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_AJAR.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "dosen-1@contoh.invalid",
+  "authors": [
+    "dosen-1@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

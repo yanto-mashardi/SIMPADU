@@ -1,0 +1,1 @@
+ALTER TABLE `mappings` ADD `supports` text DEFAULT '[]' NOT NULL;

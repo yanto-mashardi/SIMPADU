@@ -1,0 +1,154 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-KPN-RISET",
+  "title": "DUMMY - Portofolio penelitian dan luaran - D3 KPN",
+  "type": "RISET",
+  "scope": "D3 KPN",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "RISET-S1": "DATA DUMMY - D3 KPN. Peta jalan contoh 2025-2029 berfokus keselamatan dan layanan maritim. Enam penelitian terkait tema dosen/mahasiswa dan arah pengembangan prodi.",
+    "RISET-S2": "DATA DUMMY - D3 KPN. Register fiktif: 6 proyek unik pada semester, 1 pendanaan luar negeri, 3 dalam negeri, 2 internal. Total dana Rp120 juta; 8 DTPS. Angka semester digunakan untuk simulasi penghitungan internal.",
+    "RISET-S3": "DATA DUMMY - D3 KPN. Luaran contoh: 9 publikasi/presentasi dan 3 luaran KI/produk. Register memisahkan kategori jurnal, prosiding, presentasi serta bentuk KI dengan kode, tanggal dan penulis.",
+    "RISET-S4": "DATA DUMMY - D3 KPN. Dua produk DTPS digunakan mitra fiktif; 4 MK inti mengintegrasikan hasil penelitian/PkM. Berita acara penggunaan dan lokasi integrasi pada RPS dirujuk silang.",
+    "RISET-S5": "DATA DUMMY - D3 KPN. Evaluasi contoh menunjukkan luaran melampaui target 8 publikasi, tetapi dokumentasi dampak perlu diperjelas. Dosen memperbarui register adopsi paling lambat September 2026."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-RISET D3 KPN",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_RISET.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [
+    {
+      "sectionId": "RISET-S2",
+      "key": "proyek_riset",
+      "value": 6,
+      "unit": "proyek"
+    },
+    {
+      "sectionId": "RISET-S3",
+      "key": "luaran_publikasi",
+      "value": 9,
+      "unit": "luaran"
+    },
+    {
+      "sectionId": "RISET-S3",
+      "key": "luaran_ki",
+      "value": 3,
+      "unit": "luaran"
+    }
+  ],
+  "links": [
+    {
+      "indicatorId": "20",
+      "prodi": "D3 KPN",
+      "types": [
+        "RISET"
+      ],
+      "locator": "RISET-S1, RISET-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 20; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "10",
+      "prodi": "D3 KPN",
+      "types": [
+        "RISET"
+      ],
+      "locator": "RISET-S2",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 10; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "30",
+      "prodi": "D3 KPN",
+      "types": [
+        "RISET"
+      ],
+      "locator": "RISET-S2, RISET-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 30; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "32",
+      "prodi": "D3 KPN",
+      "types": [
+        "RISET"
+      ],
+      "locator": "RISET-S3, RISET-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 32; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "33",
+      "prodi": "D3 KPN",
+      "types": [
+        "RISET"
+      ],
+      "locator": "RISET-S3, RISET-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 33; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "17",
+      "prodi": "D3 KPN",
+      "types": [
+        "RISET"
+      ],
+      "locator": "RISET-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 17; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "34",
+      "prodi": "D3 KPN",
+      "types": [
+        "RISET"
+      ],
+      "locator": "RISET-S4, RISET-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 34; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "RISET-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RISET-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_RISET.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RISET-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RISET-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_RISET.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RISET-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RISET-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_RISET.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RISET-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RISET-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_RISET.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RISET-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RISET-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_RISET.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "dosen-1@contoh.invalid",
+  "authors": [
+    "dosen-1@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

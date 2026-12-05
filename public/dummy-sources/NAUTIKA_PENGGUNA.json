@@ -1,0 +1,90 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-NAUTIKA-PENGGUNA",
+  "title": "DUMMY - Survei pengguna lulusan - D3 Nautika",
+  "type": "PENGGUNA",
+  "scope": "D3 Nautika",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "PENGGUNA-S1": "DATA DUMMY - D3 Nautika. Survei fiktif mencakup 10 pengguna lulusan yang menilai 20 lulusan. Kode pengguna U01-U10 dipakai tanpa nama atau kontak pribadi.",
+    "PENGGUNA-S2": "DATA DUMMY - D3 Nautika. Instrumen contoh memakai tujuh aspek: etika, keahlian bidang, bahasa asing, teknologi informasi, komunikasi, kerja sama dan pengembangan diri. Kategori jawaban sangat baik, baik, cukup dan kurang.",
+    "PENGGUNA-S3": "DATA DUMMY - D3 Nautika. Contoh distribusi pada masing-masing aspek: sangat baik 40%, baik 40%, cukup 20%, kurang 0%; rerata tertimbang internal 3,2/4. Data mentah dan jumlah jawaban tersedia pada arsip dummy.",
+    "PENGGUNA-S4": "DATA DUMMY - D3 Nautika. Pengguna fiktif meminta penguatan komunikasi bahasa asing serta pencatatan digital. Kebutuhan dipetakan ke CPL komunikasi dan pemanfaatan teknologi.",
+    "PENGGUNA-S5": "DATA DUMMY - D3 Nautika. Kaprodi menambahkan skenario komunikasi dan logbook digital. Target contoh kepuasan 3,3/4; survei berikut dijadwalkan Juni 2027 dengan instrumen yang ditinjau."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-PENGGUNA D3 Nautika",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PENGGUNA.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "48",
+      "prodi": "D3 Nautika",
+      "types": [
+        "PENGGUNA"
+      ],
+      "locator": "PENGGUNA-S1, PENGGUNA-S2, PENGGUNA-S3, PENGGUNA-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 48; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "13",
+      "prodi": "D3 Nautika",
+      "types": [
+        "PENGGUNA"
+      ],
+      "locator": "PENGGUNA-S4, PENGGUNA-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 13; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "PENGGUNA-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PENGGUNA-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PENGGUNA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "PENGGUNA-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PENGGUNA-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PENGGUNA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "PENGGUNA-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PENGGUNA-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PENGGUNA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "PENGGUNA-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PENGGUNA-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PENGGUNA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "PENGGUNA-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PENGGUNA-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PENGGUNA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kaprodi-0@contoh.invalid",
+  "authors": [
+    "kaprodi-0@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

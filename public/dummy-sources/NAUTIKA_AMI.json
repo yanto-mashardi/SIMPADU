@@ -1,0 +1,90 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-NAUTIKA-AMI",
+  "title": "DUMMY - Audit mutu dan tindakan perbaikan - D3 Nautika",
+  "type": "AMI",
+  "scope": "D3 Nautika",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "AMI-S1": "DATA DUMMY - D3 Nautika. AMI fiktif 15 Juni 2026 berdasarkan surat tugas DUMMY-AMI/2026; auditor dipisahkan dari penanggung jawab proses dan menandatangani pernyataan independensi simulasi.",
+    "AMI-S2": "DATA DUMMY - D3 Nautika. Audit contoh memeriksa 10 sampel kegiatan, 25 formulir dan konsistensi sumber. Metode meliputi telaah dokumen, penelusuran data dan klarifikasi pelaksana.",
+    "AMI-S3": "DATA DUMMY - D3 Nautika. Lima temuan contoh: 2 kekurangan dokumentasi, 2 keterlambatan tindak lanjut dan 1 ketidakkonsistenan istilah. Penyebab diklasifikasikan sebagai jadwal, prosedur dan koordinasi.",
+    "AMI-S4": "DATA DUMMY - D3 Nautika. Tiga dari lima temuan contoh telah ditutup; dua masih berjalan dengan PIC dan tenggat September 2026. Auditor memeriksa bukti perbaikan sebelum penutupan.",
+    "AMI-S5": "DATA DUMMY - D3 Nautika. Hasil contoh disampaikan melalui RTM; standar dokumentasi dan kalender pemantauan diperbarui. Pelaksana menerima ringkasan keputusan serta tugas tindak lanjut."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-AMI D3 Nautika",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_AMI.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "51",
+      "prodi": "D3 Nautika",
+      "types": [
+        "AMI"
+      ],
+      "locator": "AMI-S1, AMI-S2, AMI-S3, AMI-S4, AMI-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 51; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "52",
+      "prodi": "D3 Nautika",
+      "types": [
+        "AMI"
+      ],
+      "locator": "AMI-S3, AMI-S4, AMI-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 52; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "AMI-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AMI-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_AMI.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "AMI-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AMI-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_AMI.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "AMI-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AMI-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_AMI.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "AMI-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AMI-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_AMI.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "AMI-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AMI-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_AMI.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kaprodi-0@contoh.invalid",
+  "authors": [
+    "kaprodi-0@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

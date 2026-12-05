@@ -1,0 +1,97 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-NAUTIKA-AKAD",
+  "title": "DUMMY - Kegiatan akademik dan prestasi - D3 Nautika",
+  "type": "AKAD",
+  "scope": "D3 Nautika",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "AKAD-S1": "DATA DUMMY - D3 Nautika. Program suasana akademik contoh memiliki kebijakan, kalender seminar, diskusi ilmiah dan dukungan ruang. Agenda semester ditetapkan melalui rapat prodi.",
+    "AKAD-S2": "DATA DUMMY - D3 Nautika. Contoh pelaksanaan: 3 seminar, 2 diskusi dan 1 kuliah industri dengan 120 kehadiran kumulatif. Daftar hadir membedakan peserta unik dan jumlah kunjungan.",
+    "AKAD-S3": "DATA DUMMY - D3 Nautika. Prestasi fiktif lima tahun: akademik 1 internasional, 4 nasional, 5 wilayah; nonakademik 1 nasional dan 4 wilayah. Total 15 prestasi; bukti merupakan sertifikat simulasi.",
+    "AKAD-S4": "DATA DUMMY - D3 Nautika. Register contoh memuat kode prestasi unik, kategori, tingkat, tanggal dan hasil juara. Populasi mahasiswa TS 144; partisipasi tanpa prestasi dipisahkan.",
+    "AKAD-S5": "DATA DUMMY - D3 Nautika. Evaluasi contoh menunjukkan keikutsertaan meningkat tetapi kegiatan internasional masih terbatas. Dosen mengusulkan pembinaan presentasi dan pendampingan lomba untuk semester berikut."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-AKAD D3 Nautika",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_AKAD.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [
+    {
+      "sectionId": "AKAD-S3",
+      "key": "prestasi",
+      "value": 15,
+      "unit": "prestasi"
+    }
+  ],
+  "links": [
+    {
+      "indicatorId": "19",
+      "prodi": "D3 Nautika",
+      "types": [
+        "AKAD"
+      ],
+      "locator": "AKAD-S1, AKAD-S2, AKAD-S4, AKAD-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 19; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "40",
+      "prodi": "D3 Nautika",
+      "types": [
+        "AKAD"
+      ],
+      "locator": "AKAD-S3, AKAD-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 40; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "AKAD-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AKAD-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_AKAD.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "AKAD-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AKAD-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_AKAD.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "AKAD-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AKAD-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_AKAD.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "AKAD-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AKAD-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_AKAD.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "AKAD-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.AKAD-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_AKAD.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "dosen-0@contoh.invalid",
+  "authors": [
+    "dosen-0@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

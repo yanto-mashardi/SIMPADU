@@ -1,0 +1,99 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-NAUTIKA-SPMI",
+  "title": "DUMMY - Perangkat SPMI dan indikator kinerja - D3 Nautika",
+  "type": "SPMI",
+  "scope": "D3 Nautika",
+  "kind": "Berlaku",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "SPMI-S1": "DATA DUMMY - D3 Nautika. Unit mutu fiktif ditetapkan melalui SK DUMMY-MUTU/2025. Auditor contoh berbeda dari penyusun kegiatan; jadwal AMI dan RTM ditetapkan tiap semester.",
+    "SPMI-S2": "DATA DUMMY - D3 Nautika. Perangkat contoh meliputi kebijakan, manual PPEPP, standar dan tata cara dokumentasi. Setiap dokumen memiliki kode, versi, tanggal pengesahan dan pemilik proses.",
+    "SPMI-S3": "DATA DUMMY - D3 Nautika. Contoh IKU/IKT: CPL 75%, kepuasan layanan 80%, respons tracer 60%, dua adopsi karya. Definisi, sumber, satuan, jadwal, pembagi dan penanggung jawab ditetapkan pada register.",
+    "SPMI-S4": "DATA DUMMY - D3 Nautika. Contoh siklus: standar ditetapkan, kegiatan dilaksanakan, capaian dievaluasi, temuan dikendalikan, standar ditingkatkan. Bukti pendidikan, riset dan PkM ditautkan pada tiap tahap.",
+    "SPMI-S5": "DATA DUMMY - D3 Nautika. Efektivitas contoh terlihat pada penutupan 3 dari 5 temuan dan revisi rubrik. Dua temuan masih dipantau. Pengakuan eksternal pada contoh ini belum dinyatakan sebagai capaian institusi."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-SPMI D3 Nautika",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_SPMI.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "49",
+      "prodi": "D3 Nautika",
+      "types": [
+        "SPMI"
+      ],
+      "locator": "SPMI-S1, SPMI-S2, SPMI-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 49; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "50",
+      "prodi": "D3 Nautika",
+      "types": [
+        "SPMI"
+      ],
+      "locator": "SPMI-S3, SPMI-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 50; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "51",
+      "prodi": "D3 Nautika",
+      "types": [
+        "SPMI"
+      ],
+      "locator": "SPMI-S4, SPMI-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 51; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "SPMI-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SPMI-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_SPMI.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SPMI-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SPMI-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_SPMI.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SPMI-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SPMI-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_SPMI.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SPMI-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SPMI-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_SPMI.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SPMI-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SPMI-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_SPMI.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kajur@contoh.invalid",
+  "authors": [
+    "kajur@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "penelaah-upps@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

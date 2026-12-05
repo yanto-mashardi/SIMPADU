@@ -1,0 +1,7 @@
+SIMPADU_DOMAIN=mutu.example.org
+SIMPADU_ADMIN_EMAIL=admin@example.org
+SIMPADU_ADMIN_NAME=Administrator SIMPADU
+# Isi 64 karakter hex acak, contoh pembuatannya: openssl rand -hex 32
+SIMPADU_PROXY_SECRET=GANTI_DENGAN_HEX_ACAK_64_KARAKTER
+# Isi hash bcrypt dari caddy hash-password. Gunakan tanda petik tunggal agar $ tetap literal.
+SIMPADU_PASSWORD_HASH='GANTI_DENGAN_HASH_BCRYPT'

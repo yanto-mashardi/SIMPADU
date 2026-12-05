@@ -1,0 +1,90 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-NAUTIKA-RPS",
+  "title": "DUMMY - RPS dan hasil peninjauannya - D3 Nautika",
+  "type": "RPS",
+  "scope": "D3 Nautika",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "RPS-S1": "DATA DUMMY - D3 Nautika. RPS contoh MK Keselamatan Pelayaran, kode DUMMY-NAU-101, semester 2, 3 SKS. Dosen pengampu umum; versi 1.1 ditinjau 20 Mei 2026 dan disetujui Kaprodi contoh.",
+    "RPS-S2": "DATA DUMMY - D3 Nautika. CPL komunikasi dan keselamatan dijabarkan menjadi 3 CPMK dan kemampuan tiap tahap. Rencana memuat topik, metode simulasi, waktu 16 pertemuan, tugas kasus dan 5 referensi contoh.",
+    "RPS-S3": "DATA DUMMY - D3 Nautika. Bobot contoh: tugas 30%, praktik 40%, ujian 30%. Rubrik menetapkan ketepatan prosedur, komunikasi dan keselamatan. Akses mahasiswa melalui arsip contoh; jurnal realisasi mendukung pemeriksaan konsistensi.",
+    "RPS-S4": "DATA DUMMY - D3 Nautika. Hasil riset DUMMY-RIS-01 tentang checklist inspeksi dan PkM DUMMY-PKM-01 tentang keselamatan diintegrasikan pada pertemuan 5 dan 9. Integrasi terkait CPL dan kebutuhan mitra.",
+    "RPS-S5": "DATA DUMMY - D3 Nautika. Reviu contoh menemukan rubrik komunikasi terlalu umum. Versi 1.1 menambahkan indikator observasi; efektivitas diperiksa menggunakan capaian CPMK pada akhir semester."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-RPS D3 Nautika",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_RPS.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "15",
+      "prodi": "D3 Nautika",
+      "types": [
+        "RPS"
+      ],
+      "locator": "RPS-S1, RPS-S2, RPS-S3, RPS-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 15; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "17",
+      "prodi": "D3 Nautika",
+      "types": [
+        "RPS"
+      ],
+      "locator": "RPS-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 17; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "RPS-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RPS-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_RPS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RPS-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RPS-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_RPS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RPS-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RPS-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_RPS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RPS-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RPS-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_RPS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RPS-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RPS-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_RPS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "dosen-0@contoh.invalid",
+  "authors": [
+    "dosen-0@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

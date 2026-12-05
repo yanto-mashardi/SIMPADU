@@ -1,0 +1,14 @@
+{$SIMPADU_DOMAIN} {
+    encode zstd gzip
+    basic_auth {
+        {$SIMPADU_ADMIN_EMAIL} {$SIMPADU_PASSWORD_HASH}
+    }
+    reverse_proxy app:3000 {
+        header_up -Oai-Authenticated-User-Full-Name
+        header_up -Oai-Authenticated-User-Full-Name-Encoding
+        header_up Oai-Authenticated-User-ID {http.auth.user.id}
+        header_up Oai-Authenticated-User-Email {http.auth.user.id}
+        header_up X-Simpadu-Proxy-Key {$SIMPADU_PROXY_SECRET}
+        header_up -Authorization
+    }
+}

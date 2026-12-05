@@ -1,0 +1,81 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-KPN-SOS",
+  "title": "DUMMY - Sosialisasi dan pemahaman VMTS - D3 KPN",
+  "type": "SOS",
+  "scope": "D3 KPN",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "SOS-S1": "DATA DUMMY - D3 KPN. Sosialisasi VMTS contoh pada 10 Februari 2026 mencakup dosen, tenaga kependidikan, mahasiswa dan mitra. Media: orientasi, rapat dan lembar informasi.",
+    "SOS-S2": "DATA DUMMY - D3 KPN. Kuesioner contoh berisi 10 pertanyaan pemahaman; 3 penelaah menilai kejelasan. Populasi 170, respons valid 136. Seluruh angka merupakan dummy.",
+    "SOS-S3": "DATA DUMMY - D3 KPN. Hasil contoh: dosen 90%, tenaga kependidikan 85%, mahasiswa 78%, mitra 80% memahami arah program. Responden tidak menjawab dipisahkan dari jawaban salah.",
+    "SOS-S4": "DATA DUMMY - D3 KPN. Pemahaman agregat contoh 82% terhadap target internal 85%. Kelompok mahasiswa memerlukan penguatan hubungan visi dengan aktivitas pembelajaran.",
+    "SOS-S5": "DATA DUMMY - D3 KPN. Kaprodi menambahkan penjelasan visi pada orientasi dan mengulang survei September 2026. Indikator keberhasilan contoh: pemahaman mahasiswa mencapai 85%."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-SOS D3 KPN",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SOS.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "3",
+      "prodi": "D3 KPN",
+      "types": [
+        "SOS"
+      ],
+      "locator": "SOS-S1, SOS-S2, SOS-S3, SOS-S4, SOS-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 3; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "SOS-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SOS-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SOS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SOS-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SOS-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SOS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SOS-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SOS-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SOS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SOS-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SOS-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SOS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SOS-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SOS-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SOS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kaprodi-1@contoh.invalid",
+  "authors": [
+    "kaprodi-1@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

@@ -1,0 +1,81 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-NAUTIKA-K3L",
+  "title": "DUMMY - Keselamatan dan lingkungan - D3 Nautika",
+  "type": "K3L",
+  "scope": "D3 Nautika",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "K3L-S1": "DATA DUMMY - D3 Nautika. Kebijakan fiktif DUMMY-K3L/2025 menetapkan penanggung jawab, prosedur darurat dan kewajiban briefing. Kajur menetapkan, Kalab melaksanakan pemantauan.",
+    "K3L-S2": "DATA DUMMY - D3 Nautika. Inventaris contoh: 6 APAR, 2 kotak P3K, jalur evakuasi dan papan instruksi. Pemeriksaan Juni 2026 menemukan 1 label APAR perlu pembaruan.",
+    "K3L-S3": "DATA DUMMY - D3 Nautika. Contoh pelaksanaan: 2 simulasi tanggap darurat dan briefing pada 6 sesi praktik; 24 mahasiswa serta 2 teknisi mengikuti instruksi keselamatan.",
+    "K3L-S4": "DATA DUMMY - D3 Nautika. Tidak ada insiden pada data dummy; terdapat 1 temuan near miss kabel melintang. Tindakan contoh: penataan ulang kabel dan inspeksi sebelum sesi berikut.",
+    "K3L-S5": "DATA DUMMY - D3 Nautika. Tinjauan contoh 20 Juni 2026 menilai kelengkapan fasilitas dan disiplin briefing. Kalab memperbarui label serta melakukan inspeksi bulanan; efektivitas diperiksa September 2026."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-K3L D3 Nautika",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_K3L.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "37",
+      "prodi": "D3 Nautika",
+      "types": [
+        "K3L"
+      ],
+      "locator": "K3L-S1, K3L-S2, K3L-S3, K3L-S4, K3L-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 37; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "K3L-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.K3L-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_K3L.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "K3L-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.K3L-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_K3L.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "K3L-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.K3L-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_K3L.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "K3L-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.K3L-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_K3L.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "K3L-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.K3L-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_K3L.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kalab-0@contoh.invalid",
+  "authors": [
+    "kalab-0@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

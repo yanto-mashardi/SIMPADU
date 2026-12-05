@@ -1,0 +1,142 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-NAUTIKA-PKM",
+  "title": "DUMMY - Portofolio pengabdian dan dampak - D3 Nautika",
+  "type": "PKM",
+  "scope": "D3 Nautika",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "PKM-S1": "DATA DUMMY - D3 Nautika. Peta jalan PkM contoh berfokus keselamatan masyarakat pesisir, didukung identifikasi kebutuhan dari 2 kelompok mitra fiktif.",
+    "PKM-S2": "DATA DUMMY - D3 Nautika. Lima kegiatan fiktif bernomor DUMMY-PKM-01 sampai 05 memakai dana Rp60 juta; 1 sumber luar negeri, 2 dalam negeri, 2 internal. Peran pelaksana dan DTPS dicatat.",
+    "PKM-S3": "DATA DUMMY - D3 Nautika. Contoh keterlibatan 20 mahasiswa pada pelatihan, observasi lapangan dan penyusunan materi; setiap mahasiswa memiliki tugas serta hasil yang diperiksa dosen.",
+    "PKM-S4": "DATA DUMMY - D3 Nautika. Luaran contoh: modul keselamatan dan aplikasi logbook, 2 karya mahasiswa dipakai mitra; hasil pelaksanaan menjadi studi kasus pada 4 MK inti bersama riset.",
+    "PKM-S5": "DATA DUMMY - D3 Nautika. Contoh evaluasi pra/pasca pelatihan menunjukkan peningkatan pengetahuan dari 60 ke 82. Dosen merencanakan kunjungan tindak lanjut dan pemeriksaan penerapan Oktober 2026."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-PKM D3 Nautika",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PKM.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [
+    {
+      "sectionId": "PKM-S2",
+      "key": "proyek_pkm",
+      "value": 5,
+      "unit": "kegiatan"
+    }
+  ],
+  "links": [
+    {
+      "indicatorId": "21",
+      "prodi": "D3 Nautika",
+      "types": [
+        "PKM"
+      ],
+      "locator": "PKM-S1, PKM-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 21; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "11",
+      "prodi": "D3 Nautika",
+      "types": [
+        "PKM"
+      ],
+      "locator": "PKM-S2",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 11; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "31",
+      "prodi": "D3 Nautika",
+      "types": [
+        "PKM"
+      ],
+      "locator": "PKM-S2, PKM-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 31; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "22",
+      "prodi": "D3 Nautika",
+      "types": [
+        "PKM"
+      ],
+      "locator": "PKM-S3, PKM-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 22; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "17",
+      "prodi": "D3 Nautika",
+      "types": [
+        "PKM"
+      ],
+      "locator": "PKM-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 17; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "33",
+      "prodi": "D3 Nautika",
+      "types": [
+        "PKM"
+      ],
+      "locator": "PKM-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 33; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "34",
+      "prodi": "D3 Nautika",
+      "types": [
+        "PKM"
+      ],
+      "locator": "PKM-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 34; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "PKM-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PKM-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PKM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "PKM-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PKM-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PKM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "PKM-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PKM-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PKM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "PKM-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PKM-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PKM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "PKM-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PKM-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PKM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "dosen-0@contoh.invalid",
+  "authors": [
+    "dosen-0@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

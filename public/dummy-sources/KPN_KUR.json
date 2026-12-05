@@ -1,0 +1,143 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-KPN-KUR",
+  "title": "DUMMY - Kurikulum dan pemetaan OBE - D3 KPN",
+  "type": "KUR",
+  "scope": "D3 KPN",
+  "kind": "Berlaku",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "KUR-S1": "DATA DUMMY - D3 KPN. Kurikulum DUMMY-2025 memuat 108 SKS dan 20 MK kompetensi. Landasan internal, asosiasi profesi, masukan mitra dan kebutuhan lulusan dicatat dalam dokumen contoh.",
+    "KUR-S2": "DATA DUMMY - D3 KPN. Profil contoh: pelaksana operasional pelayaran dan pengelola layanan maritim. Delapan CPL memuat kompetensi terapan, komunikasi, etika, kerja tim dan adaptasi teknologi.",
+    "KUR-S3": "DATA DUMMY - D3 KPN. Peta contoh menghubungkan 8 CPL, 20 MK kompetensi dan 12 MK inti. Empat MK inti memakai hasil penelitian/PkM pada bahan ajar serta asesmen dengan rubrik.",
+    "KUR-S4": "DATA DUMMY - D3 KPN. Contoh komposisi: praktik 600 jam dari total pembelajaran 1.000 jam pada cakupan kurikulum yang sama, sehingga porsi praktik 60%. Satuan jam dan daftar MK direkonsiliasi.",
+    "KUR-S5": "DATA DUMMY - D3 KPN. Empat MK melibatkan praktisi. Tinjauan Mei 2026 menambahkan skenario komunikasi dan keselamatan dari FGD; jadwal implementasi serta pengesahan perubahan dicatat."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-KUR D3 KPN",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_KUR.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [
+    {
+      "sectionId": "KUR-S4",
+      "key": "porsi_praktik",
+      "value": 600,
+      "unit": "jam",
+      "denominator": 1000
+    }
+  ],
+  "links": [
+    {
+      "indicatorId": "1",
+      "prodi": "D3 KPN",
+      "types": [
+        "KUR"
+      ],
+      "locator": "KUR-S1",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 1; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "12",
+      "prodi": "D3 KPN",
+      "types": [
+        "KUR"
+      ],
+      "locator": "KUR-S1, KUR-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 12; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "13",
+      "prodi": "D3 KPN",
+      "types": [
+        "KUR"
+      ],
+      "locator": "KUR-S2, KUR-S3",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 13; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "14",
+      "prodi": "D3 KPN",
+      "types": [
+        "KUR"
+      ],
+      "locator": "KUR-S2, KUR-S3, KUR-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 14; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "17",
+      "prodi": "D3 KPN",
+      "types": [
+        "KUR"
+      ],
+      "locator": "KUR-S3",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 17; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "18",
+      "prodi": "D3 KPN",
+      "types": [
+        "KUR"
+      ],
+      "locator": "KUR-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 18; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "27",
+      "prodi": "D3 KPN",
+      "types": [
+        "KUR"
+      ],
+      "locator": "KUR-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 27; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "KUR-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.KUR-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_KUR.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "KUR-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.KUR-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_KUR.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "KUR-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.KUR-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_KUR.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "KUR-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.KUR-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_KUR.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "KUR-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.KUR-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_KUR.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kaprodi-1@contoh.invalid",
+  "authors": [
+    "kaprodi-1@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

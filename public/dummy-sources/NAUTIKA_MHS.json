@@ -1,0 +1,164 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-NAUTIKA-MHS",
+  "title": "DUMMY - Data mahasiswa dan kelulusan - D3 Nautika",
+  "type": "MHS",
+  "scope": "D3 Nautika",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "MHS-S1": "DATA DUMMY - D3 Nautika. Data fiktif pada 30 Juni 2026: 144 mahasiswa aktif, 36 mahasiswa baru dan 30 lulusan pada kelompok contoh. Rekonsiliasi memakai kode mahasiswa, kohor dan status.",
+    "MHS-S2": "DATA DUMMY - D3 Nautika. Contoh lulusan: 30 orang; jumlah IPK 103,8 sehingga rerata 3,46. Total masa studi 96 tahun menghasilkan rerata 3,2 tahun. Daftar individu menggunakan kode L01-L30.",
+    "MHS-S3": "DATA DUMMY - D3 Nautika. Contoh kohor masuk 36 orang, lulus tepat waktu 30 orang; persentase 83,33%. Pembilang dan penyebut berasal dari kohor yang sama; batas waktu kelulusan ditetapkan pada tabel contoh.",
+    "MHS-S4": "DATA DUMMY - D3 Nautika. Register contoh mencatat 15 prestasi selama lima tahun dan 2 karya mahasiswa teradopsi selama tiga tahun. Identitas karya, pengguna dan berita acara fiktif ditautkan ke portofolio mitra.",
+    "MHS-S5": "DATA DUMMY - D3 Nautika. Analisis contoh: rasio mahasiswa/DTPS 18; IPK melampaui target 3,25; 6 mahasiswa kohor membutuhkan pemantauan studi. Kaprodi menyiapkan pendampingan akademik."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-MHS D3 Nautika",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_MHS.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [
+    {
+      "sectionId": "MHS-S1",
+      "key": "rasio_mhs_dtps",
+      "value": 144,
+      "unit": "mahasiswa",
+      "denominator": 8
+    },
+    {
+      "sectionId": "MHS-S2",
+      "key": "ipk_lulusan",
+      "value": 103.8,
+      "unit": "IPK",
+      "denominator": 30
+    },
+    {
+      "sectionId": "MHS-S2",
+      "key": "masa_studi",
+      "value": 96,
+      "unit": "tahun",
+      "denominator": 30
+    },
+    {
+      "sectionId": "MHS-S3",
+      "key": "tepat_waktu",
+      "value": 30,
+      "unit": "lulusan",
+      "denominator": 36
+    }
+  ],
+  "links": [
+    {
+      "indicatorId": "9",
+      "prodi": "D3 Nautika",
+      "types": [
+        "MHS"
+      ],
+      "locator": "MHS-S1, MHS-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 9; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "38",
+      "prodi": "D3 Nautika",
+      "types": [
+        "MHS"
+      ],
+      "locator": "MHS-S1, MHS-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 38; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "40",
+      "prodi": "D3 Nautika",
+      "types": [
+        "MHS"
+      ],
+      "locator": "MHS-S1, MHS-S4, MHS-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 40; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "39",
+      "prodi": "D3 Nautika",
+      "types": [
+        "MHS"
+      ],
+      "locator": "MHS-S2, MHS-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 39; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "42",
+      "prodi": "D3 Nautika",
+      "types": [
+        "MHS"
+      ],
+      "locator": "MHS-S2, MHS-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 42; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "43",
+      "prodi": "D3 Nautika",
+      "types": [
+        "MHS"
+      ],
+      "locator": "MHS-S3, MHS-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 43; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "41",
+      "prodi": "D3 Nautika",
+      "types": [
+        "MHS"
+      ],
+      "locator": "MHS-S4, MHS-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 41; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "MHS-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.MHS-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_MHS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "MHS-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.MHS-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_MHS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "MHS-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.MHS-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_MHS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "MHS-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.MHS-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_MHS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "MHS-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.MHS-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_MHS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kaprodi-0@contoh.invalid",
+  "authors": [
+    "kaprodi-0@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

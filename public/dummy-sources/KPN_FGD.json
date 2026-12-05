@@ -1,0 +1,99 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-KPN-FGD",
+  "title": "DUMMY - Risalah pelibatan pemangku kepentingan - D3 KPN",
+  "type": "FGD",
+  "scope": "D3 KPN",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "FGD-S1": "DATA DUMMY - D3 KPN. FGD kurikulum dan VMTS contoh diselenggarakan 12 Mei 2026 dengan agenda kesesuaian CPL dan kebutuhan industri. Kode kegiatan DUMMY-FGD-01.",
+    "FGD-S2": "DATA DUMMY - D3 KPN. Peserta fiktif: 8 dosen, 2 mahasiswa, 3 alumni, 2 pengguna lulusan dan 1 asosiasi profesi. Daftar hadir memakai kode peserta tanpa identitas pribadi.",
+    "FGD-S3": "DATA DUMMY - D3 KPN. Mitra contoh meminta tambahan latihan komunikasi, keselamatan dan dokumentasi pelayaran. Data masukan: 12 usulan, 9 relevan untuk revisi RPS dan 3 untuk pengadaan.",
+    "FGD-S4": "DATA DUMMY - D3 KPN. Keputusan contoh: revisi rubrik komunikasi pada 4 MK, 2 sesi praktisi, dan penambahan skenario insiden. Tabel perubahan menghubungkan setiap usulan dengan CPL.",
+    "FGD-S5": "DATA DUMMY - D3 KPN. Risalah contoh disetujui ketua forum pada 14 Mei 2026. Kaprodi mengoordinasikan revisi paling lambat 30 September 2026; bukti penerapan diperiksa pada akhir semester."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-FGD D3 KPN",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_FGD.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "2",
+      "prodi": "D3 KPN",
+      "types": [
+        "FGD"
+      ],
+      "locator": "FGD-S1, FGD-S2, FGD-S3, FGD-S4, FGD-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 2; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "12",
+      "prodi": "D3 KPN",
+      "types": [
+        "FGD"
+      ],
+      "locator": "FGD-S1, FGD-S2, FGD-S3, FGD-S4, FGD-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 12; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "14",
+      "prodi": "D3 KPN",
+      "types": [
+        "FGD"
+      ],
+      "locator": "FGD-S1, FGD-S2, FGD-S3, FGD-S4, FGD-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 14; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "FGD-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.FGD-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_FGD.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "FGD-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.FGD-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_FGD.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "FGD-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.FGD-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_FGD.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "FGD-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.FGD-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_FGD.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "FGD-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.FGD-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_FGD.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kaprodi-1@contoh.invalid",
+  "authors": [
+    "kaprodi-1@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

@@ -1,0 +1,90 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-KPN-SWOT",
+  "title": "DUMMY - Analisis lingkungan dan SWOT - D3 KPN",
+  "type": "SWOT",
+  "scope": "D3 KPN",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "SWOT-S1": "DATA DUMMY - D3 KPN. Analisis fiktif menelaah perubahan teknologi maritim, kebijakan pendidikan, persaingan program dan kebutuhan industri pada skala nasional/internasional.",
+    "SWOT-S2": "DATA DUMMY - D3 KPN. Sumber contoh: survei pengguna, tracer, CPL, audit dan diskusi mitra. Metode menghubungkan temuan kuantitatif dengan penilaian faktor internal/eksternal.",
+    "SWOT-S3": "DATA DUMMY - D3 KPN. Kekuatan contoh: jam praktik dan mitra aktif. Kelemahan: dokumentasi dampak. Peluang: digitalisasi pelayaran. Ancaman: perubahan teknologi dan tuntutan sertifikasi.",
+    "SWOT-S4": "DATA DUMMY - D3 KPN. Prioritas contoh: komunikasi, dokumentasi dan kesiapan laboratorium. Alternatif strategi dinilai menurut dampak, sumber daya, waktu dan risiko pelaksanaan.",
+    "SWOT-S5": "DATA DUMMY - D3 KPN. Tujuan contoh: memperkuat kesiapan lulusan dan keterlacakan mutu. Tiga program prioritas diturunkan ke Renja, indikator keberhasilan, PIC dan alokasi sumber daya."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-SWOT D3 KPN",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SWOT.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "54",
+      "prodi": "D3 KPN",
+      "types": [
+        "SWOT"
+      ],
+      "locator": "SWOT-S1, SWOT-S2, SWOT-S3, SWOT-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 54; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "55",
+      "prodi": "D3 KPN",
+      "types": [
+        "SWOT"
+      ],
+      "locator": "SWOT-S4, SWOT-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 55; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "SWOT-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SWOT-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SWOT.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SWOT-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SWOT-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SWOT.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SWOT-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SWOT-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SWOT.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SWOT-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SWOT-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SWOT.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SWOT-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SWOT-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SWOT.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kaprodi-1@contoh.invalid",
+  "authors": [
+    "kaprodi-1@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

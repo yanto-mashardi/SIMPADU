@@ -1,0 +1,90 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-NAUTIKA-RENJA",
+  "title": "DUMMY - Rencana pengembangan dan pemantauan - D3 Nautika",
+  "type": "RENJA",
+  "scope": "D3 Nautika",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "RENJA-S1": "DATA DUMMY - D3 Nautika. Renja fiktif diturunkan dari SWOT dan Renstra DUMMY-2025. Tujuan: peningkatan komunikasi, keandalan sarana dan keterlacakan pelaksanaan penjaminan mutu.",
+    "RENJA-S2": "DATA DUMMY - D3 Nautika. Tiga program contoh: 2 latihan komunikasi, perbaikan 2 komputer dan penutupan 2 temuan audit. Keberhasilan diukur dengan CPL komunikasi, kesiapan alat dan bukti penutupan temuan.",
+    "RENJA-S3": "DATA DUMMY - D3 Nautika. Anggaran simulasi Rp50 juta; personel: Kaprodi, Dosen, Kalab dan Kajur. Risiko utama benturan jadwal dan keterlambatan pengadaan; mitigasi kalender bersama.",
+    "RENJA-S4": "DATA DUMMY - D3 Nautika. Pemantauan contoh bulanan sampai Desember 2026. Kaprodi memperbarui progres, Kalab mencatat kesiapan alat, Kajur mengevaluasi realisasi serta kendala sumber daya.",
+    "RENJA-S5": "DATA DUMMY - D3 Nautika. Keberlanjutan contoh ditopang evaluasi semester, pemutakhiran standar dan dukungan mitra. Keputusan perpanjangan program memakai bukti efektivitas, bukan jumlah kegiatan saja."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-RENJA D3 Nautika",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_RENJA.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "55",
+      "prodi": "D3 Nautika",
+      "types": [
+        "RENJA"
+      ],
+      "locator": "RENJA-S1, RENJA-S2, RENJA-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 55; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "56",
+      "prodi": "D3 Nautika",
+      "types": [
+        "RENJA"
+      ],
+      "locator": "RENJA-S2, RENJA-S3, RENJA-S4, RENJA-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 56; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "RENJA-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RENJA-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_RENJA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RENJA-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RENJA-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_RENJA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RENJA-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RENJA-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_RENJA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RENJA-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RENJA-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_RENJA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "RENJA-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.RENJA-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_RENJA.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kajur@contoh.invalid",
+  "authors": [
+    "kajur@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "penelaah-upps@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

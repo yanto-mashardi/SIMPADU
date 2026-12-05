@@ -1,0 +1,90 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-NAUTIKA-PUAS",
+  "title": "DUMMY - Survei kepuasan dan evaluasi layanan - D3 Nautika",
+  "type": "PUAS",
+  "scope": "D3 Nautika",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "PUAS-S1": "DATA DUMMY - D3 Nautika. Survei fiktif meliputi mahasiswa, dosen, tenaga kependidikan, lulusan, pengguna dan mitra. Tujuan: menilai layanan serta manfaat kemitraan pada semester.",
+    "PUAS-S2": "DATA DUMMY - D3 Nautika. Instrumen contoh ditelaah untuk kejelasan, validitas isi dan konsistensi respons. Data uji coba 20 responden dipisah dari survei utama.",
+    "PUAS-S3": "DATA DUMMY - D3 Nautika. Hasil contoh: mahasiswa 78%, dosen 84%, tenaga kependidikan 80%, lulusan 82%, pengguna 80%, mitra 85%. Populasi dan respons masing-masing kelompok dicatat.",
+    "PUAS-S4": "DATA DUMMY - D3 Nautika. Manfaat kemitraan contoh berupa akses fasilitas dan penguatan kompetensi. Umpan balik layanan mengidentifikasi keterlambatan informasi jadwal sebagai prioritas.",
+    "PUAS-S5": "DATA DUMMY - D3 Nautika. Kaprodi menargetkan kepuasan mahasiswa 80% melalui kalender terpadu dan batas respons 3 hari. Ringkasan hasil dummy dipublikasikan pada arsip contoh; reviu September 2026."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-PUAS D3 Nautika",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PUAS.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "7",
+      "prodi": "D3 Nautika",
+      "types": [
+        "PUAS"
+      ],
+      "locator": "PUAS-S1, PUAS-S3, PUAS-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 7; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "53",
+      "prodi": "D3 Nautika",
+      "types": [
+        "PUAS"
+      ],
+      "locator": "PUAS-S1, PUAS-S2, PUAS-S3, PUAS-S4, PUAS-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 53; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "PUAS-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PUAS-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PUAS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "PUAS-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PUAS-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PUAS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "PUAS-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PUAS-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PUAS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "PUAS-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PUAS-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PUAS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "PUAS-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.PUAS-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/NAUTIKA_PUAS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kaprodi-0@contoh.invalid",
+  "authors": [
+    "kaprodi-0@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

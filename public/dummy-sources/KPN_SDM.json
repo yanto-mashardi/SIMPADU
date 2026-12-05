@@ -1,0 +1,256 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-KPN-SDM",
+  "title": "DUMMY - Data dosen dan tenaga kependidikan - D3 KPN",
+  "type": "SDM",
+  "scope": "D3 KPN",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "SDM-S1": "DATA DUMMY - D3 KPN. Populasi fiktif: DTPS 8, seluruh dosen tetap 8, dosen tidak tetap 2. Kode D01-D08 memiliki penugasan/homebase dan bidang inti; tanggal acuan 30 Juni 2026.",
+    "SDM-S2": "DATA DUMMY - D3 KPN. Contoh kualifikasi: 3 doktor/8 DTPS; 6 dosen lektor atau lebih/8; 7 bersertifikat kompetensi/8. Tenaga kependidikan 4 orang, terdiri dari 2 teknisi, 1 administrasi dan 1 pengelola sistem.",
+    "SDM-S3": "DATA DUMMY - D3 KPN. Beban kerja contoh rerata 14 SKS per DTPS/semester, dipilah pendidikan, penelitian, PkM dan penunjang. Praktisi terlibat pada 4 dari 20 MK kompetensi dengan surat tugas fiktif.",
+    "SDM-S4": "DATA DUMMY - D3 KPN. Contoh kinerja DTPS: 6 proyek penelitian, 5 PkM, 9 luaran publikasi/presentasi dan 4 rekognisi sesuai bidang. Register memuat pemberi, tingkat dan tanggal kegiatan.",
+    "SDM-S5": "DATA DUMMY - D3 KPN. Mahasiswa aktif fiktif 144 dan DTPS 8 menghasilkan rasio 18. Kebutuhan pengembangan: satu sertifikasi dosen dan pelatihan 2 teknisi; rencana pembiayaan dibahas Kajur."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-SDM D3 KPN",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SDM.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [
+    {
+      "sectionId": "SDM-S1",
+      "key": "jumlah_dtps",
+      "value": 8,
+      "unit": "dosen"
+    },
+    {
+      "sectionId": "SDM-S2",
+      "key": "doktor_dtps",
+      "value": 3,
+      "unit": "dosen",
+      "denominator": 8
+    },
+    {
+      "sectionId": "SDM-S2",
+      "key": "jabatan_dtps",
+      "value": 6,
+      "unit": "dosen",
+      "denominator": 8
+    },
+    {
+      "sectionId": "SDM-S2",
+      "key": "sertifikasi_dtps",
+      "value": 7,
+      "unit": "dosen",
+      "denominator": 8
+    },
+    {
+      "sectionId": "SDM-S3",
+      "key": "rerata_bkd",
+      "value": 14,
+      "unit": "SKS"
+    },
+    {
+      "sectionId": "SDM-S4",
+      "key": "rekognisi",
+      "value": 4,
+      "unit": "rekognisi"
+    }
+  ],
+  "links": [
+    {
+      "indicatorId": "23",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1, SDM-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 23; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "28",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1, SDM-S2, SDM-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 28; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "38",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1, SDM-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 38; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "10",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 10; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "11",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 11; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "24",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1, SDM-S2",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 24; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "25",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1, SDM-S2",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 25; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "26",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1, SDM-S2",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 26; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "29",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1, SDM-S3",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 29; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "30",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1, SDM-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 30; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "31",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1, SDM-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 31; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "32",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 32; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "33",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 33; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "34",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 34; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "35",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S1, SDM-S4",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 35; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "27",
+      "prodi": "D3 KPN",
+      "types": [
+        "SDM"
+      ],
+      "locator": "SDM-S3",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 27; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "SDM-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SDM-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SDM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SDM-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SDM-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SDM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SDM-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SDM-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SDM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SDM-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SDM-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SDM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "SDM-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.SDM-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_SDM.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kaprodi-1@contoh.invalid",
+  "authors": [
+    "kaprodi-1@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

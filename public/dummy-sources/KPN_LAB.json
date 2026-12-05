@@ -1,0 +1,90 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-KPN-LAB",
+  "title": "DUMMY - Inventaris dan kelayakan laboratorium - D3 KPN",
+  "type": "LAB",
+  "scope": "D3 KPN",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "LAB-S1": "DATA DUMMY - D3 KPN. Inventaris fiktif: 2 laboratorium, 1 simulator, 20 komputer dan 12 perangkat praktik. Kapasitas digunakan 24 mahasiswa bergilir sesuai jadwal praktik.",
+    "LAB-S2": "DATA DUMMY - D3 KPN. Pemeriksaan contoh: 18 komputer siap, 2 memerlukan perbaikan; seluruh alat keselamatan tersedia. Kalibrasi dijadwalkan ulang agar tidak bertabrakan dengan pembelajaran.",
+    "LAB-S3": "DATA DUMMY - D3 KPN. Fasilitas nonakademik contoh meliputi ruang konseling, kesehatan, ibadah, kegiatan mahasiswa dan informasi karier; akses dicatat dalam jadwal layanan.",
+    "LAB-S4": "DATA DUMMY - D3 KPN. Dua teknisi contoh mendukung laboratorium, dengan kompetensi serta surat tugas fiktif. Satu pengelola sistem membantu penjadwalan dan pemeliharaan.",
+    "LAB-S5": "DATA DUMMY - D3 KPN. Evaluasi contoh memprioritaskan perbaikan 2 komputer dan kalender kalibrasi. Kalab menargetkan kesiapan 100% sebelum September 2026 dan memantau log pemakaian."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-LAB D3 KPN",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_LAB.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "36",
+      "prodi": "D3 KPN",
+      "types": [
+        "LAB"
+      ],
+      "locator": "LAB-S1, LAB-S2, LAB-S3, LAB-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 36; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "28",
+      "prodi": "D3 KPN",
+      "types": [
+        "LAB"
+      ],
+      "locator": "LAB-S4, LAB-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 28; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "LAB-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.LAB-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_LAB.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "LAB-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.LAB-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_LAB.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "LAB-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.LAB-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_LAB.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "LAB-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.LAB-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_LAB.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "LAB-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.LAB-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_LAB.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kalab-1@contoh.invalid",
+  "authors": [
+    "kalab-1@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

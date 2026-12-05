@@ -1,0 +1,108 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-KPN-OBE",
+  "title": "DUMMY - Pengukuran CPL dan evaluasi pembelajaran - D3 KPN",
+  "type": "OBE",
+  "scope": "D3 KPN",
+  "kind": "Semester",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "OBE-S1": "DATA DUMMY - D3 KPN. Pengukuran contoh mencakup 8 CPL dengan ambang internal 75%. Cakupan: mahasiswa aktif dan mata kuliah pada semester Januari-Juni 2026.",
+    "OBE-S2": "DATA DUMMY - D3 KPN. Sumber contoh: nilai individu 24 mahasiswa pada 3 CPMK, rubrik serta bobot RPS. Prosedur memeriksa nilai kosong, bobot 100% dan konsistensi CPL-CPMK.",
+    "OBE-S3": "DATA DUMMY - D3 KPN. Rerata capaian CPL contoh 78%; 6 CPL mencapai ambang dan 2 perlu penguatan. Pengukuran ini merupakan evaluasi internal dengan populasi serta instrumen contoh.",
+    "OBE-S4": "DATA DUMMY - D3 KPN. Analisis contoh mengidentifikasi kelemahan komunikasi pada skenario darurat. Faktor pendukung: jam simulator; penghambat: frekuensi latihan dan mutu umpan balik.",
+    "OBE-S5": "DATA DUMMY - D3 KPN. Tindak lanjut contoh: revisi rubrik, 2 latihan tambahan dan kalibrasi penilai. Kaprodi memeriksa perubahan capaian pada akhir semester berikut."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-OBE D3 KPN",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_OBE.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "13",
+      "prodi": "D3 KPN",
+      "types": [
+        "OBE"
+      ],
+      "locator": "OBE-S1, OBE-S2, OBE-S3",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 13; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "14",
+      "prodi": "D3 KPN",
+      "types": [
+        "OBE"
+      ],
+      "locator": "OBE-S1, OBE-S3, OBE-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 14; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "16",
+      "prodi": "D3 KPN",
+      "types": [
+        "OBE"
+      ],
+      "locator": "OBE-S2, OBE-S3, OBE-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 16; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "52",
+      "prodi": "D3 KPN",
+      "types": [
+        "OBE"
+      ],
+      "locator": "OBE-S4, OBE-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 52; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "OBE-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.OBE-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_OBE.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "OBE-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.OBE-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_OBE.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "OBE-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.OBE-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_OBE.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "OBE-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.OBE-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_OBE.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "OBE-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.OBE-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_OBE.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kaprodi-1@contoh.invalid",
+  "authors": [
+    "kaprodi-1@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "kajur@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

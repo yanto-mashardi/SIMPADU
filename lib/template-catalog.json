@@ -1,0 +1,4460 @@
+[
+  {
+    "code": "VMTS",
+    "templateCode": "TPL-VMTS",
+    "version": "1.0.0",
+    "title": "Kebijakan VMTS dan Renstra",
+    "role": "Kajur",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_VMTS_v1_0_0.docx",
+    "href": "/templates/TPL_VMTS_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "VMTS-S1",
+        "title": "Dasar penetapan dan periode",
+        "targets": [
+          "1",
+          "2"
+        ],
+        "prompt": "Nomor/tanggal SK yang sah, pejabat penetap, masa berlaku, unit, dan tautan dokumen; bedakan tahun penetapan dan periode sasaran."
+      },
+      {
+        "id": "VMTS-S2",
+        "title": "Pernyataan dan kekhasan",
+        "targets": [
+          "1"
+        ],
+        "prompt": "Tuliskan visi PT, VMTS UPPS, visi keilmuan prodi, keunggulan yang dituju, dan alasan kekhasannya berdasarkan kebutuhan pemangku kepentingan."
+      },
+      {
+        "id": "VMTS-S3",
+        "title": "Keselarasan rencana dan kurikulum",
+        "targets": [
+          "1"
+        ],
+        "prompt": "Petakan setiap unsur visi ke misi, tujuan/PPM, sasaran Renstra, program, indikator, serta bagian kurikulum yang mendukungnya."
+      },
+      {
+        "id": "VMTS-S4",
+        "title": "Mekanisme penyusunan",
+        "targets": [
+          "2"
+        ],
+        "prompt": "Catat tahapan, peserta internal/eksternal, kebutuhan masyarakat, tantangan global, masukan yang diterima, dan alasan keputusan."
+      },
+      {
+        "id": "VMTS-S5",
+        "title": "Peninjauan dan pengendalian",
+        "targets": [
+          "1",
+          "2"
+        ],
+        "prompt": "Catat jadwal tinjauan, perubahan versi, dasar evaluasi, pihak yang dilibatkan, serta tindak lanjut dengan PIC dan tenggat."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "VMTS-S1",
+        "title": "Dasar penetapan dan periode",
+        "targets": [
+          "1",
+          "2"
+        ],
+        "prompt": "Nomor/tanggal SK yang sah, pejabat penetap, masa berlaku, unit, dan tautan dokumen; bedakan tahun penetapan dan periode sasaran."
+      },
+      {
+        "id": "VMTS-S2",
+        "title": "Pernyataan dan kekhasan",
+        "targets": [
+          "1"
+        ],
+        "prompt": "Tuliskan visi PT, VMTS UPPS, visi keilmuan prodi, keunggulan yang dituju, dan alasan kekhasannya berdasarkan kebutuhan pemangku kepentingan."
+      },
+      {
+        "id": "VMTS-S3",
+        "title": "Keselarasan rencana dan kurikulum",
+        "targets": [
+          "1"
+        ],
+        "prompt": "Petakan setiap unsur visi ke misi, tujuan/PPM, sasaran Renstra, program, indikator, serta bagian kurikulum yang mendukungnya."
+      },
+      {
+        "id": "VMTS-S4",
+        "title": "Mekanisme penyusunan",
+        "targets": [
+          "2"
+        ],
+        "prompt": "Catat tahapan, peserta internal/eksternal, kebutuhan masyarakat, tantangan global, masukan yang diterima, dan alasan keputusan."
+      },
+      {
+        "id": "VMTS-S5",
+        "title": "Peninjauan dan pengendalian",
+        "targets": [
+          "1",
+          "2"
+        ],
+        "prompt": "Catat jadwal tinjauan, perubahan versi, dasar evaluasi, pihak yang dilibatkan, serta tindak lanjut dengan PIC dan tenggat."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "1",
+        "title": "Kekhasan VMTS",
+        "group": 0,
+        "needs": [
+          "VMTS",
+          "KUR"
+        ],
+        "page": 2
+      },
+      {
+        "id": "2",
+        "title": "Penyusunan VMTS",
+        "group": 0,
+        "needs": [
+          "VMTS",
+          "FGD"
+        ],
+        "page": 2
+      }
+    ],
+    "attachments": [
+      "SK VMTS dan Renstra berlaku",
+      "Matriks keterkaitan kurikulum",
+      "Risalah penyusunan/tinjauan dan daftar hadir"
+    ],
+    "dataRule": "Gunakan pernyataan dari dokumen yang telah ditetapkan. Rancangan perubahan diberi status draf dan tidak diklaim sebagai kebijakan berlaku.",
+    "columns": [
+      "Unsur visi/misi",
+      "Sasaran dan target",
+      "Program/kurikulum terkait",
+      "Lokasi bukti",
+      "Penanggung jawab"
+    ]
+  },
+  {
+    "code": "FGD",
+    "templateCode": "TPL-FGD",
+    "version": "1.0.0",
+    "title": "Risalah pelibatan pemangku kepentingan",
+    "role": "Kaprodi",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_FGD_v1_0_0.docx",
+    "href": "/templates/TPL_FGD_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "FGD-S1",
+        "title": "Identitas dan tujuan kegiatan",
+        "targets": [
+          "2",
+          "12",
+          "14"
+        ],
+        "prompt": "Tanggal, tempat/media, agenda, penyelenggara, dasar pelaksanaan, serta kebutuhan keputusan yang akan dihasilkan."
+      },
+      {
+        "id": "FGD-S2",
+        "title": "Keterwakilan pemangku kepentingan",
+        "targets": [
+          "2",
+          "12",
+          "14"
+        ],
+        "prompt": "Nama/kode peserta, peran dosen/mahasiswa/tendik/alumni/pengguna/pakar, institusi, kompetensi, undangan, dan kehadiran."
+      },
+      {
+        "id": "FGD-S3",
+        "title": "Masukan dan data pendukung",
+        "targets": [
+          "2",
+          "12",
+          "14"
+        ],
+        "prompt": "Catat masalah, kebutuhan masyarakat/industri, perkembangan ipteks, usulan tiap pihak, serta data atau dokumen yang mendasarinya."
+      },
+      {
+        "id": "FGD-S4",
+        "title": "Keputusan dan penelusuran perubahan",
+        "targets": [
+          "2",
+          "12",
+          "14"
+        ],
+        "prompt": "Hubungkan masukan ke keputusan; tuliskan diterima/ditunda beserta alasan, bagian VMTS/kurikulum/CPL yang diubah, dan versi hasil."
+      },
+      {
+        "id": "FGD-S5",
+        "title": "Tindak lanjut dan pengesahan risalah",
+        "targets": [
+          "2",
+          "12",
+          "14"
+        ],
+        "prompt": "Tetapkan PIC, tenggat, kebutuhan sumber daya, bukti penyelesaian, pemeriksa risalah, dan tanggal konfirmasi peserta."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "FGD-S1",
+        "title": "Identitas dan tujuan kegiatan",
+        "targets": [
+          "2",
+          "12",
+          "14"
+        ],
+        "prompt": "Tanggal, tempat/media, agenda, penyelenggara, dasar pelaksanaan, serta kebutuhan keputusan yang akan dihasilkan."
+      },
+      {
+        "id": "FGD-S2",
+        "title": "Keterwakilan pemangku kepentingan",
+        "targets": [
+          "2",
+          "12",
+          "14"
+        ],
+        "prompt": "Nama/kode peserta, peran dosen/mahasiswa/tendik/alumni/pengguna/pakar, institusi, kompetensi, undangan, dan kehadiran."
+      },
+      {
+        "id": "FGD-S3",
+        "title": "Masukan dan data pendukung",
+        "targets": [
+          "2",
+          "12",
+          "14"
+        ],
+        "prompt": "Catat masalah, kebutuhan masyarakat/industri, perkembangan ipteks, usulan tiap pihak, serta data atau dokumen yang mendasarinya."
+      },
+      {
+        "id": "FGD-S4",
+        "title": "Keputusan dan penelusuran perubahan",
+        "targets": [
+          "2",
+          "12",
+          "14"
+        ],
+        "prompt": "Hubungkan masukan ke keputusan; tuliskan diterima/ditunda beserta alasan, bagian VMTS/kurikulum/CPL yang diubah, dan versi hasil."
+      },
+      {
+        "id": "FGD-S5",
+        "title": "Tindak lanjut dan pengesahan risalah",
+        "targets": [
+          "2",
+          "12",
+          "14"
+        ],
+        "prompt": "Tetapkan PIC, tenggat, kebutuhan sumber daya, bukti penyelesaian, pemeriksa risalah, dan tanggal konfirmasi peserta."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "2",
+        "title": "Penyusunan VMTS",
+        "group": 0,
+        "needs": [
+          "VMTS",
+          "FGD"
+        ],
+        "page": 2
+      },
+      {
+        "id": "12",
+        "title": "Pemutakhiran kurikulum",
+        "group": 2,
+        "needs": [
+          "KUR",
+          "FGD"
+        ],
+        "page": 9
+      },
+      {
+        "id": "14",
+        "title": "Kesesuaian dan tinjauan CPL",
+        "group": 2,
+        "needs": [
+          "KUR",
+          "OBE",
+          "FGD"
+        ],
+        "page": 10
+      }
+    ],
+    "attachments": [
+      "Undangan dan agenda",
+      "Daftar hadir dan profil peserta",
+      "Materi, risalah dikonfirmasi, dan versi dokumen hasil"
+    ],
+    "dataRule": "Pisahkan kehadiran dari kontribusi substantif. Setiap klaim keterlibatan ditelusuri ke masukan dan keputusan.",
+    "columns": [
+      "Masukan dan pengusul",
+      "Dasar/data",
+      "Keputusan dan alasan",
+      "Bagian diubah",
+      "PIC dan tenggat"
+    ]
+  },
+  {
+    "code": "SOS",
+    "templateCode": "TPL-SOS",
+    "version": "1.0.0",
+    "title": "Sosialisasi dan pemahaman VMTS",
+    "role": "Kaprodi",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_SOS_v1_0_0.docx",
+    "href": "/templates/TPL_SOS_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "SOS-S1",
+        "title": "Cakupan sosialisasi",
+        "targets": [
+          "3"
+        ],
+        "prompt": "VMTS versi berlaku, kelompok sasaran internal/eksternal, kanal, jadwal, materi, dan jumlah pihak yang dijangkau."
+      },
+      {
+        "id": "SOS-S2",
+        "title": "Instrumen dan metode survei",
+        "targets": [
+          "3"
+        ],
+        "prompt": "Tujuan pengukuran pemahaman, butir pertanyaan, skala, uji kelayakan instrumen, metode pemilihan responden, dan waktu survei."
+      },
+      {
+        "id": "SOS-S3",
+        "title": "Hasil menurut kelompok",
+        "targets": [
+          "3"
+        ],
+        "prompt": "Populasi, undangan, respons valid, tingkat respons, hasil per butir dan kelompok, serta perlakuan data tidak lengkap."
+      },
+      {
+        "id": "SOS-S4",
+        "title": "Pemahaman dan capaian sasaran",
+        "targets": [
+          "3"
+        ],
+        "prompt": "Bandingkan hasil dengan target internal; jelaskan kaitannya dengan capaian jangka pendek/menengah, dampak, dan kesinambungan."
+      },
+      {
+        "id": "SOS-S5",
+        "title": "Perbaikan dan pengukuran ulang",
+        "targets": [
+          "3"
+        ],
+        "prompt": "Identifikasi kelompok/unsur yang perlu ditingkatkan; tetapkan kegiatan, PIC, tenggat, dan rencana survei ulang."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "SOS-S1",
+        "title": "Cakupan sosialisasi",
+        "targets": [
+          "3"
+        ],
+        "prompt": "VMTS versi berlaku, kelompok sasaran internal/eksternal, kanal, jadwal, materi, dan jumlah pihak yang dijangkau."
+      },
+      {
+        "id": "SOS-S2",
+        "title": "Instrumen dan metode survei",
+        "targets": [
+          "3"
+        ],
+        "prompt": "Tujuan pengukuran pemahaman, butir pertanyaan, skala, uji kelayakan instrumen, metode pemilihan responden, dan waktu survei."
+      },
+      {
+        "id": "SOS-S3",
+        "title": "Hasil menurut kelompok",
+        "targets": [
+          "3"
+        ],
+        "prompt": "Populasi, undangan, respons valid, tingkat respons, hasil per butir dan kelompok, serta perlakuan data tidak lengkap."
+      },
+      {
+        "id": "SOS-S4",
+        "title": "Pemahaman dan capaian sasaran",
+        "targets": [
+          "3"
+        ],
+        "prompt": "Bandingkan hasil dengan target internal; jelaskan kaitannya dengan capaian jangka pendek/menengah, dampak, dan kesinambungan."
+      },
+      {
+        "id": "SOS-S5",
+        "title": "Perbaikan dan pengukuran ulang",
+        "targets": [
+          "3"
+        ],
+        "prompt": "Identifikasi kelompok/unsur yang perlu ditingkatkan; tetapkan kegiatan, PIC, tenggat, dan rencana survei ulang."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "3",
+        "title": "Pemahaman dan capaian VMTS",
+        "group": 0,
+        "needs": [
+          "SOS",
+          "RTM"
+        ],
+        "page": 3
+      }
+    ],
+    "attachments": [
+      "Materi dan bukti distribusi",
+      "Instrumen dan data respons teranonimkan",
+      "Analisis serta laporan tindak lanjut"
+    ],
+    "dataRule": "Gunakan jumlah respons valid dan pembagi yang dinyatakan. Hindari mengartikan jangkauan sosialisasi sebagai hasil pemahaman.",
+    "columns": [
+      "Kelompok sasaran",
+      "Populasi/respons",
+      "Hasil pemahaman",
+      "Target dan selisih",
+      "Tindak lanjut"
+    ]
+  },
+  {
+    "code": "ORG",
+    "templateCode": "TPL-ORG",
+    "version": "1.0.0",
+    "title": "Struktur organisasi dan penugasan",
+    "role": "Kajur",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_ORG_v1_0_0.docx",
+    "href": "/templates/TPL_ORG_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "ORG-S1",
+        "title": "Legalitas dan struktur",
+        "targets": [
+          "4",
+          "49"
+        ],
+        "prompt": "Identifikasi statuta/SOTK, SK pembentukan unit, bagan organisasi, masa berlaku, dan hubungan PT–UPPS–prodi."
+      },
+      {
+        "id": "ORG-S2",
+        "title": "Jabatan, kewenangan, dan tupoksi",
+        "targets": [
+          "4",
+          "5",
+          "49"
+        ],
+        "prompt": "Cantumkan SK penugasan, nama pejabat, tugas, kewenangan keputusan, jalur koordinasi, pengganti, dan pengelolaan konflik kepentingan."
+      },
+      {
+        "id": "ORG-S3",
+        "title": "Pelaksanaan tata kelola",
+        "targets": [
+          "4",
+          "5"
+        ],
+        "prompt": "Rekam contoh keputusan, koordinasi, layanan, transparansi, akuntabilitas, serta dampak pelaksanaan kewenangan terhadap kegiatan akademik."
+      },
+      {
+        "id": "ORG-S4",
+        "title": "Kepemimpinan dan sumber daya",
+        "targets": [
+          "5"
+        ],
+        "prompt": "Buktikan komitmen visi, integritas, pengembangan SDM, kepemimpinan, pengambilan keputusan, dan penyelesaian konflik."
+      },
+      {
+        "id": "ORG-S5",
+        "title": "Unit mutu dan evaluasi organisasi",
+        "targets": [
+          "49",
+          "4"
+        ],
+        "prompt": "Catat unsur pelaksana mutu, independensi auditor, pelaksanaan AMI/RTM, evaluasi efektivitas struktur, dan perbaikannya."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "ORG-S1",
+        "title": "Legalitas dan struktur",
+        "targets": [
+          "4",
+          "49"
+        ],
+        "prompt": "Identifikasi statuta/SOTK, SK pembentukan unit, bagan organisasi, masa berlaku, dan hubungan PT–UPPS–prodi."
+      },
+      {
+        "id": "ORG-S2",
+        "title": "Jabatan, kewenangan, dan tupoksi",
+        "targets": [
+          "4",
+          "5",
+          "49"
+        ],
+        "prompt": "Cantumkan SK penugasan, nama pejabat, tugas, kewenangan keputusan, jalur koordinasi, pengganti, dan pengelolaan konflik kepentingan."
+      },
+      {
+        "id": "ORG-S3",
+        "title": "Pelaksanaan tata kelola",
+        "targets": [
+          "4",
+          "5"
+        ],
+        "prompt": "Rekam contoh keputusan, koordinasi, layanan, transparansi, akuntabilitas, serta dampak pelaksanaan kewenangan terhadap kegiatan akademik."
+      },
+      {
+        "id": "ORG-S4",
+        "title": "Kepemimpinan dan sumber daya",
+        "targets": [
+          "5"
+        ],
+        "prompt": "Buktikan komitmen visi, integritas, pengembangan SDM, kepemimpinan, pengambilan keputusan, dan penyelesaian konflik."
+      },
+      {
+        "id": "ORG-S5",
+        "title": "Unit mutu dan evaluasi organisasi",
+        "targets": [
+          "49",
+          "4"
+        ],
+        "prompt": "Catat unsur pelaksana mutu, independensi auditor, pelaksanaan AMI/RTM, evaluasi efektivitas struktur, dan perbaikannya."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "4",
+        "title": "Sistem tata pamong",
+        "group": 1,
+        "needs": [
+          "ORG",
+          "RTM"
+        ],
+        "page": 4
+      },
+      {
+        "id": "5",
+        "title": "Kepemimpinan dan manajemen",
+        "group": 1,
+        "needs": [
+          "ORG",
+          "RTM"
+        ],
+        "page": 5
+      },
+      {
+        "id": "49",
+        "title": "Unit mutu dan perangkat SPMI",
+        "group": 6,
+        "needs": [
+          "ORG",
+          "SPMI"
+        ],
+        "page": 30
+      }
+    ],
+    "attachments": [
+      "Statuta/SOTK dan SK sah",
+      "Bagan dan uraian tugas",
+      "Bukti keputusan/koordinasi serta dokumen unit mutu"
+    ],
+    "dataRule": "Nomor dan nama pejabat disalin dari SK sah. Template ini tidak menerbitkan atau menggantikan SK institusi.",
+    "columns": [
+      "Jabatan/unit",
+      "Dasar penugasan",
+      "Tugas/kewenangan",
+      "Bukti pelaksanaan",
+      "Evaluasi/perbaikan"
+    ]
+  },
+  {
+    "code": "RTM",
+    "templateCode": "TPL-RTM",
+    "version": "1.0.0",
+    "title": "Rapat tinjauan manajemen",
+    "role": "Kajur",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_RTM_v1_0_0.docx",
+    "href": "/templates/TPL_RTM_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "RTM-S1",
+        "title": "Agenda, peserta, dan masukan",
+        "targets": [
+          "3",
+          "4",
+          "5",
+          "51"
+        ],
+        "prompt": "Nomor/tanggal rapat, pimpinan, peserta, agenda, dokumen masukan, hasil audit, serta status keputusan rapat sebelumnya."
+      },
+      {
+        "id": "RTM-S2",
+        "title": "Tinjauan capaian dan indikator",
+        "targets": [
+          "3",
+          "50",
+          "52"
+        ],
+        "prompt": "Bahas target, realisasi, seri waktu, IKU/IKT, capaian VMTS, metode pengukuran, dan kualitas data yang digunakan."
+      },
+      {
+        "id": "RTM-S3",
+        "title": "Tata kelola dan sumber daya",
+        "targets": [
+          "4",
+          "5",
+          "8"
+        ],
+        "prompt": "Evaluasi efektivitas organisasi, keputusan, konflik, transparansi, efisiensi anggaran, risiko, dan kecukupan sumber daya."
+      },
+      {
+        "id": "RTM-S4",
+        "title": "Analisis dan keputusan perbaikan",
+        "targets": [
+          "51",
+          "52"
+        ],
+        "prompt": "Catat faktor keberhasilan/penghambat, akar masalah, alternatif solusi, keputusan, peningkatan standar, dan dasar pemilihannya."
+      },
+      {
+        "id": "RTM-S5",
+        "title": "Program dan pemantauan",
+        "targets": [
+          "50",
+          "51",
+          "56"
+        ],
+        "prompt": "Tetapkan tindakan, indikator keberhasilan, target, anggaran/sumber daya, PIC, tenggat, mekanisme pemantauan, dan bukti efektivitas."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "RTM-S1",
+        "title": "Agenda, peserta, dan masukan",
+        "targets": [
+          "3",
+          "4",
+          "5",
+          "51"
+        ],
+        "prompt": "Nomor/tanggal rapat, pimpinan, peserta, agenda, dokumen masukan, hasil audit, serta status keputusan rapat sebelumnya."
+      },
+      {
+        "id": "RTM-S2",
+        "title": "Tinjauan capaian dan indikator",
+        "targets": [
+          "3",
+          "50",
+          "52"
+        ],
+        "prompt": "Bahas target, realisasi, seri waktu, IKU/IKT, capaian VMTS, metode pengukuran, dan kualitas data yang digunakan."
+      },
+      {
+        "id": "RTM-S3",
+        "title": "Tata kelola dan sumber daya",
+        "targets": [
+          "4",
+          "5",
+          "8"
+        ],
+        "prompt": "Evaluasi efektivitas organisasi, keputusan, konflik, transparansi, efisiensi anggaran, risiko, dan kecukupan sumber daya."
+      },
+      {
+        "id": "RTM-S4",
+        "title": "Analisis dan keputusan perbaikan",
+        "targets": [
+          "51",
+          "52"
+        ],
+        "prompt": "Catat faktor keberhasilan/penghambat, akar masalah, alternatif solusi, keputusan, peningkatan standar, dan dasar pemilihannya."
+      },
+      {
+        "id": "RTM-S5",
+        "title": "Program dan pemantauan",
+        "targets": [
+          "50",
+          "51",
+          "56"
+        ],
+        "prompt": "Tetapkan tindakan, indikator keberhasilan, target, anggaran/sumber daya, PIC, tenggat, mekanisme pemantauan, dan bukti efektivitas."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "3",
+        "title": "Pemahaman dan capaian VMTS",
+        "group": 0,
+        "needs": [
+          "SOS",
+          "RTM"
+        ],
+        "page": 3
+      },
+      {
+        "id": "4",
+        "title": "Sistem tata pamong",
+        "group": 1,
+        "needs": [
+          "ORG",
+          "RTM"
+        ],
+        "page": 4
+      },
+      {
+        "id": "5",
+        "title": "Kepemimpinan dan manajemen",
+        "group": 1,
+        "needs": [
+          "ORG",
+          "RTM"
+        ],
+        "page": 5
+      },
+      {
+        "id": "8",
+        "title": "Pengelolaan keuangan",
+        "group": 1,
+        "needs": [
+          "DANA",
+          "RTM"
+        ],
+        "page": 8
+      },
+      {
+        "id": "50",
+        "title": "Indikator kinerja tambahan",
+        "group": 6,
+        "needs": [
+          "SPMI",
+          "RTM"
+        ],
+        "page": 31
+      },
+      {
+        "id": "51",
+        "title": "PPEPP dan audit internal",
+        "group": 6,
+        "needs": [
+          "SPMI",
+          "AMI",
+          "RTM"
+        ],
+        "page": 32
+      },
+      {
+        "id": "52",
+        "title": "Evaluasi capaian kinerja",
+        "group": 6,
+        "needs": [
+          "OBE",
+          "AMI",
+          "RTM"
+        ],
+        "page": 33
+      },
+      {
+        "id": "56",
+        "title": "Program pengembangan berkelanjutan",
+        "group": 7,
+        "needs": [
+          "RENJA",
+          "DANA",
+          "RTM"
+        ],
+        "page": 37
+      }
+    ],
+    "attachments": [
+      "Undangan, agenda, daftar hadir",
+      "Bahan tinjauan dan risalah disahkan",
+      "Daftar tindakan, bukti penyelesaian, dan evaluasi efektivitas"
+    ],
+    "dataRule": "Pisahkan keputusan yang baru ditetapkan dari tindakan yang telah selesai dan efektif; sertakan bukti masing-masing status.",
+    "columns": [
+      "Agenda/temuan",
+      "Analisis dan keputusan",
+      "Target/sumber daya",
+      "PIC dan tenggat",
+      "Bukti pemantauan"
+    ]
+  },
+  {
+    "code": "MITRA",
+    "templateCode": "TPL-MITRA",
+    "version": "1.0.0",
+    "title": "Portofolio kerja sama dan manfaat",
+    "role": "Kaprodi",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_MITRA_v1_0_0.docx",
+    "href": "/templates/TPL_MITRA_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "MITRA-S1",
+        "title": "Register dan relevansi kemitraan",
+        "targets": [
+          "6"
+        ],
+        "prompt": "Nomor MoU/MoA/IA, mitra, tingkat internasional/nasional/wilayah, periode, bidang kerja sama, serta kaitan dengan visi dan tridharma."
+      },
+      {
+        "id": "MITRA-S2",
+        "title": "Pelaksanaan dan manfaat",
+        "targets": [
+          "7"
+        ],
+        "prompt": "Kegiatan nyata, tanggal, peserta, penggunaan fasilitas, luaran, peningkatan kinerja, dan kontribusi bagi prodi."
+      },
+      {
+        "id": "MITRA-S3",
+        "title": "Praktisi dalam pembelajaran",
+        "targets": [
+          "27"
+        ],
+        "prompt": "Identitas/kompetensi praktisi, SK/kontrak, mata kuliah kompetensi, beban mengajar, jam pelaksanaan, dan bukti keterlibatan."
+      },
+      {
+        "id": "MITRA-S4",
+        "title": "Adopsi karya dosen/mahasiswa",
+        "targets": [
+          "34",
+          "41"
+        ],
+        "prompt": "Identifikasi produk/jasa, pencipta dan afiliasi, peran mahasiswa/DTPS, pengguna, tanggal/bentuk adopsi, serta bukti pemanfaatan."
+      },
+      {
+        "id": "MITRA-S5",
+        "title": "Evaluasi dan keberlanjutan",
+        "targets": [
+          "6",
+          "7",
+          "27",
+          "34",
+          "41"
+        ],
+        "prompt": "Nilai kepuasan/manfaat mitra, kendala, status perjanjian, dampak terukur, rencana keberlanjutan, PIC, dan tenggat."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "MITRA-S1",
+        "title": "Register dan relevansi kemitraan",
+        "targets": [
+          "6"
+        ],
+        "prompt": "Nomor MoU/MoA/IA, mitra, tingkat internasional/nasional/wilayah, periode, bidang kerja sama, serta kaitan dengan visi dan tridharma."
+      },
+      {
+        "id": "MITRA-S2",
+        "title": "Pelaksanaan dan manfaat",
+        "targets": [
+          "7"
+        ],
+        "prompt": "Kegiatan nyata, tanggal, peserta, penggunaan fasilitas, luaran, peningkatan kinerja, dan kontribusi bagi prodi."
+      },
+      {
+        "id": "MITRA-S3",
+        "title": "Praktisi dalam pembelajaran",
+        "targets": [
+          "27"
+        ],
+        "prompt": "Identitas/kompetensi praktisi, SK/kontrak, mata kuliah kompetensi, beban mengajar, jam pelaksanaan, dan bukti keterlibatan."
+      },
+      {
+        "id": "MITRA-S4",
+        "title": "Adopsi karya dosen/mahasiswa",
+        "targets": [
+          "34",
+          "41"
+        ],
+        "prompt": "Identifikasi produk/jasa, pencipta dan afiliasi, peran mahasiswa/DTPS, pengguna, tanggal/bentuk adopsi, serta bukti pemanfaatan."
+      },
+      {
+        "id": "MITRA-S5",
+        "title": "Evaluasi dan keberlanjutan",
+        "targets": [
+          "6",
+          "7",
+          "27",
+          "34",
+          "41"
+        ],
+        "prompt": "Nilai kepuasan/manfaat mitra, kendala, status perjanjian, dampak terukur, rencana keberlanjutan, PIC, dan tenggat."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "6",
+        "title": "Relevansi dan tingkat kerja sama",
+        "group": 1,
+        "needs": [
+          "MITRA"
+        ],
+        "page": 6
+      },
+      {
+        "id": "7",
+        "title": "Pelaksanaan kerja sama",
+        "group": 1,
+        "needs": [
+          "MITRA",
+          "PUAS"
+        ],
+        "page": 7
+      },
+      {
+        "id": "27",
+        "title": "Dosen industri/praktisi",
+        "group": 3,
+        "needs": [
+          "SDM",
+          "KUR",
+          "MITRA"
+        ],
+        "page": 18
+      },
+      {
+        "id": "34",
+        "title": "Produk/jasa DTPS teradopsi",
+        "group": 3,
+        "needs": [
+          "RISET",
+          "PKM",
+          "MITRA"
+        ],
+        "page": 22
+      },
+      {
+        "id": "41",
+        "title": "Karya mahasiswa teradopsi",
+        "group": 5,
+        "needs": [
+          "MHS",
+          "MITRA"
+        ],
+        "page": 27
+      }
+    ],
+    "attachments": [
+      "Perjanjian berlaku",
+      "Laporan pelaksanaan dan daftar peserta",
+      "Konfirmasi manfaat/adopsi serta evaluasi mitra"
+    ],
+    "dataRule": "Perjanjian dan pelaksanaan dicatat terpisah. Produk dosen dan mahasiswa diberi penanda agar tidak dihitung ganda.",
+    "columns": [
+      "Mitra/perjanjian",
+      "Pelaksanaan dan periode",
+      "Luaran/manfaat",
+      "Prodi/pencipta terkait",
+      "Lokasi bukti"
+    ]
+  },
+  {
+    "code": "DANA",
+    "templateCode": "TPL-DANA",
+    "version": "1.0.0",
+    "title": "Anggaran dan realisasi tridharma",
+    "role": "Kajur",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_DANA_v1_0_0.docx",
+    "href": "/templates/TPL_DANA_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "DANA-S1",
+        "title": "Ruang lingkup dan sumber",
+        "targets": [
+          "8"
+        ],
+        "prompt": "Unit, tahun anggaran, sumber dana, pejabat penanggung jawab, dasar anggaran, dan hubungan dengan rencana kerja."
+      },
+      {
+        "id": "DANA-S2",
+        "title": "Operasional pendidikan",
+        "targets": [
+          "9"
+        ],
+        "prompt": "Rekam realisasi dana operasional dan jumlah mahasiswa per tahun; jelaskan definisi biaya, pembagi, serta rerata tiga tahun."
+      },
+      {
+        "id": "DANA-S3",
+        "title": "Penelitian dan PkM",
+        "targets": [
+          "10",
+          "11"
+        ],
+        "prompt": "Pisahkan dana penelitian dan PkM, tahun, proyek, sumber, jumlah DTPS yang digunakan sebagai pembagi, dan rerata tiga tahun."
+      },
+      {
+        "id": "DANA-S4",
+        "title": "Pengendalian dan audit",
+        "targets": [
+          "8"
+        ],
+        "prompt": "Uraikan transparansi, kepatuhan, efisiensi/efektivitas, pengelolaan risiko, pemeriksaan internal/eksternal, dan penyelesaian temuannya."
+      },
+      {
+        "id": "DANA-S5",
+        "title": "Kecukupan dan kesinambungan",
+        "targets": [
+          "56"
+        ],
+        "prompt": "Hubungkan alokasi/realisasi dengan program pengembangan, kebutuhan sumber daya, prioritas, kepastian pendanaan, dan tindak lanjut."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "DANA-S1",
+        "title": "Ruang lingkup dan sumber",
+        "targets": [
+          "8"
+        ],
+        "prompt": "Unit, tahun anggaran, sumber dana, pejabat penanggung jawab, dasar anggaran, dan hubungan dengan rencana kerja."
+      },
+      {
+        "id": "DANA-S2",
+        "title": "Operasional pendidikan",
+        "targets": [
+          "9"
+        ],
+        "prompt": "Rekam realisasi dana operasional dan jumlah mahasiswa per tahun; jelaskan definisi biaya, pembagi, serta rerata tiga tahun."
+      },
+      {
+        "id": "DANA-S3",
+        "title": "Penelitian dan PkM",
+        "targets": [
+          "10",
+          "11"
+        ],
+        "prompt": "Pisahkan dana penelitian dan PkM, tahun, proyek, sumber, jumlah DTPS yang digunakan sebagai pembagi, dan rerata tiga tahun."
+      },
+      {
+        "id": "DANA-S4",
+        "title": "Pengendalian dan audit",
+        "targets": [
+          "8"
+        ],
+        "prompt": "Uraikan transparansi, kepatuhan, efisiensi/efektivitas, pengelolaan risiko, pemeriksaan internal/eksternal, dan penyelesaian temuannya."
+      },
+      {
+        "id": "DANA-S5",
+        "title": "Kecukupan dan kesinambungan",
+        "targets": [
+          "56"
+        ],
+        "prompt": "Hubungkan alokasi/realisasi dengan program pengembangan, kebutuhan sumber daya, prioritas, kepastian pendanaan, dan tindak lanjut."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "8",
+        "title": "Pengelolaan keuangan",
+        "group": 1,
+        "needs": [
+          "DANA",
+          "RTM"
+        ],
+        "page": 8
+      },
+      {
+        "id": "9",
+        "title": "Biaya operasional pendidikan",
+        "group": 1,
+        "needs": [
+          "DANA",
+          "MHS"
+        ],
+        "page": 8
+      },
+      {
+        "id": "10",
+        "title": "Pendanaan penelitian",
+        "group": 1,
+        "needs": [
+          "DANA",
+          "RISET"
+        ],
+        "page": 8
+      },
+      {
+        "id": "11",
+        "title": "Pendanaan PkM",
+        "group": 1,
+        "needs": [
+          "DANA",
+          "PKM"
+        ],
+        "page": 8
+      },
+      {
+        "id": "56",
+        "title": "Program pengembangan berkelanjutan",
+        "group": 7,
+        "needs": [
+          "RENJA",
+          "DANA",
+          "RTM"
+        ],
+        "page": 37
+      }
+    ],
+    "attachments": [
+      "Rencana dan realisasi anggaran yang disahkan",
+      "Rincian dana pendidikan/penelitian/PkM",
+      "Data pembagi dan hasil audit"
+    ],
+    "dataRule": "Cantumkan rupiah penuh, tahun, numerator dan denominator. Pembagi nol diberi keterangan tidak dapat dihitung; gunakan sumber keuangan resmi.",
+    "columns": [
+      "Tahun/jenis dana",
+      "Anggaran (Rp)",
+      "Realisasi (Rp)",
+      "Pembagi dan definisi",
+      "Sumber/verifikasi"
+    ]
+  },
+  {
+    "code": "KUR",
+    "templateCode": "TPL-KUR",
+    "version": "1.0.0",
+    "title": "Kurikulum dan pemetaan OBE",
+    "role": "Kaprodi",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_KUR_v1_0_0.docx",
+    "href": "/templates/TPL_KUR_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "KUR-S1",
+        "title": "Landasan dan identitas",
+        "targets": [
+          "1",
+          "12"
+        ],
+        "prompt": "Nomor penetapan, periode/cohort berlaku, visi keilmuan, VMTS UPPS, kebutuhan pengguna, serta dasar keunggulan kurikulum."
+      },
+      {
+        "id": "KUR-S2",
+        "title": "Profil lulusan dan CPL",
+        "targets": [
+          "13",
+          "14"
+        ],
+        "prompt": "Tuliskan tujuan/PPM, profil pekerjaan, CPL, dasar kompetensi, kebutuhan industri, etika, komunikasi, kerja tim, serta kesesuaian perkembangan teknologi."
+      },
+      {
+        "id": "KUR-S3",
+        "title": "Peta mata kuliah dan asesmen",
+        "targets": [
+          "13",
+          "14"
+        ],
+        "prompt": "Hubungkan profil–CPL–mata kuliah–CPMK–asesmen, tunjukkan kontribusi dan metode pengukuran CPL, serta penanggung jawab datanya."
+      },
+      {
+        "id": "KUR-S4",
+        "title": "Komposisi teori dan praktik",
+        "targets": [
+          "18"
+        ],
+        "prompt": "Catat SKS dan jam teori/praktikum/praktik lapangan, definisi jam, total JP dan JB, serta metode penetapan proporsi praktik."
+      },
+      {
+        "id": "KUR-S5",
+        "title": "Praktisi dan pemutakhiran",
+        "targets": [
+          "12",
+          "14",
+          "27"
+        ],
+        "prompt": "Catat keterlibatan pengguna/pakar, evaluasi dan siklus tinjauan, mata kuliah praktisi, masukan, perubahan, dan alasan penyesuaian."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "KUR-S1",
+        "title": "Landasan dan identitas",
+        "targets": [
+          "1",
+          "12"
+        ],
+        "prompt": "Nomor penetapan, periode/cohort berlaku, visi keilmuan, VMTS UPPS, kebutuhan pengguna, serta dasar keunggulan kurikulum."
+      },
+      {
+        "id": "KUR-S2",
+        "title": "Profil lulusan dan CPL",
+        "targets": [
+          "13",
+          "14"
+        ],
+        "prompt": "Tuliskan tujuan/PPM, profil pekerjaan, CPL, dasar kompetensi, kebutuhan industri, etika, komunikasi, kerja tim, serta kesesuaian perkembangan teknologi."
+      },
+      {
+        "id": "KUR-S3",
+        "title": "Peta mata kuliah dan asesmen",
+        "targets": [
+          "13",
+          "14"
+        ],
+        "prompt": "Hubungkan profil–CPL–mata kuliah–CPMK–asesmen, tunjukkan kontribusi dan metode pengukuran CPL, serta penanggung jawab datanya."
+      },
+      {
+        "id": "KUR-S4",
+        "title": "Komposisi teori dan praktik",
+        "targets": [
+          "18"
+        ],
+        "prompt": "Catat SKS dan jam teori/praktikum/praktik lapangan, definisi jam, total JP dan JB, serta metode penetapan proporsi praktik."
+      },
+      {
+        "id": "KUR-S5",
+        "title": "Praktisi dan pemutakhiran",
+        "targets": [
+          "12",
+          "14",
+          "27"
+        ],
+        "prompt": "Catat keterlibatan pengguna/pakar, evaluasi dan siklus tinjauan, mata kuliah praktisi, masukan, perubahan, dan alasan penyesuaian."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "1",
+        "title": "Kekhasan VMTS",
+        "group": 0,
+        "needs": [
+          "VMTS",
+          "KUR"
+        ],
+        "page": 2
+      },
+      {
+        "id": "12",
+        "title": "Pemutakhiran kurikulum",
+        "group": 2,
+        "needs": [
+          "KUR",
+          "FGD"
+        ],
+        "page": 9
+      },
+      {
+        "id": "13",
+        "title": "Profil lulusan dan CPL",
+        "group": 2,
+        "needs": [
+          "KUR",
+          "OBE",
+          "PENGGUNA"
+        ],
+        "page": 9
+      },
+      {
+        "id": "14",
+        "title": "Kesesuaian dan tinjauan CPL",
+        "group": 2,
+        "needs": [
+          "KUR",
+          "OBE",
+          "FGD"
+        ],
+        "page": 10
+      },
+      {
+        "id": "18",
+        "title": "Pembelajaran praktik",
+        "group": 2,
+        "needs": [
+          "KUR",
+          "AJAR"
+        ],
+        "page": 14
+      },
+      {
+        "id": "27",
+        "title": "Dosen industri/praktisi",
+        "group": 3,
+        "needs": [
+          "SDM",
+          "KUR",
+          "MITRA"
+        ],
+        "page": 18
+      }
+    ],
+    "attachments": [
+      "SK kurikulum dan buku kurikulum",
+      "Matriks OBE dan rekap beban/jam",
+      "Risalah reviu, masukan pengguna/pakar, dan bukti praktisi"
+    ],
+    "dataRule": "Pisahkan kurikulum/cohort yang berbeda. Jumlah jam dan SKS direkonsiliasi dengan dokumen penetapan; rumus proporsi memakai definisi konsisten.",
+    "columns": [
+      "MK dan kode",
+      "CPL/CPMK terkait",
+      "SKS dan jam praktik",
+      "Metode asesmen",
+      "Praktisi/versi RPS"
+    ]
+  },
+  {
+    "code": "RPS",
+    "templateCode": "TPL-RPS",
+    "version": "1.0.0",
+    "title": "RPS dan hasil peninjauannya",
+    "role": "Dosen",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_RPS_v1_0_0.docx",
+    "href": "/templates/TPL_RPS_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "RPS-S1",
+        "title": "Identitas mata kuliah",
+        "targets": [
+          "15"
+        ],
+        "prompt": "Nama prodi; nama dan kode MK; semester; SKS; dosen pengampu; versi; cohort; tanggal penyusunan/reviu; serta pengesah."
+      },
+      {
+        "id": "RPS-S2",
+        "title": "Capaian, bahan kajian, dan rencana",
+        "targets": [
+          "15"
+        ],
+        "prompt": "CPL yang dibebankan, CPMK, kemampuan akhir tiap tahap, bahan kajian, metode, alokasi waktu, pengalaman belajar/tugas, dan referensi."
+      },
+      {
+        "id": "RPS-S3",
+        "title": "Rencana asesmen dan akses",
+        "targets": [
+          "15"
+        ],
+        "prompt": "Kriteria, indikator, bobot, rubrik/instrumen, jadwal asesmen, metode umpan balik, tautan akses mahasiswa, serta bukti pelaksanaan konsisten."
+      },
+      {
+        "id": "RPS-S4",
+        "title": "Integrasi hasil penelitian/PkM",
+        "targets": [
+          "17"
+        ],
+        "prompt": "Identitas hasil, sumber/luaran, topik bahan ajar, relevansi CPL, keunggulan prodi, mata kuliah inti, dan lokasi integrasi dalam RPS/bahan ajar."
+      },
+      {
+        "id": "RPS-S5",
+        "title": "Peninjauan dan perubahan",
+        "targets": [
+          "15"
+        ],
+        "prompt": "Analisis CPL, kesesuaian materi/metode, tinjauan penilaian, perubahan materi/kurikulum, tanggal dan pihak peninjau, serta tindak lanjut."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "RPS-S1",
+        "title": "Identitas mata kuliah",
+        "targets": [
+          "15"
+        ],
+        "prompt": "Nama prodi; nama dan kode MK; semester; SKS; dosen pengampu; versi; cohort; tanggal penyusunan/reviu; serta pengesah."
+      },
+      {
+        "id": "RPS-S2",
+        "title": "Capaian, bahan kajian, dan rencana",
+        "targets": [
+          "15"
+        ],
+        "prompt": "CPL yang dibebankan, CPMK, kemampuan akhir tiap tahap, bahan kajian, metode, alokasi waktu, pengalaman belajar/tugas, dan referensi."
+      },
+      {
+        "id": "RPS-S3",
+        "title": "Rencana asesmen dan akses",
+        "targets": [
+          "15"
+        ],
+        "prompt": "Kriteria, indikator, bobot, rubrik/instrumen, jadwal asesmen, metode umpan balik, tautan akses mahasiswa, serta bukti pelaksanaan konsisten."
+      },
+      {
+        "id": "RPS-S4",
+        "title": "Integrasi hasil penelitian/PkM",
+        "targets": [
+          "17"
+        ],
+        "prompt": "Identitas hasil, sumber/luaran, topik bahan ajar, relevansi CPL, keunggulan prodi, mata kuliah inti, dan lokasi integrasi dalam RPS/bahan ajar."
+      },
+      {
+        "id": "RPS-S5",
+        "title": "Peninjauan dan perubahan",
+        "targets": [
+          "15"
+        ],
+        "prompt": "Analisis CPL, kesesuaian materi/metode, tinjauan penilaian, perubahan materi/kurikulum, tanggal dan pihak peninjau, serta tindak lanjut."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "15",
+        "title": "RPS dan peninjauannya",
+        "group": 2,
+        "needs": [
+          "RPS"
+        ],
+        "page": 11
+      },
+      {
+        "id": "17",
+        "title": "Integrasi penelitian/PkM",
+        "group": 2,
+        "needs": [
+          "RPS",
+          "RISET",
+          "PKM"
+        ],
+        "page": 14
+      }
+    ],
+    "attachments": [
+      "RPS yang disahkan sesuai format institusi",
+      "Rubrik, instrumen dan bukti akses mahasiswa",
+      "Bahan ajar integrasi serta hasil peninjauan"
+    ],
+    "dataRule": "Jika institusi memiliki format RPS baku, lampirkan format yang berlaku dan isi lembar ketercakupan ini. Semua komponen RPS dan bukti tinjauan harus dapat ditelusuri.",
+    "columns": [
+      "Tahap/pertemuan",
+      "CPMK/kemampuan akhir",
+      "Bahan, metode, waktu",
+      "Tugas dan asesmen",
+      "Referensi/sumber integrasi"
+    ]
+  },
+  {
+    "code": "AJAR",
+    "templateCode": "TPL-AJAR",
+    "version": "1.0.0",
+    "title": "Pelaksanaan pembelajaran dan praktik",
+    "role": "Dosen",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_AJAR_v1_0_0.docx",
+    "href": "/templates/TPL_AJAR_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "AJAR-S1",
+        "title": "Identitas dan rencana",
+        "targets": [
+          "16"
+        ],
+        "prompt": "MK, kode, semester, cohort, kelas, dosen, RPS versi berlaku, jumlah mahasiswa, serta rencana pelaksanaan."
+      },
+      {
+        "id": "AJAR-S2",
+        "title": "Realisasi proses belajar",
+        "targets": [
+          "16"
+        ],
+        "prompt": "Tanggal/pertemuan, CPMK, materi, metode, media/sumber belajar, interaksi dosen–mahasiswa, tugas, dan pembelajaran analitis/kritis."
+      },
+      {
+        "id": "AJAR-S3",
+        "title": "Realisasi praktik",
+        "targets": [
+          "18"
+        ],
+        "prompt": "Jenis praktik, lokasi, jam efektif, peserta, alat, pembimbing, keselamatan, serta rekonsiliasi jam praktik dan total jam pembelajaran."
+      },
+      {
+        "id": "AJAR-S4",
+        "title": "Asesmen dan bukti hasil",
+        "targets": [
+          "16"
+        ],
+        "prompt": "Instrumen/rubrik, hasil pekerjaan, rekap nilai, umpan balik, keterkaitan CPL/CPMK, serta pemeriksaan konsistensi data."
+      },
+      {
+        "id": "AJAR-S5",
+        "title": "Monitoring dan perbaikan",
+        "targets": [
+          "16"
+        ],
+        "prompt": "Tinjau kesesuaian realisasi dengan RPS, efektivitas metode, penyimpangan, peluang perbaikan, tindakan dan bukti hasilnya."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "AJAR-S1",
+        "title": "Identitas dan rencana",
+        "targets": [
+          "16"
+        ],
+        "prompt": "MK, kode, semester, cohort, kelas, dosen, RPS versi berlaku, jumlah mahasiswa, serta rencana pelaksanaan."
+      },
+      {
+        "id": "AJAR-S2",
+        "title": "Realisasi proses belajar",
+        "targets": [
+          "16"
+        ],
+        "prompt": "Tanggal/pertemuan, CPMK, materi, metode, media/sumber belajar, interaksi dosen–mahasiswa, tugas, dan pembelajaran analitis/kritis."
+      },
+      {
+        "id": "AJAR-S3",
+        "title": "Realisasi praktik",
+        "targets": [
+          "18"
+        ],
+        "prompt": "Jenis praktik, lokasi, jam efektif, peserta, alat, pembimbing, keselamatan, serta rekonsiliasi jam praktik dan total jam pembelajaran."
+      },
+      {
+        "id": "AJAR-S4",
+        "title": "Asesmen dan bukti hasil",
+        "targets": [
+          "16"
+        ],
+        "prompt": "Instrumen/rubrik, hasil pekerjaan, rekap nilai, umpan balik, keterkaitan CPL/CPMK, serta pemeriksaan konsistensi data."
+      },
+      {
+        "id": "AJAR-S5",
+        "title": "Monitoring dan perbaikan",
+        "targets": [
+          "16"
+        ],
+        "prompt": "Tinjau kesesuaian realisasi dengan RPS, efektivitas metode, penyimpangan, peluang perbaikan, tindakan dan bukti hasilnya."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "16",
+        "title": "Proses pembelajaran",
+        "group": 2,
+        "needs": [
+          "AJAR",
+          "OBE"
+        ],
+        "page": 13
+      },
+      {
+        "id": "18",
+        "title": "Pembelajaran praktik",
+        "group": 2,
+        "needs": [
+          "KUR",
+          "AJAR"
+        ],
+        "page": 14
+      }
+    ],
+    "attachments": [
+      "Jurnal dan presensi",
+      "Sampel tugas/rubrik/hasil asesmen",
+      "Rekap jam praktik serta monitoring dan tindak lanjut"
+    ],
+    "dataRule": "Jurnal mencatat realisasi. Selisih terhadap rencana dijelaskan; arsip nilai individu dan identitas mahasiswa dibatasi bagi pihak berwenang.",
+    "columns": [
+      "Tanggal/pertemuan",
+      "CPMK dan materi",
+      "Metode/jam praktik",
+      "Asesmen/umpan balik",
+      "Lokasi bukti"
+    ]
+  },
+  {
+    "code": "OBE",
+    "templateCode": "TPL-OBE",
+    "version": "1.0.0",
+    "title": "Pengukuran CPL dan evaluasi pembelajaran",
+    "role": "Kaprodi",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_OBE_v1_0_0.docx",
+    "href": "/templates/TPL_OBE_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "OBE-S1",
+        "title": "Cakupan dan standar",
+        "targets": [
+          "13",
+          "14"
+        ],
+        "prompt": "Prodi, cohort, kurikulum, periode asesmen, profil/CPL/indikator, target, dasar penetapan, dan pihak penanggung jawab."
+      },
+      {
+        "id": "OBE-S2",
+        "title": "Sumber dan prosedur pengukuran",
+        "targets": [
+          "13",
+          "16"
+        ],
+        "prompt": "MK/CPMK/asesmen sumber, rubrik, skala, bobot, populasi mahasiswa, data valid, agregasi, dan penanganan data hilang."
+      },
+      {
+        "id": "OBE-S3",
+        "title": "Capaian dan tinjauan CPL",
+        "targets": [
+          "13",
+          "14",
+          "16"
+        ],
+        "prompt": "Sajikan capaian tiap CPL dan cohort, target, kesenjangan, tren, kesesuaian kompetensi, validitas bukti, serta hasil reviu CPL."
+      },
+      {
+        "id": "OBE-S4",
+        "title": "Analisis kinerja dan akar masalah",
+        "targets": [
+          "52"
+        ],
+        "prompt": "Jelaskan metode evaluasi, faktor pendukung/penghambat, akar masalah, triangulasi dengan bukti lain, serta tinjauan rutin."
+      },
+      {
+        "id": "OBE-S5",
+        "title": "Tindakan dan efektivitas",
+        "targets": [
+          "14",
+          "16",
+          "52"
+        ],
+        "prompt": "Tetapkan perubahan pembelajaran/asesmen/kurikulum, PIC, target, tenggat, sumber daya, hasil pemantauan, dan diseminasi."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "OBE-S1",
+        "title": "Cakupan dan standar",
+        "targets": [
+          "13",
+          "14"
+        ],
+        "prompt": "Prodi, cohort, kurikulum, periode asesmen, profil/CPL/indikator, target, dasar penetapan, dan pihak penanggung jawab."
+      },
+      {
+        "id": "OBE-S2",
+        "title": "Sumber dan prosedur pengukuran",
+        "targets": [
+          "13",
+          "16"
+        ],
+        "prompt": "MK/CPMK/asesmen sumber, rubrik, skala, bobot, populasi mahasiswa, data valid, agregasi, dan penanganan data hilang."
+      },
+      {
+        "id": "OBE-S3",
+        "title": "Capaian dan tinjauan CPL",
+        "targets": [
+          "13",
+          "14",
+          "16"
+        ],
+        "prompt": "Sajikan capaian tiap CPL dan cohort, target, kesenjangan, tren, kesesuaian kompetensi, validitas bukti, serta hasil reviu CPL."
+      },
+      {
+        "id": "OBE-S4",
+        "title": "Analisis kinerja dan akar masalah",
+        "targets": [
+          "52"
+        ],
+        "prompt": "Jelaskan metode evaluasi, faktor pendukung/penghambat, akar masalah, triangulasi dengan bukti lain, serta tinjauan rutin."
+      },
+      {
+        "id": "OBE-S5",
+        "title": "Tindakan dan efektivitas",
+        "targets": [
+          "14",
+          "16",
+          "52"
+        ],
+        "prompt": "Tetapkan perubahan pembelajaran/asesmen/kurikulum, PIC, target, tenggat, sumber daya, hasil pemantauan, dan diseminasi."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "13",
+        "title": "Profil lulusan dan CPL",
+        "group": 2,
+        "needs": [
+          "KUR",
+          "OBE",
+          "PENGGUNA"
+        ],
+        "page": 9
+      },
+      {
+        "id": "14",
+        "title": "Kesesuaian dan tinjauan CPL",
+        "group": 2,
+        "needs": [
+          "KUR",
+          "OBE",
+          "FGD"
+        ],
+        "page": 10
+      },
+      {
+        "id": "16",
+        "title": "Proses pembelajaran",
+        "group": 2,
+        "needs": [
+          "AJAR",
+          "OBE"
+        ],
+        "page": 13
+      },
+      {
+        "id": "52",
+        "title": "Evaluasi capaian kinerja",
+        "group": 6,
+        "needs": [
+          "OBE",
+          "AMI",
+          "RTM"
+        ],
+        "page": 33
+      }
+    ],
+    "attachments": [
+      "Pemetaan CPL–CPMK–asesmen",
+      "Rubrik, data agregasi, dan jejak perhitungan",
+      "Risalah evaluasi dan bukti tindakan"
+    ],
+    "dataRule": "Cantumkan versi metode, bobot dan pembagi. Rekonsiliasi nilai sumber sebelum agregasi; jangan menyamakan kelengkapan pengisian dengan ketercapaian CPL.",
+    "columns": [
+      "CPL/cohort",
+      "Target dan dasar",
+      "Capaian/data valid",
+      "Kesenjangan/penyebab",
+      "Tindakan dan PIC"
+    ]
+  },
+  {
+    "code": "RISET",
+    "templateCode": "TPL-RISET",
+    "version": "1.0.0",
+    "title": "Portofolio penelitian dan luaran",
+    "role": "Dosen",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_RISET_v1_0_0.docx",
+    "href": "/templates/TPL_RISET_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "RISET-S1",
+        "title": "Arah dan keselarasan",
+        "targets": [
+          "20"
+        ],
+        "prompt": "Peta jalan, VMTS/visi keilmuan terkait, tema dosen/mahasiswa, mekanisme penilaian kesesuaian, dan hasil evaluasi berkala."
+      },
+      {
+        "id": "RISET-S2",
+        "title": "Register kegiatan dan pendanaan",
+        "targets": [
+          "10",
+          "30"
+        ],
+        "prompt": "Judul/ID proyek, ketua/anggota DTPS, mahasiswa, tahun, sumber/tingkat pendanaan, nilai dana, kontrak, dan status pelaksanaan."
+      },
+      {
+        "id": "RISET-S3",
+        "title": "Luaran dan penyebarluasan",
+        "targets": [
+          "32",
+          "33"
+        ],
+        "prompt": "Publikasi/presentasi/pameran, DOI/identitas, penerbit/penyelenggara, tahun, penulis, HKI/luaran lain, dan bukti relevansi."
+      },
+      {
+        "id": "RISET-S4",
+        "title": "Adopsi dan integrasi pembelajaran",
+        "targets": [
+          "17",
+          "34"
+        ],
+        "prompt": "Produk/jasa, mitra pengguna, bukti adopsi, peran dosen/mahasiswa, bahan ajar/MK/CPL terkait, serta lokasi integrasi."
+      },
+      {
+        "id": "RISET-S5",
+        "title": "Analisis dan pengendalian",
+        "targets": [
+          "20",
+          "30",
+          "32",
+          "33",
+          "34"
+        ],
+        "prompt": "Rekap tiga tahun, pembagi DTPS, deduplikasi proyek/luaran, dampak, kendala, perbaikan peta jalan, PIC, dan tenggat."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "RISET-S1",
+        "title": "Arah dan keselarasan",
+        "targets": [
+          "20"
+        ],
+        "prompt": "Peta jalan, VMTS/visi keilmuan terkait, tema dosen/mahasiswa, mekanisme penilaian kesesuaian, dan hasil evaluasi berkala."
+      },
+      {
+        "id": "RISET-S2",
+        "title": "Register kegiatan dan pendanaan",
+        "targets": [
+          "10",
+          "30"
+        ],
+        "prompt": "Judul/ID proyek, ketua/anggota DTPS, mahasiswa, tahun, sumber/tingkat pendanaan, nilai dana, kontrak, dan status pelaksanaan."
+      },
+      {
+        "id": "RISET-S3",
+        "title": "Luaran dan penyebarluasan",
+        "targets": [
+          "32",
+          "33"
+        ],
+        "prompt": "Publikasi/presentasi/pameran, DOI/identitas, penerbit/penyelenggara, tahun, penulis, HKI/luaran lain, dan bukti relevansi."
+      },
+      {
+        "id": "RISET-S4",
+        "title": "Adopsi dan integrasi pembelajaran",
+        "targets": [
+          "17",
+          "34"
+        ],
+        "prompt": "Produk/jasa, mitra pengguna, bukti adopsi, peran dosen/mahasiswa, bahan ajar/MK/CPL terkait, serta lokasi integrasi."
+      },
+      {
+        "id": "RISET-S5",
+        "title": "Analisis dan pengendalian",
+        "targets": [
+          "20",
+          "30",
+          "32",
+          "33",
+          "34"
+        ],
+        "prompt": "Rekap tiga tahun, pembagi DTPS, deduplikasi proyek/luaran, dampak, kendala, perbaikan peta jalan, PIC, dan tenggat."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "10",
+        "title": "Pendanaan penelitian",
+        "group": 1,
+        "needs": [
+          "DANA",
+          "RISET"
+        ],
+        "page": 8
+      },
+      {
+        "id": "17",
+        "title": "Integrasi penelitian/PkM",
+        "group": 2,
+        "needs": [
+          "RPS",
+          "RISET",
+          "PKM"
+        ],
+        "page": 14
+      },
+      {
+        "id": "20",
+        "title": "Kesesuaian penelitian",
+        "group": 2,
+        "needs": [
+          "RISET"
+        ],
+        "page": 15
+      },
+      {
+        "id": "30",
+        "title": "Kegiatan penelitian DTPS",
+        "group": 3,
+        "needs": [
+          "RISET",
+          "SDM"
+        ],
+        "page": 19
+      },
+      {
+        "id": "32",
+        "title": "Publikasi dan presentasi DTPS",
+        "group": 3,
+        "needs": [
+          "RISET"
+        ],
+        "page": 21
+      },
+      {
+        "id": "33",
+        "title": "Luaran penelitian/PkM",
+        "group": 3,
+        "needs": [
+          "RISET",
+          "PKM"
+        ],
+        "page": 22
+      },
+      {
+        "id": "34",
+        "title": "Produk/jasa DTPS teradopsi",
+        "group": 3,
+        "needs": [
+          "RISET",
+          "PKM",
+          "MITRA"
+        ],
+        "page": 22
+      }
+    ],
+    "attachments": [
+      "Peta jalan, kontrak dan laporan akhir",
+      "Bukti dana dan luaran terverifikasi",
+      "Konfirmasi adopsi serta bahan ajar integrasi"
+    ],
+    "dataRule": "Gunakan ID proyek dan luaran unik. Satu luaran yang terkait beberapa proyek diberi penjelasan atribusi dan tidak digandakan dalam rekap yang sama.",
+    "columns": [
+      "ID/judul dan tahun",
+      "DTPS/mahasiswa",
+      "Dana/sumber",
+      "Luaran/DOI/HKI",
+      "Adopsi/MK terkait"
+    ]
+  },
+  {
+    "code": "PKM",
+    "templateCode": "TPL-PKM",
+    "version": "1.0.0",
+    "title": "Portofolio pengabdian dan dampak",
+    "role": "Dosen",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_PKM_v1_0_0.docx",
+    "href": "/templates/TPL_PKM_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "PKM-S1",
+        "title": "Peta jalan dan kebutuhan masyarakat",
+        "targets": [
+          "21"
+        ],
+        "prompt": "Peta jalan, visi terkait, tema program, dasar kebutuhan mitra, tujuan, sasaran, dan mekanisme evaluasi keselarasan."
+      },
+      {
+        "id": "PKM-S2",
+        "title": "Register kegiatan dan pendanaan",
+        "targets": [
+          "11",
+          "31"
+        ],
+        "prompt": "ID/judul, lokasi, tanggal/tahun, pelaksana DTPS, mitra, sumber/tingkat pendanaan, nilai dana, kontrak, dan status."
+      },
+      {
+        "id": "PKM-S3",
+        "title": "Keterlibatan mahasiswa",
+        "targets": [
+          "22"
+        ],
+        "prompt": "Nama/kode mahasiswa, prodi, judul kegiatan, peran nyata, tanggal, luaran, jumlah judul melibatkan mahasiswa, serta total judul pembagi."
+      },
+      {
+        "id": "PKM-S4",
+        "title": "Luaran, adopsi, dan pembelajaran",
+        "targets": [
+          "17",
+          "33",
+          "34"
+        ],
+        "prompt": "Produk/jasa/HKI/luaran, pengguna, bukti adopsi, bahan ajar/MK/CPL, dan lokasi integrasi hasil PkM."
+      },
+      {
+        "id": "PKM-S5",
+        "title": "Dampak dan perbaikan",
+        "targets": [
+          "21",
+          "22",
+          "31"
+        ],
+        "prompt": "Kondisi awal/akhir mitra, manfaat terukur, cara pengukuran, rekap tiga tahun, kendala, evaluasi, PIC dan tindak lanjut."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "PKM-S1",
+        "title": "Peta jalan dan kebutuhan masyarakat",
+        "targets": [
+          "21"
+        ],
+        "prompt": "Peta jalan, visi terkait, tema program, dasar kebutuhan mitra, tujuan, sasaran, dan mekanisme evaluasi keselarasan."
+      },
+      {
+        "id": "PKM-S2",
+        "title": "Register kegiatan dan pendanaan",
+        "targets": [
+          "11",
+          "31"
+        ],
+        "prompt": "ID/judul, lokasi, tanggal/tahun, pelaksana DTPS, mitra, sumber/tingkat pendanaan, nilai dana, kontrak, dan status."
+      },
+      {
+        "id": "PKM-S3",
+        "title": "Keterlibatan mahasiswa",
+        "targets": [
+          "22"
+        ],
+        "prompt": "Nama/kode mahasiswa, prodi, judul kegiatan, peran nyata, tanggal, luaran, jumlah judul melibatkan mahasiswa, serta total judul pembagi."
+      },
+      {
+        "id": "PKM-S4",
+        "title": "Luaran, adopsi, dan pembelajaran",
+        "targets": [
+          "17",
+          "33",
+          "34"
+        ],
+        "prompt": "Produk/jasa/HKI/luaran, pengguna, bukti adopsi, bahan ajar/MK/CPL, dan lokasi integrasi hasil PkM."
+      },
+      {
+        "id": "PKM-S5",
+        "title": "Dampak dan perbaikan",
+        "targets": [
+          "21",
+          "22",
+          "31"
+        ],
+        "prompt": "Kondisi awal/akhir mitra, manfaat terukur, cara pengukuran, rekap tiga tahun, kendala, evaluasi, PIC dan tindak lanjut."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "11",
+        "title": "Pendanaan PkM",
+        "group": 1,
+        "needs": [
+          "DANA",
+          "PKM"
+        ],
+        "page": 8
+      },
+      {
+        "id": "17",
+        "title": "Integrasi penelitian/PkM",
+        "group": 2,
+        "needs": [
+          "RPS",
+          "RISET",
+          "PKM"
+        ],
+        "page": 14
+      },
+      {
+        "id": "21",
+        "title": "Kesesuaian PkM",
+        "group": 2,
+        "needs": [
+          "PKM"
+        ],
+        "page": 16
+      },
+      {
+        "id": "22",
+        "title": "Pelibatan mahasiswa pada PkM",
+        "group": 2,
+        "needs": [
+          "PKM"
+        ],
+        "page": 16
+      },
+      {
+        "id": "31",
+        "title": "Kegiatan PkM DTPS",
+        "group": 3,
+        "needs": [
+          "PKM",
+          "SDM"
+        ],
+        "page": 20
+      },
+      {
+        "id": "33",
+        "title": "Luaran penelitian/PkM",
+        "group": 3,
+        "needs": [
+          "RISET",
+          "PKM"
+        ],
+        "page": 22
+      },
+      {
+        "id": "34",
+        "title": "Produk/jasa DTPS teradopsi",
+        "group": 3,
+        "needs": [
+          "RISET",
+          "PKM",
+          "MITRA"
+        ],
+        "page": 22
+      }
+    ],
+    "attachments": [
+      "Peta jalan, kontrak, laporan dan dana",
+      "Daftar mahasiswa beserta bukti peran",
+      "Bukti luaran/adopsi/dampak dan integrasi pembelajaran"
+    ],
+    "dataRule": "Bedakan jumlah kegiatan, jumlah judul, dan jumlah peserta. Setiap persentase mencantumkan pembilang, penyebut, periode, dan sumber.",
+    "columns": [
+      "Judul/tahun",
+      "DTPS dan dana",
+      "Mahasiswa/peran",
+      "Mitra/luaran",
+      "Dampak dan bukti"
+    ]
+  },
+  {
+    "code": "SDM",
+    "templateCode": "TPL-SDM",
+    "version": "1.0.0",
+    "title": "Data dosen dan tenaga kependidikan",
+    "role": "Kaprodi",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_SDM_v1_0_0.docx",
+    "href": "/templates/TPL_SDM_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "SDM-S1",
+        "title": "Status dan penugasan personel",
+        "targets": [
+          "23",
+          "28",
+          "38"
+        ],
+        "prompt": "Identitas/kode, status tetap/tidak tetap, homebase/penugasan prodi, keahlian inti, SK, periode, serta penetapan DTPS dan pembaginya."
+      },
+      {
+        "id": "SDM-S2",
+        "title": "Kualifikasi, jabatan dan sertifikasi",
+        "targets": [
+          "24",
+          "25",
+          "26",
+          "28"
+        ],
+        "prompt": "Pendidikan tertinggi, bidang, ijazah, jabatan akademik, tanggal berlaku, kompetensi/profesi/industri, penerbit dan masa berlaku sertifikat."
+      },
+      {
+        "id": "SDM-S3",
+        "title": "Praktisi dan beban kerja",
+        "targets": [
+          "27",
+          "29"
+        ],
+        "prompt": "Praktisi industri, MK kompetensi, jam mengajar, dasar penugasan, BKD per semester, komponen beban, dan rekap rerata."
+      },
+      {
+        "id": "SDM-S4",
+        "title": "Kinerja dan rekognisi",
+        "targets": [
+          "30",
+          "31",
+          "35"
+        ],
+        "prompt": "Kegiatan penelitian/PkM, peran DTPS, pengakuan sesuai bidang, pemberi pengakuan, tingkat, periode tiga tahun, serta bukti sahih."
+      },
+      {
+        "id": "SDM-S5",
+        "title": "Kecukupan dan pengembangan",
+        "targets": [
+          "23",
+          "28",
+          "38"
+        ],
+        "prompt": "Jumlah personel per fungsi, kebutuhan layanan/laboran/teknisi/sistem, data mahasiswa, rasio, kesenjangan, rencana peningkatan dan sumber daya."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "SDM-S1",
+        "title": "Status dan penugasan personel",
+        "targets": [
+          "23",
+          "28",
+          "38"
+        ],
+        "prompt": "Identitas/kode, status tetap/tidak tetap, homebase/penugasan prodi, keahlian inti, SK, periode, serta penetapan DTPS dan pembaginya."
+      },
+      {
+        "id": "SDM-S2",
+        "title": "Kualifikasi, jabatan dan sertifikasi",
+        "targets": [
+          "24",
+          "25",
+          "26",
+          "28"
+        ],
+        "prompt": "Pendidikan tertinggi, bidang, ijazah, jabatan akademik, tanggal berlaku, kompetensi/profesi/industri, penerbit dan masa berlaku sertifikat."
+      },
+      {
+        "id": "SDM-S3",
+        "title": "Praktisi dan beban kerja",
+        "targets": [
+          "27",
+          "29"
+        ],
+        "prompt": "Praktisi industri, MK kompetensi, jam mengajar, dasar penugasan, BKD per semester, komponen beban, dan rekap rerata."
+      },
+      {
+        "id": "SDM-S4",
+        "title": "Kinerja dan rekognisi",
+        "targets": [
+          "30",
+          "31",
+          "35"
+        ],
+        "prompt": "Kegiatan penelitian/PkM, peran DTPS, pengakuan sesuai bidang, pemberi pengakuan, tingkat, periode tiga tahun, serta bukti sahih."
+      },
+      {
+        "id": "SDM-S5",
+        "title": "Kecukupan dan pengembangan",
+        "targets": [
+          "23",
+          "28",
+          "38"
+        ],
+        "prompt": "Jumlah personel per fungsi, kebutuhan layanan/laboran/teknisi/sistem, data mahasiswa, rasio, kesenjangan, rencana peningkatan dan sumber daya."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "23",
+        "title": "Kecukupan DTPS",
+        "group": 3,
+        "needs": [
+          "SDM"
+        ],
+        "page": 17
+      },
+      {
+        "id": "24",
+        "title": "Kualifikasi akademik DTPS",
+        "group": 3,
+        "needs": [
+          "SDM"
+        ],
+        "page": 17
+      },
+      {
+        "id": "25",
+        "title": "Jabatan akademik DTPS",
+        "group": 3,
+        "needs": [
+          "SDM"
+        ],
+        "page": 18
+      },
+      {
+        "id": "26",
+        "title": "Sertifikasi DTPS",
+        "group": 3,
+        "needs": [
+          "SDM"
+        ],
+        "page": 18
+      },
+      {
+        "id": "27",
+        "title": "Dosen industri/praktisi",
+        "group": 3,
+        "needs": [
+          "SDM",
+          "KUR",
+          "MITRA"
+        ],
+        "page": 18
+      },
+      {
+        "id": "28",
+        "title": "Kecukupan tenaga kependidikan",
+        "group": 3,
+        "needs": [
+          "SDM",
+          "LAB"
+        ],
+        "page": 19
+      },
+      {
+        "id": "29",
+        "title": "Beban kerja DTPS",
+        "group": 3,
+        "needs": [
+          "SDM"
+        ],
+        "page": 19
+      },
+      {
+        "id": "30",
+        "title": "Kegiatan penelitian DTPS",
+        "group": 3,
+        "needs": [
+          "RISET",
+          "SDM"
+        ],
+        "page": 19
+      },
+      {
+        "id": "31",
+        "title": "Kegiatan PkM DTPS",
+        "group": 3,
+        "needs": [
+          "PKM",
+          "SDM"
+        ],
+        "page": 20
+      },
+      {
+        "id": "35",
+        "title": "Rekognisi DTPS",
+        "group": 3,
+        "needs": [
+          "SDM"
+        ],
+        "page": 23
+      },
+      {
+        "id": "38",
+        "title": "Rasio mahasiswa–DTPS",
+        "group": 5,
+        "needs": [
+          "MHS",
+          "SDM"
+        ],
+        "page": 25
+      }
+    ],
+    "attachments": [
+      "SK penugasan dan data personel sah",
+      "Ijazah/jabatan/sertifikat dan BKD",
+      "Rekap mahasiswa, kinerja dan rekognisi"
+    ],
+    "dataRule": "Validasi status DTPS sesuai instrumen sebelum menghitung rasio. Identitas pribadi lengkap disimpan sebagai lampiran berakses terbatas.",
+    "columns": [
+      "Kode/status/personel",
+      "Kualifikasi/jabatan",
+      "Sertifikasi/berlaku",
+      "Beban/tugas/kinerja",
+      "Sumber dan periode"
+    ]
+  },
+  {
+    "code": "LAB",
+    "templateCode": "TPL-LAB",
+    "version": "1.0.0",
+    "title": "Inventaris dan kelayakan laboratorium",
+    "role": "Kalab",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_LAB_v1_0_0.docx",
+    "href": "/templates/TPL_LAB_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "LAB-S1",
+        "title": "Peta fasilitas dan kebutuhan",
+        "targets": [
+          "36"
+        ],
+        "prompt": "Daftar ruang kelas, laboratorium, perpustakaan, media elektronik, alat praktik, kapasitas, kebutuhan kurikulum, serta acuan penyelenggaraan."
+      },
+      {
+        "id": "LAB-S2",
+        "title": "Kondisi dan kelayakan",
+        "targets": [
+          "36"
+        ],
+        "prompt": "Kode aset, lokasi, jumlah, kondisi, kalibrasi/pemeliharaan, aksesibilitas, jadwal penggunaan, kapasitas layanan, dan bukti inspeksi."
+      },
+      {
+        "id": "LAB-S3",
+        "title": "Fasilitas pendukung nonakademik",
+        "targets": [
+          "36"
+        ],
+        "prompt": "Kesehatan, konseling, layanan karier, ibadah, kelayakan, kemudahan akses, penanggung jawab unit, dan tautan sumber resmi."
+      },
+      {
+        "id": "LAB-S4",
+        "title": "Personel pendukung",
+        "targets": [
+          "28"
+        ],
+        "prompt": "Laboran/teknisi/administrator, kualifikasi/kompetensi, tugas, jadwal, jumlah kebutuhan, kecukupan layanan, serta koordinasi dengan prodi."
+      },
+      {
+        "id": "LAB-S5",
+        "title": "Evaluasi dan pengembangan",
+        "targets": [
+          "28",
+          "36"
+        ],
+        "prompt": "Analisis kecukupan/mutu/akses, pemanfaatan, kerusakan, prioritas pengadaan/perawatan, biaya, PIC, tenggat, dan bukti tindak lanjut."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "LAB-S1",
+        "title": "Peta fasilitas dan kebutuhan",
+        "targets": [
+          "36"
+        ],
+        "prompt": "Daftar ruang kelas, laboratorium, perpustakaan, media elektronik, alat praktik, kapasitas, kebutuhan kurikulum, serta acuan penyelenggaraan."
+      },
+      {
+        "id": "LAB-S2",
+        "title": "Kondisi dan kelayakan",
+        "targets": [
+          "36"
+        ],
+        "prompt": "Kode aset, lokasi, jumlah, kondisi, kalibrasi/pemeliharaan, aksesibilitas, jadwal penggunaan, kapasitas layanan, dan bukti inspeksi."
+      },
+      {
+        "id": "LAB-S3",
+        "title": "Fasilitas pendukung nonakademik",
+        "targets": [
+          "36"
+        ],
+        "prompt": "Kesehatan, konseling, layanan karier, ibadah, kelayakan, kemudahan akses, penanggung jawab unit, dan tautan sumber resmi."
+      },
+      {
+        "id": "LAB-S4",
+        "title": "Personel pendukung",
+        "targets": [
+          "28"
+        ],
+        "prompt": "Laboran/teknisi/administrator, kualifikasi/kompetensi, tugas, jadwal, jumlah kebutuhan, kecukupan layanan, serta koordinasi dengan prodi."
+      },
+      {
+        "id": "LAB-S5",
+        "title": "Evaluasi dan pengembangan",
+        "targets": [
+          "28",
+          "36"
+        ],
+        "prompt": "Analisis kecukupan/mutu/akses, pemanfaatan, kerusakan, prioritas pengadaan/perawatan, biaya, PIC, tenggat, dan bukti tindak lanjut."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "28",
+        "title": "Kecukupan tenaga kependidikan",
+        "group": 3,
+        "needs": [
+          "SDM",
+          "LAB"
+        ],
+        "page": 19
+      },
+      {
+        "id": "36",
+        "title": "Kecukupan sarana/prasarana",
+        "group": 4,
+        "needs": [
+          "LAB"
+        ],
+        "page": 23
+      }
+    ],
+    "attachments": [
+      "Inventaris dan denah",
+      "Catatan penggunaan/pemeliharaan/inspeksi",
+      "Data layanan nonakademik dan personel pendukung"
+    ],
+    "dataRule": "Kalab mengompilasi fasilitas praktik dan meminta data unit terkait untuk fasilitas lain. Catat tanggal pemeriksaan; foto saja tidak menggantikan data kecukupan dan kelayakan.",
+    "columns": [
+      "Kode/fasilitas/lokasi",
+      "Kapasitas/kebutuhan",
+      "Kondisi dan akses",
+      "Perawatan/personel",
+      "Tindak lanjut/bukti"
+    ]
+  },
+  {
+    "code": "K3L",
+    "templateCode": "TPL-K3L",
+    "version": "1.0.0",
+    "title": "Keselamatan dan lingkungan",
+    "role": "Kalab",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_K3L_v1_0_0.docx",
+    "href": "/templates/TPL_K3L_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "K3L-S1",
+        "title": "Kebijakan dan tata kelola",
+        "targets": [
+          "37"
+        ],
+        "prompt": "Dasar kebijakan K3L berlaku, komitmen kepatuhan, struktur tanggung jawab, SOP kegiatan, penilaian risiko, dan prosedur keadaan darurat."
+      },
+      {
+        "id": "K3L-S2",
+        "title": "Fasilitas keselamatan",
+        "targets": [
+          "37"
+        ],
+        "prompt": "Jenis/lokasi APD, alat pemadam, rambu, jalur evakuasi, P3K, fasilitas lingkungan, kondisi, akses, dan jadwal pemeriksaan."
+      },
+      {
+        "id": "K3L-S3",
+        "title": "Pelaksanaan dan kompetensi",
+        "targets": [
+          "37"
+        ],
+        "prompt": "Sosialisasi/pelatihan/simulasi, peserta, materi, izin kerja atau pengarahan praktik, inspeksi, dan bukti kepatuhan."
+      },
+      {
+        "id": "K3L-S4",
+        "title": "Insiden dan tindakan",
+        "targets": [
+          "37"
+        ],
+        "prompt": "Insiden/nyaris celaka, waktu, dampak, investigasi, akar penyebab, tindakan korektif, PIC dan tenggat; jika nihil, sebutkan cakupan pelaporan."
+      },
+      {
+        "id": "K3L-S5",
+        "title": "Tinjauan berkala dan efektivitas",
+        "targets": [
+          "37"
+        ],
+        "prompt": "Evaluasi pemenuhan kebijakan, fasilitas dan pelaksanaan, tren temuan, efektivitas tindakan, pembaruan SOP, serta hasil pemantauan."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "K3L-S1",
+        "title": "Kebijakan dan tata kelola",
+        "targets": [
+          "37"
+        ],
+        "prompt": "Dasar kebijakan K3L berlaku, komitmen kepatuhan, struktur tanggung jawab, SOP kegiatan, penilaian risiko, dan prosedur keadaan darurat."
+      },
+      {
+        "id": "K3L-S2",
+        "title": "Fasilitas keselamatan",
+        "targets": [
+          "37"
+        ],
+        "prompt": "Jenis/lokasi APD, alat pemadam, rambu, jalur evakuasi, P3K, fasilitas lingkungan, kondisi, akses, dan jadwal pemeriksaan."
+      },
+      {
+        "id": "K3L-S3",
+        "title": "Pelaksanaan dan kompetensi",
+        "targets": [
+          "37"
+        ],
+        "prompt": "Sosialisasi/pelatihan/simulasi, peserta, materi, izin kerja atau pengarahan praktik, inspeksi, dan bukti kepatuhan."
+      },
+      {
+        "id": "K3L-S4",
+        "title": "Insiden dan tindakan",
+        "targets": [
+          "37"
+        ],
+        "prompt": "Insiden/nyaris celaka, waktu, dampak, investigasi, akar penyebab, tindakan korektif, PIC dan tenggat; jika nihil, sebutkan cakupan pelaporan."
+      },
+      {
+        "id": "K3L-S5",
+        "title": "Tinjauan berkala dan efektivitas",
+        "targets": [
+          "37"
+        ],
+        "prompt": "Evaluasi pemenuhan kebijakan, fasilitas dan pelaksanaan, tren temuan, efektivitas tindakan, pembaruan SOP, serta hasil pemantauan."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "37",
+        "title": "Penerapan K3L",
+        "group": 4,
+        "needs": [
+          "K3L"
+        ],
+        "page": 25
+      }
+    ],
+    "attachments": [
+      "Kebijakan dan SOP berlaku",
+      "Inspeksi fasilitas dan bukti pelatihan",
+      "Register insiden serta tinjauan berkala"
+    ],
+    "dataRule": "Pernyataan nihil insiden harus menyebut periode dan mekanisme pelaporan. Status alat keselamatan ditulis berdasarkan pemeriksaan aktual.",
+    "columns": [
+      "Area/kegiatan",
+      "Bahaya/risiko",
+      "Pengendalian/fasilitas",
+      "Hasil inspeksi",
+      "PIC dan tindak lanjut"
+    ]
+  },
+  {
+    "code": "AKAD",
+    "templateCode": "TPL-AKAD",
+    "version": "1.0.0",
+    "title": "Kegiatan akademik dan prestasi",
+    "role": "Dosen",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_AKAD_v1_0_0.docx",
+    "href": "/templates/TPL_AKAD_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "AKAD-S1",
+        "title": "Kebijakan dan program akademik",
+        "targets": [
+          "19"
+        ],
+        "prompt": "Kebijakan suasana akademik, kebebasan akademik, program, tujuan, fasilitas, jadwal, penanggung jawab, serta target partisipasi."
+      },
+      {
+        "id": "AKAD-S2",
+        "title": "Pelaksanaan kegiatan",
+        "targets": [
+          "19"
+        ],
+        "prompt": "Jenis, tanggal, penyelenggara, peserta, pakar/mitra, materi, fasilitas, karya, dan kontribusi terhadap pembelajaran/pengembangan ilmu."
+      },
+      {
+        "id": "AKAD-S3",
+        "title": "Prestasi mahasiswa",
+        "targets": [
+          "40"
+        ],
+        "prompt": "Nama/kode mahasiswa, kompetisi, bidang akademik/nonakademik, tingkat, tanggal/tahun, peringkat/penghargaan, dan pihak penyelenggara."
+      },
+      {
+        "id": "AKAD-S4",
+        "title": "Rekap dan mutu bukti",
+        "targets": [
+          "19",
+          "40"
+        ],
+        "prompt": "Pisahkan kegiatan dan prestasi, rekap periode sesuai instrumen, validasi sertifikat/hasil kompetisi, dan kaitkan ke data mahasiswa."
+      },
+      {
+        "id": "AKAD-S5",
+        "title": "Evaluasi dan perbaikan",
+        "targets": [
+          "19"
+        ],
+        "prompt": "Analisis partisipasi, dampak, ketersediaan fasilitas, kendala, hasil tinjauan berkala, tindakan, PIC, serta tenggat."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "AKAD-S1",
+        "title": "Kebijakan dan program akademik",
+        "targets": [
+          "19"
+        ],
+        "prompt": "Kebijakan suasana akademik, kebebasan akademik, program, tujuan, fasilitas, jadwal, penanggung jawab, serta target partisipasi."
+      },
+      {
+        "id": "AKAD-S2",
+        "title": "Pelaksanaan kegiatan",
+        "targets": [
+          "19"
+        ],
+        "prompt": "Jenis, tanggal, penyelenggara, peserta, pakar/mitra, materi, fasilitas, karya, dan kontribusi terhadap pembelajaran/pengembangan ilmu."
+      },
+      {
+        "id": "AKAD-S3",
+        "title": "Prestasi mahasiswa",
+        "targets": [
+          "40"
+        ],
+        "prompt": "Nama/kode mahasiswa, kompetisi, bidang akademik/nonakademik, tingkat, tanggal/tahun, peringkat/penghargaan, dan pihak penyelenggara."
+      },
+      {
+        "id": "AKAD-S4",
+        "title": "Rekap dan mutu bukti",
+        "targets": [
+          "19",
+          "40"
+        ],
+        "prompt": "Pisahkan kegiatan dan prestasi, rekap periode sesuai instrumen, validasi sertifikat/hasil kompetisi, dan kaitkan ke data mahasiswa."
+      },
+      {
+        "id": "AKAD-S5",
+        "title": "Evaluasi dan perbaikan",
+        "targets": [
+          "19"
+        ],
+        "prompt": "Analisis partisipasi, dampak, ketersediaan fasilitas, kendala, hasil tinjauan berkala, tindakan, PIC, serta tenggat."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "19",
+        "title": "Suasana akademik",
+        "group": 2,
+        "needs": [
+          "AKAD"
+        ],
+        "page": 14
+      },
+      {
+        "id": "40",
+        "title": "Prestasi mahasiswa",
+        "group": 5,
+        "needs": [
+          "MHS",
+          "AKAD"
+        ],
+        "page": 26
+      }
+    ],
+    "attachments": [
+      "Kebijakan dan program kegiatan",
+      "Laporan, peserta, materi dan dokumentasi",
+      "Sertifikat/hasil kompetisi serta evaluasi"
+    ],
+    "dataRule": "Prestasi memakai bukti hasil yang sah. Kehadiran pada lomba tidak dicatat sebagai peringkat/penghargaan tanpa bukti.",
+    "columns": [
+      "Kegiatan/prestasi",
+      "Peserta/mahasiswa",
+      "Tanggal dan tingkat",
+      "Luaran/penghargaan",
+      "Lokasi bukti"
+    ]
+  },
+  {
+    "code": "MHS",
+    "templateCode": "TPL-MHS",
+    "version": "1.0.0",
+    "title": "Data mahasiswa dan kelulusan",
+    "role": "Kaprodi",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_MHS_v1_0_0.docx",
+    "href": "/templates/TPL_MHS_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "MHS-S1",
+        "title": "Populasi dan kohor",
+        "targets": [
+          "9",
+          "38"
+        ],
+        "prompt": "Tanggal acuan, prodi/cohort, jumlah mahasiswa aktif/masuk/lulus/keluar, sumber resmi, definisi status, dan rekonsiliasi antartabel."
+      },
+      {
+        "id": "MHS-S2",
+        "title": "IPK dan masa studi",
+        "targets": [
+          "39",
+          "42"
+        ],
+        "prompt": "Kode lulusan, cohort, tanggal masuk/lulus, IPK, lama studi, jumlah data valid, rekap dan rerata sesuai periode instrumen."
+      },
+      {
+        "id": "MHS-S3",
+        "title": "Kelulusan tepat waktu",
+        "targets": [
+          "43"
+        ],
+        "prompt": "Tentukan cohort pembilang/penyebut, batas waktu, tanggal cut-off, jumlah lulus tepat waktu, serta daftar dan perhitungan terverifikasi."
+      },
+      {
+        "id": "MHS-S4",
+        "title": "Prestasi dan karya teradopsi",
+        "targets": [
+          "40",
+          "41"
+        ],
+        "prompt": "Prestasi akademik/nonakademik, tingkat, tahun, karya mahasiswa, DTPS terkait, mitra pengguna, serta bukti hasil/adopsi."
+      },
+      {
+        "id": "MHS-S5",
+        "title": "Analisis dan rekonsiliasi",
+        "targets": [
+          "9",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43"
+        ],
+        "prompt": "Hubungkan jumlah mahasiswa dengan data dana/DTPS, analisis tren, data hilang, kesenjangan target, penyebab dan rencana perbaikan."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "MHS-S1",
+        "title": "Populasi dan kohor",
+        "targets": [
+          "9",
+          "38"
+        ],
+        "prompt": "Tanggal acuan, prodi/cohort, jumlah mahasiswa aktif/masuk/lulus/keluar, sumber resmi, definisi status, dan rekonsiliasi antartabel."
+      },
+      {
+        "id": "MHS-S2",
+        "title": "IPK dan masa studi",
+        "targets": [
+          "39",
+          "42"
+        ],
+        "prompt": "Kode lulusan, cohort, tanggal masuk/lulus, IPK, lama studi, jumlah data valid, rekap dan rerata sesuai periode instrumen."
+      },
+      {
+        "id": "MHS-S3",
+        "title": "Kelulusan tepat waktu",
+        "targets": [
+          "43"
+        ],
+        "prompt": "Tentukan cohort pembilang/penyebut, batas waktu, tanggal cut-off, jumlah lulus tepat waktu, serta daftar dan perhitungan terverifikasi."
+      },
+      {
+        "id": "MHS-S4",
+        "title": "Prestasi dan karya teradopsi",
+        "targets": [
+          "40",
+          "41"
+        ],
+        "prompt": "Prestasi akademik/nonakademik, tingkat, tahun, karya mahasiswa, DTPS terkait, mitra pengguna, serta bukti hasil/adopsi."
+      },
+      {
+        "id": "MHS-S5",
+        "title": "Analisis dan rekonsiliasi",
+        "targets": [
+          "9",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43"
+        ],
+        "prompt": "Hubungkan jumlah mahasiswa dengan data dana/DTPS, analisis tren, data hilang, kesenjangan target, penyebab dan rencana perbaikan."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "9",
+        "title": "Biaya operasional pendidikan",
+        "group": 1,
+        "needs": [
+          "DANA",
+          "MHS"
+        ],
+        "page": 8
+      },
+      {
+        "id": "38",
+        "title": "Rasio mahasiswa–DTPS",
+        "group": 5,
+        "needs": [
+          "MHS",
+          "SDM"
+        ],
+        "page": 25
+      },
+      {
+        "id": "39",
+        "title": "IPK lulusan",
+        "group": 5,
+        "needs": [
+          "MHS"
+        ],
+        "page": 25
+      },
+      {
+        "id": "40",
+        "title": "Prestasi mahasiswa",
+        "group": 5,
+        "needs": [
+          "MHS",
+          "AKAD"
+        ],
+        "page": 26
+      },
+      {
+        "id": "41",
+        "title": "Karya mahasiswa teradopsi",
+        "group": 5,
+        "needs": [
+          "MHS",
+          "MITRA"
+        ],
+        "page": 27
+      },
+      {
+        "id": "42",
+        "title": "Masa studi",
+        "group": 5,
+        "needs": [
+          "MHS"
+        ],
+        "page": 27
+      },
+      {
+        "id": "43",
+        "title": "Kelulusan tepat waktu",
+        "group": 5,
+        "needs": [
+          "MHS"
+        ],
+        "page": 27
+      }
+    ],
+    "attachments": [
+      "Ekstrak data akademik sah",
+      "Rekap cohort, IPK, masa studi dan kelulusan",
+      "Bukti prestasi/adopsi dan rekonsiliasi data"
+    ],
+    "dataRule": "Gunakan kode mahasiswa pada rekap kerja. Pembagi kelulusan harus cohort yang sama dan data status direkonsiliasi; data belum tersedia tidak diganti nol.",
+    "columns": [
+      "Kode/cohort/status",
+      "Masuk/lulus/cut-off",
+      "IPK/masa studi",
+      "Prestasi/karya",
+      "Sumber/verifikasi"
+    ]
+  },
+  {
+    "code": "TRACER",
+    "templateCode": "TPL-TRACER",
+    "version": "1.0.0",
+    "title": "Tracer study dan data karier",
+    "role": "Kaprodi",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_TRACER_v1_0_0.docx",
+    "href": "/templates/TPL_TRACER_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "TRACER-S1",
+        "title": "Tata kelola dan metode",
+        "targets": [
+          "44"
+        ],
+        "prompt": "Koordinasi di tingkat PT, pelaksana, jadwal tahunan, cohort sasaran, populasi, instrumen inti, metode, respons valid dan keterbatasan."
+      },
+      {
+        "id": "TRACER-S2",
+        "title": "Waktu transisi kerja",
+        "targets": [
+          "45"
+        ],
+        "prompt": "Kode lulusan, tanggal lulus, status bekerja/sebelum lulus/belum bekerja, tanggal mulai pekerjaan pertama, cara hitung selang waktu dan penanganan kasus khusus."
+      },
+      {
+        "id": "TRACER-S3",
+        "title": "Kesesuaian pekerjaan",
+        "targets": [
+          "46"
+        ],
+        "prompt": "Pekerjaan pertama, jabatan, tugas, bidang/kompetensi yang digunakan, kategori kesesuaian, aturan klasifikasi, dan data pembaginya."
+      },
+      {
+        "id": "TRACER-S4",
+        "title": "Tingkat dan ukuran tempat kerja",
+        "targets": [
+          "47"
+        ],
+        "prompt": "Nama/kode organisasi, wilayah operasi, tingkat/skala menurut definisi instrumen, dasar verifikasi, serta pembagian responden valid per kategori."
+      },
+      {
+        "id": "TRACER-S5",
+        "title": "Analisis dan pemanfaatan",
+        "targets": [
+          "44",
+          "45",
+          "46",
+          "47"
+        ],
+        "prompt": "Rekap cohort dan periode sesuai instrumen, tingkat respons, hasil utama, perbandingan target/tren, akar masalah, tindakan kurikulum/karier, PIC dan tenggat."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "TRACER-S1",
+        "title": "Tata kelola dan metode",
+        "targets": [
+          "44"
+        ],
+        "prompt": "Koordinasi di tingkat PT, pelaksana, jadwal tahunan, cohort sasaran, populasi, instrumen inti, metode, respons valid dan keterbatasan."
+      },
+      {
+        "id": "TRACER-S2",
+        "title": "Waktu transisi kerja",
+        "targets": [
+          "45"
+        ],
+        "prompt": "Kode lulusan, tanggal lulus, status bekerja/sebelum lulus/belum bekerja, tanggal mulai pekerjaan pertama, cara hitung selang waktu dan penanganan kasus khusus."
+      },
+      {
+        "id": "TRACER-S3",
+        "title": "Kesesuaian pekerjaan",
+        "targets": [
+          "46"
+        ],
+        "prompt": "Pekerjaan pertama, jabatan, tugas, bidang/kompetensi yang digunakan, kategori kesesuaian, aturan klasifikasi, dan data pembaginya."
+      },
+      {
+        "id": "TRACER-S4",
+        "title": "Tingkat dan ukuran tempat kerja",
+        "targets": [
+          "47"
+        ],
+        "prompt": "Nama/kode organisasi, wilayah operasi, tingkat/skala menurut definisi instrumen, dasar verifikasi, serta pembagian responden valid per kategori."
+      },
+      {
+        "id": "TRACER-S5",
+        "title": "Analisis dan pemanfaatan",
+        "targets": [
+          "44",
+          "45",
+          "46",
+          "47"
+        ],
+        "prompt": "Rekap cohort dan periode sesuai instrumen, tingkat respons, hasil utama, perbandingan target/tren, akar masalah, tindakan kurikulum/karier, PIC dan tenggat."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "44",
+        "title": "Pelaksanaan tracer study",
+        "group": 5,
+        "needs": [
+          "TRACER"
+        ],
+        "page": 28
+      },
+      {
+        "id": "45",
+        "title": "Waktu tunggu lulusan",
+        "group": 5,
+        "needs": [
+          "TRACER"
+        ],
+        "page": 28
+      },
+      {
+        "id": "46",
+        "title": "Kesesuaian bidang kerja",
+        "group": 5,
+        "needs": [
+          "TRACER"
+        ],
+        "page": 29
+      },
+      {
+        "id": "47",
+        "title": "Tingkat/ukuran tempat kerja",
+        "group": 5,
+        "needs": [
+          "TRACER"
+        ],
+        "page": 29
+      }
+    ],
+    "attachments": [
+      "Instrumen, metodologi dan jadwal",
+      "Data respons teranonimkan dan jejak perhitungan",
+      "Laporan analisis serta bukti pemanfaatan hasil"
+    ],
+    "dataRule": "Pisahkan alumni belum bekerja dari waktu tunggu nol. Laporkan populasi, respons valid, cohort, penanganan data hilang dan dasar klasifikasi secara eksplisit.",
+    "columns": [
+      "Kode lulusan/cohort",
+      "Lulus/mulai kerja pertama",
+      "Status/selang waktu",
+      "Kesesuaian pekerjaan",
+      "Tempat kerja/skala"
+    ]
+  },
+  {
+    "code": "PENGGUNA",
+    "templateCode": "TPL-PENGGUNA",
+    "version": "1.0.0",
+    "title": "Survei pengguna lulusan",
+    "role": "Kaprodi",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_PENGGUNA_v1_0_0.docx",
+    "href": "/templates/TPL_PENGGUNA_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "PENGGUNA-S1",
+        "title": "Cakupan dan responden",
+        "targets": [
+          "48"
+        ],
+        "prompt": "Prodi/cohort, organisasi pengguna, jabatan responden, hubungan supervisi dengan lulusan, periode, jumlah populasi/undangan dan respons valid."
+      },
+      {
+        "id": "PENGGUNA-S2",
+        "title": "Instrumen kepuasan",
+        "targets": [
+          "48"
+        ],
+        "prompt": "Gunakan seluruh dimensi instrumen yang berlaku; catat definisi aspek, skala/kategori jawaban, uji kelayakan instrumen dan metode pengumpulan."
+      },
+      {
+        "id": "PENGGUNA-S3",
+        "title": "Rekap per aspek",
+        "targets": [
+          "48"
+        ],
+        "prompt": "Jumlah/frekuensi jawaban tiap kategori dan aspek, pembagi valid, persentase, hasil agregasi, serta sumber yang dapat diverifikasi."
+      },
+      {
+        "id": "PENGGUNA-S4",
+        "title": "Kebutuhan kompetensi",
+        "targets": [
+          "13"
+        ],
+        "prompt": "Uraikan kebutuhan pengguna, kompetensi yang perlu diperkuat, relevansi profil lulusan/CPL, serta masukan perkembangan industri/teknologi."
+      },
+      {
+        "id": "PENGGUNA-S5",
+        "title": "Analisis dan tindak lanjut",
+        "targets": [
+          "13",
+          "48"
+        ],
+        "prompt": "Bandingkan hasil/target/tren, jelaskan penyebab, prioritas perubahan pembelajaran/kurikulum, PIC, tenggat, dan konfirmasi tindak lanjut."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "PENGGUNA-S1",
+        "title": "Cakupan dan responden",
+        "targets": [
+          "48"
+        ],
+        "prompt": "Prodi/cohort, organisasi pengguna, jabatan responden, hubungan supervisi dengan lulusan, periode, jumlah populasi/undangan dan respons valid."
+      },
+      {
+        "id": "PENGGUNA-S2",
+        "title": "Instrumen kepuasan",
+        "targets": [
+          "48"
+        ],
+        "prompt": "Gunakan seluruh dimensi instrumen yang berlaku; catat definisi aspek, skala/kategori jawaban, uji kelayakan instrumen dan metode pengumpulan."
+      },
+      {
+        "id": "PENGGUNA-S3",
+        "title": "Rekap per aspek",
+        "targets": [
+          "48"
+        ],
+        "prompt": "Jumlah/frekuensi jawaban tiap kategori dan aspek, pembagi valid, persentase, hasil agregasi, serta sumber yang dapat diverifikasi."
+      },
+      {
+        "id": "PENGGUNA-S4",
+        "title": "Kebutuhan kompetensi",
+        "targets": [
+          "13"
+        ],
+        "prompt": "Uraikan kebutuhan pengguna, kompetensi yang perlu diperkuat, relevansi profil lulusan/CPL, serta masukan perkembangan industri/teknologi."
+      },
+      {
+        "id": "PENGGUNA-S5",
+        "title": "Analisis dan tindak lanjut",
+        "targets": [
+          "13",
+          "48"
+        ],
+        "prompt": "Bandingkan hasil/target/tren, jelaskan penyebab, prioritas perubahan pembelajaran/kurikulum, PIC, tenggat, dan konfirmasi tindak lanjut."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "13",
+        "title": "Profil lulusan dan CPL",
+        "group": 2,
+        "needs": [
+          "KUR",
+          "OBE",
+          "PENGGUNA"
+        ],
+        "page": 9
+      },
+      {
+        "id": "48",
+        "title": "Kepuasan pengguna lulusan",
+        "group": 5,
+        "needs": [
+          "PENGGUNA"
+        ],
+        "page": 29
+      }
+    ],
+    "attachments": [
+      "Instrumen dan daftar pengguna berkode",
+      "Data respons dan rekap per aspek",
+      "Analisis kebutuhan serta tindak lanjut kurikulum"
+    ],
+    "dataRule": "Pisahkan penilaian pengguna dari tracer alumni. Cakupan responden dan seluruh dimensi penilaian harus dapat ditelusuri ke instrumen berlaku.",
+    "columns": [
+      "Aspek kompetensi",
+      "Pengguna/respons valid",
+      "Distribusi kategori",
+      "Hasil dan target",
+      "Tindak lanjut"
+    ]
+  },
+  {
+    "code": "SPMI",
+    "templateCode": "TPL-SPMI",
+    "version": "1.0.0",
+    "title": "Perangkat SPMI dan indikator kinerja",
+    "role": "Kajur",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_SPMI_v1_0_0.docx",
+    "href": "/templates/TPL_SPMI_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "SPMI-S1",
+        "title": "Legalitas dan tanggung jawab",
+        "targets": [
+          "49"
+        ],
+        "prompt": "SK unsur pelaksana penjaminan mutu, struktur, tanggung jawab pimpinan, independensi auditor, jadwal AMI dan RTM."
+      },
+      {
+        "id": "SPMI-S2",
+        "title": "Perangkat dan pengendalian dokumen",
+        "targets": [
+          "49"
+        ],
+        "prompt": "Kebijakan, pedoman/manual PPEPP, standar/kriteria/acuan, tata cara dokumentasi, kode, versi, penetap, akses dan masa berlaku."
+      },
+      {
+        "id": "SPMI-S3",
+        "title": "IKU dan IKT",
+        "targets": [
+          "50"
+        ],
+        "prompt": "Definisikan indikator, tujuan strategis terkait, target, satuan, sumber, metode, frekuensi, pembagi, penanggung jawab dan dampak/daya saing."
+      },
+      {
+        "id": "SPMI-S4",
+        "title": "Pelaksanaan PPEPP",
+        "targets": [
+          "51"
+        ],
+        "prompt": "Rekam penetapan, pelaksanaan, evaluasi, pengendalian, peningkatan; tautkan dokumen/bukti pada setiap tahap dan bidang tridharma."
+      },
+      {
+        "id": "SPMI-S5",
+        "title": "Efektivitas dan pengakuan mutu",
+        "targets": [
+          "49",
+          "50",
+          "51"
+        ],
+        "prompt": "Catat hasil pengukuran, evaluasi IKT, audit/sertifikasi eksternal bila ada, keputusan RTM dan bukti peningkatan standar."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "SPMI-S1",
+        "title": "Legalitas dan tanggung jawab",
+        "targets": [
+          "49"
+        ],
+        "prompt": "SK unsur pelaksana penjaminan mutu, struktur, tanggung jawab pimpinan, independensi auditor, jadwal AMI dan RTM."
+      },
+      {
+        "id": "SPMI-S2",
+        "title": "Perangkat dan pengendalian dokumen",
+        "targets": [
+          "49"
+        ],
+        "prompt": "Kebijakan, pedoman/manual PPEPP, standar/kriteria/acuan, tata cara dokumentasi, kode, versi, penetap, akses dan masa berlaku."
+      },
+      {
+        "id": "SPMI-S3",
+        "title": "IKU dan IKT",
+        "targets": [
+          "50"
+        ],
+        "prompt": "Definisikan indikator, tujuan strategis terkait, target, satuan, sumber, metode, frekuensi, pembagi, penanggung jawab dan dampak/daya saing."
+      },
+      {
+        "id": "SPMI-S4",
+        "title": "Pelaksanaan PPEPP",
+        "targets": [
+          "51"
+        ],
+        "prompt": "Rekam penetapan, pelaksanaan, evaluasi, pengendalian, peningkatan; tautkan dokumen/bukti pada setiap tahap dan bidang tridharma."
+      },
+      {
+        "id": "SPMI-S5",
+        "title": "Efektivitas dan pengakuan mutu",
+        "targets": [
+          "49",
+          "50",
+          "51"
+        ],
+        "prompt": "Catat hasil pengukuran, evaluasi IKT, audit/sertifikasi eksternal bila ada, keputusan RTM dan bukti peningkatan standar."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "49",
+        "title": "Unit mutu dan perangkat SPMI",
+        "group": 6,
+        "needs": [
+          "ORG",
+          "SPMI"
+        ],
+        "page": 30
+      },
+      {
+        "id": "50",
+        "title": "Indikator kinerja tambahan",
+        "group": 6,
+        "needs": [
+          "SPMI",
+          "RTM"
+        ],
+        "page": 31
+      },
+      {
+        "id": "51",
+        "title": "PPEPP dan audit internal",
+        "group": 6,
+        "needs": [
+          "SPMI",
+          "AMI",
+          "RTM"
+        ],
+        "page": 32
+      }
+    ],
+    "attachments": [
+      "SK unit mutu dan perangkat SPMI",
+      "Daftar IKU/IKT dan rekam PPEPP",
+      "AMI/RTM serta bukti peningkatan/pengakuan bila ada"
+    ],
+    "dataRule": "Pengakuan eksternal hanya dicantumkan jika ada dokumen berlaku. IKT perlu hasil ukur dan analisis, dengan target serta metode yang jelas.",
+    "columns": [
+      "Standar/IKU/IKT",
+      "Dasar dan target",
+      "Sumber/metode/PIC",
+      "Tahap PPEPP",
+      "Hasil/tindak lanjut"
+    ]
+  },
+  {
+    "code": "AMI",
+    "templateCode": "TPL-AMI",
+    "version": "1.0.0",
+    "title": "Audit mutu dan tindakan perbaikan",
+    "role": "Kaprodi",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_AMI_v1_0_0.docx",
+    "href": "/templates/TPL_AMI_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "AMI-S1",
+        "title": "Mandat dan independensi",
+        "targets": [
+          "51"
+        ],
+        "prompt": "SK/tugas audit, ruang lingkup standar, periode, auditor, kompetensi, pernyataan independensi, auditi dan jadwal."
+      },
+      {
+        "id": "AMI-S2",
+        "title": "Metode dan bukti audit",
+        "targets": [
+          "51"
+        ],
+        "prompt": "Kriteria, instrumen, sampling, dokumen, wawancara/observasi, sumber data, serta cara memastikan kecukupan bukti."
+      },
+      {
+        "id": "AMI-S3",
+        "title": "Temuan dan analisis",
+        "targets": [
+          "51",
+          "52"
+        ],
+        "prompt": "Nomor temuan, standar/indikator, kondisi, bukti, kriteria, tingkat temuan, akar masalah serta faktor pendukung/penghambat."
+      },
+      {
+        "id": "AMI-S4",
+        "title": "Pengendalian dan verifikasi",
+        "targets": [
+          "51",
+          "52"
+        ],
+        "prompt": "Tindakan korektif, pencegahan, PIC, tenggat, sumber daya, bukti penyelesaian, pemeriksa tindak lanjut, dan evaluasi efektivitas."
+      },
+      {
+        "id": "AMI-S5",
+        "title": "Peningkatan dan diseminasi",
+        "targets": [
+          "51",
+          "52"
+        ],
+        "prompt": "Rekap capaian/temuan, keputusan RTM, perubahan standar, tindak lanjut lintas unit, penyampaian hasil kepada pemangku kepentingan."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "AMI-S1",
+        "title": "Mandat dan independensi",
+        "targets": [
+          "51"
+        ],
+        "prompt": "SK/tugas audit, ruang lingkup standar, periode, auditor, kompetensi, pernyataan independensi, auditi dan jadwal."
+      },
+      {
+        "id": "AMI-S2",
+        "title": "Metode dan bukti audit",
+        "targets": [
+          "51"
+        ],
+        "prompt": "Kriteria, instrumen, sampling, dokumen, wawancara/observasi, sumber data, serta cara memastikan kecukupan bukti."
+      },
+      {
+        "id": "AMI-S3",
+        "title": "Temuan dan analisis",
+        "targets": [
+          "51",
+          "52"
+        ],
+        "prompt": "Nomor temuan, standar/indikator, kondisi, bukti, kriteria, tingkat temuan, akar masalah serta faktor pendukung/penghambat."
+      },
+      {
+        "id": "AMI-S4",
+        "title": "Pengendalian dan verifikasi",
+        "targets": [
+          "51",
+          "52"
+        ],
+        "prompt": "Tindakan korektif, pencegahan, PIC, tenggat, sumber daya, bukti penyelesaian, pemeriksa tindak lanjut, dan evaluasi efektivitas."
+      },
+      {
+        "id": "AMI-S5",
+        "title": "Peningkatan dan diseminasi",
+        "targets": [
+          "51",
+          "52"
+        ],
+        "prompt": "Rekap capaian/temuan, keputusan RTM, perubahan standar, tindak lanjut lintas unit, penyampaian hasil kepada pemangku kepentingan."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "51",
+        "title": "PPEPP dan audit internal",
+        "group": 6,
+        "needs": [
+          "SPMI",
+          "AMI",
+          "RTM"
+        ],
+        "page": 32
+      },
+      {
+        "id": "52",
+        "title": "Evaluasi capaian kinerja",
+        "group": 6,
+        "needs": [
+          "OBE",
+          "AMI",
+          "RTM"
+        ],
+        "page": 33
+      }
+    ],
+    "attachments": [
+      "Penugasan dan independensi auditor",
+      "Instrumen serta laporan audit",
+      "Bukti tindakan, verifikasi dan keputusan RTM"
+    ],
+    "dataRule": "Penutupan administratif temuan dibedakan dari efektivitas tindakan. Verifikasi dilakukan pihak berwenang yang independen dari pelaksana tindakan.",
+    "columns": [
+      "Temuan/standar",
+      "Kondisi/bukti/akar masalah",
+      "Tindakan/PIC/tenggat",
+      "Verifikasi efektivitas",
+      "Peningkatan standar"
+    ]
+  },
+  {
+    "code": "PUAS",
+    "templateCode": "TPL-PUAS",
+    "version": "1.0.0",
+    "title": "Survei kepuasan dan evaluasi layanan",
+    "role": "Kaprodi",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_PUAS_v1_0_0.docx",
+    "href": "/templates/TPL_PUAS_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "PUAS-S1",
+        "title": "Tujuan dan kelompok sasaran",
+        "targets": [
+          "7",
+          "53"
+        ],
+        "prompt": "Jenis layanan/kemitraan, periode, mahasiswa/dosen/tendik/lulusan/pengguna/mitra yang relevan, populasi, dan tanggung jawab unit."
+      },
+      {
+        "id": "PUAS-S2",
+        "title": "Instrumen dan kelayakan",
+        "targets": [
+          "53"
+        ],
+        "prompt": "Dimensi, pertanyaan, skala, metode uji validitas/keandalan, kemudahan penggunaan, metode sampling dan pengumpulan."
+      },
+      {
+        "id": "PUAS-S3",
+        "title": "Hasil terpilah",
+        "targets": [
+          "7",
+          "53"
+        ],
+        "prompt": "Undangan/respons valid, tingkat respons, hasil tiap dimensi dan kelompok, data tidak lengkap, metode analisis, dan konsistensi pembagi."
+      },
+      {
+        "id": "PUAS-S4",
+        "title": "Manfaat kemitraan dan layanan",
+        "targets": [
+          "7",
+          "53"
+        ],
+        "prompt": "Analisis kepuasan, manfaat bagi tridharma/fasilitas/kinerja, kesenjangan harapan, faktor penyebab dan prioritas perbaikan."
+      },
+      {
+        "id": "PUAS-S5",
+        "title": "Tindak lanjut dan publikasi",
+        "targets": [
+          "53"
+        ],
+        "prompt": "Tindakan, PIC, tenggat, bukti realisasi, evaluasi hasil, pengukuran ulang serta cara menyebarluaskan hasil dan tindak lanjut."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "PUAS-S1",
+        "title": "Tujuan dan kelompok sasaran",
+        "targets": [
+          "7",
+          "53"
+        ],
+        "prompt": "Jenis layanan/kemitraan, periode, mahasiswa/dosen/tendik/lulusan/pengguna/mitra yang relevan, populasi, dan tanggung jawab unit."
+      },
+      {
+        "id": "PUAS-S2",
+        "title": "Instrumen dan kelayakan",
+        "targets": [
+          "53"
+        ],
+        "prompt": "Dimensi, pertanyaan, skala, metode uji validitas/keandalan, kemudahan penggunaan, metode sampling dan pengumpulan."
+      },
+      {
+        "id": "PUAS-S3",
+        "title": "Hasil terpilah",
+        "targets": [
+          "7",
+          "53"
+        ],
+        "prompt": "Undangan/respons valid, tingkat respons, hasil tiap dimensi dan kelompok, data tidak lengkap, metode analisis, dan konsistensi pembagi."
+      },
+      {
+        "id": "PUAS-S4",
+        "title": "Manfaat kemitraan dan layanan",
+        "targets": [
+          "7",
+          "53"
+        ],
+        "prompt": "Analisis kepuasan, manfaat bagi tridharma/fasilitas/kinerja, kesenjangan harapan, faktor penyebab dan prioritas perbaikan."
+      },
+      {
+        "id": "PUAS-S5",
+        "title": "Tindak lanjut dan publikasi",
+        "targets": [
+          "53"
+        ],
+        "prompt": "Tindakan, PIC, tenggat, bukti realisasi, evaluasi hasil, pengukuran ulang serta cara menyebarluaskan hasil dan tindak lanjut."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "7",
+        "title": "Pelaksanaan kerja sama",
+        "group": 1,
+        "needs": [
+          "MITRA",
+          "PUAS"
+        ],
+        "page": 7
+      },
+      {
+        "id": "53",
+        "title": "Kepuasan pemangku kepentingan",
+        "group": 6,
+        "needs": [
+          "PUAS"
+        ],
+        "page": 33
+      }
+    ],
+    "attachments": [
+      "Instrumen serta bukti kelayakannya",
+      "Data respons teranonimkan dan analisis",
+      "Tindak lanjut dan bukti diseminasi"
+    ],
+    "dataRule": "Kelompok responden direkap terpisah agar hasil tidak bias oleh jumlah kelompok terbesar. Publikasi memakai hasil agregat.",
+    "columns": [
+      "Kelompok/dimensi",
+      "Populasi/respons valid",
+      "Hasil dan target",
+      "Analisis penyebab",
+      "Tindakan/publikasi"
+    ]
+  },
+  {
+    "code": "SWOT",
+    "templateCode": "TPL-SWOT",
+    "version": "1.0.0",
+    "title": "Analisis lingkungan dan SWOT",
+    "role": "Kaprodi",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_SWOT_v1_0_0.docx",
+    "href": "/templates/TPL_SWOT_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "SWOT-S1",
+        "title": "Lingkungan makro dan mikro",
+        "targets": [
+          "54"
+        ],
+        "prompt": "Kebijakan eksternal, perkembangan ilmu/teknologi, pesaing/pembanding, pengguna lulusan, kebutuhan industri, wilayah dan waktu pengamatan."
+      },
+      {
+        "id": "SWOT-S2",
+        "title": "Sumber dan metode analisis",
+        "targets": [
+          "54"
+        ],
+        "prompt": "Cantumkan publikasi/data, tanggal akses, metode pembandingan, validitas/keterbatasan, serta alasan relevansi bagi UPPS/prodi."
+      },
+      {
+        "id": "SWOT-S3",
+        "title": "Faktor internal dan eksternal",
+        "targets": [
+          "54"
+        ],
+        "prompt": "Pisahkan kekuatan/kelemahan internal dan peluang/ancaman eksternal; setiap faktor memiliki bukti, pengaruh, dan kaitan dengan kinerja."
+      },
+      {
+        "id": "SWOT-S4",
+        "title": "Prioritas dan alternatif strategi",
+        "targets": [
+          "54",
+          "55"
+        ],
+        "prompt": "Jelaskan metode prioritas, bobot bila digunakan, dasar penilaian, hubungan antarfaktor, opsi strategi, serta pertimbangan risiko/kelayakan."
+      },
+      {
+        "id": "SWOT-S5",
+        "title": "Tujuan dan arah pengembangan",
+        "targets": [
+          "55"
+        ],
+        "prompt": "Turunkan strategi terpilih ke tujuan terukur, target, waktu, sumber daya, unit penanggung jawab, dan tautan rencana kerja."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "SWOT-S1",
+        "title": "Lingkungan makro dan mikro",
+        "targets": [
+          "54"
+        ],
+        "prompt": "Kebijakan eksternal, perkembangan ilmu/teknologi, pesaing/pembanding, pengguna lulusan, kebutuhan industri, wilayah dan waktu pengamatan."
+      },
+      {
+        "id": "SWOT-S2",
+        "title": "Sumber dan metode analisis",
+        "targets": [
+          "54"
+        ],
+        "prompt": "Cantumkan publikasi/data, tanggal akses, metode pembandingan, validitas/keterbatasan, serta alasan relevansi bagi UPPS/prodi."
+      },
+      {
+        "id": "SWOT-S3",
+        "title": "Faktor internal dan eksternal",
+        "targets": [
+          "54"
+        ],
+        "prompt": "Pisahkan kekuatan/kelemahan internal dan peluang/ancaman eksternal; setiap faktor memiliki bukti, pengaruh, dan kaitan dengan kinerja."
+      },
+      {
+        "id": "SWOT-S4",
+        "title": "Prioritas dan alternatif strategi",
+        "targets": [
+          "54",
+          "55"
+        ],
+        "prompt": "Jelaskan metode prioritas, bobot bila digunakan, dasar penilaian, hubungan antarfaktor, opsi strategi, serta pertimbangan risiko/kelayakan."
+      },
+      {
+        "id": "SWOT-S5",
+        "title": "Tujuan dan arah pengembangan",
+        "targets": [
+          "55"
+        ],
+        "prompt": "Turunkan strategi terpilih ke tujuan terukur, target, waktu, sumber daya, unit penanggung jawab, dan tautan rencana kerja."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "54",
+        "title": "Lingkungan eksternal dan SWOT",
+        "group": 7,
+        "needs": [
+          "SWOT"
+        ],
+        "page": 35
+      },
+      {
+        "id": "55",
+        "title": "Tujuan strategis pengembangan",
+        "group": 7,
+        "needs": [
+          "SWOT",
+          "RENJA"
+        ],
+        "page": 37
+      }
+    ],
+    "attachments": [
+      "Data eksternal dan pembanding",
+      "Analisis faktor internal berbukti",
+      "Risalah penetapan prioritas dan strategi"
+    ],
+    "dataRule": "Faktor internal dan eksternal dipisahkan berdasarkan sumber kendalinya. Bobot dan skor SWOT tidak diisi perkiraan tanpa metode serta penilaian yang terdokumentasi.",
+    "columns": [
+      "Faktor S/W/O/T",
+      "Sumber dan periode",
+      "Pengaruh/kesenjangan",
+      "Prioritas dan dasar",
+      "Strategi/tujuan"
+    ]
+  },
+  {
+    "code": "RENJA",
+    "templateCode": "TPL-RENJA",
+    "version": "1.0.0",
+    "title": "Rencana pengembangan dan pemantauan",
+    "role": "Kajur",
+    "instrumentVersion": "D3-REGULER-IAPS-AV-2025",
+    "filename": "TPL_RENJA_v1_0_0.docx",
+    "href": "/templates/TPL_RENJA_v1_0_0.docx",
+    "sections": [
+      {
+        "id": "IDENTITAS",
+        "title": "Identitas sumber, prodi/unit, periode, versi dan pelaksana"
+      },
+      {
+        "id": "DATA",
+        "title": "Data, definisi, metode dan rekonsiliasi sumber"
+      },
+      {
+        "id": "LAMPIRAN",
+        "title": "Lampiran sumber sah dan daftar akses"
+      },
+      {
+        "id": "KETERCAKUPAN",
+        "title": "Matriks unsur indikator dan lokasi bagian bukti"
+      },
+      {
+        "id": "EVALUASI",
+        "title": "Analisis capaian, penyebab dan tindak lanjut"
+      },
+      {
+        "id": "PERIKSA",
+        "title": "Pemeriksaan internal, catatan dan persetujuan"
+      },
+      {
+        "id": "RENJA-S1",
+        "title": "Dasar dan tujuan strategis",
+        "targets": [
+          "55"
+        ],
+        "prompt": "Rujuk VMTS/Renstra, analisis SWOT dan capaian sebelumnya; tuliskan tujuan, baseline, hasil yang dituju, serta periode."
+      },
+      {
+        "id": "RENJA-S2",
+        "title": "Program dan ukuran keberhasilan",
+        "targets": [
+          "55",
+          "56"
+        ],
+        "prompt": "Rinci kegiatan, keluaran/outcome, indikator, target, cara ukur, jadwal, unit, PIC dan hubungan dengan tujuan strategis."
+      },
+      {
+        "id": "RENJA-S3",
+        "title": "Sumber daya dan kelayakan",
+        "targets": [
+          "56"
+        ],
+        "prompt": "Rencana anggaran, sumber dana, personel, fasilitas, kapasitas pelaksanaan, ketergantungan, risiko dan pengendaliannya."
+      },
+      {
+        "id": "RENJA-S4",
+        "title": "Pelaksanaan dan pemantauan",
+        "targets": [
+          "56"
+        ],
+        "prompt": "Rekam progres, realisasi, bukti, selisih target, kendala, keputusan perubahan, serta penanggung jawab pembaruan."
+      },
+      {
+        "id": "RENJA-S5",
+        "title": "Keberlanjutan dan evaluasi",
+        "targets": [
+          "55",
+          "56"
+        ],
+        "prompt": "Nilai efektivitas dan keberlanjutan program, dukungan pihak terkait, integrasi PPEPP, pembelajaran dan rencana periode berikutnya."
+      }
+    ],
+    "contentSections": [
+      {
+        "id": "RENJA-S1",
+        "title": "Dasar dan tujuan strategis",
+        "targets": [
+          "55"
+        ],
+        "prompt": "Rujuk VMTS/Renstra, analisis SWOT dan capaian sebelumnya; tuliskan tujuan, baseline, hasil yang dituju, serta periode."
+      },
+      {
+        "id": "RENJA-S2",
+        "title": "Program dan ukuran keberhasilan",
+        "targets": [
+          "55",
+          "56"
+        ],
+        "prompt": "Rinci kegiatan, keluaran/outcome, indikator, target, cara ukur, jadwal, unit, PIC dan hubungan dengan tujuan strategis."
+      },
+      {
+        "id": "RENJA-S3",
+        "title": "Sumber daya dan kelayakan",
+        "targets": [
+          "56"
+        ],
+        "prompt": "Rencana anggaran, sumber dana, personel, fasilitas, kapasitas pelaksanaan, ketergantungan, risiko dan pengendaliannya."
+      },
+      {
+        "id": "RENJA-S4",
+        "title": "Pelaksanaan dan pemantauan",
+        "targets": [
+          "56"
+        ],
+        "prompt": "Rekam progres, realisasi, bukti, selisih target, kendala, keputusan perubahan, serta penanggung jawab pembaruan."
+      },
+      {
+        "id": "RENJA-S5",
+        "title": "Keberlanjutan dan evaluasi",
+        "targets": [
+          "55",
+          "56"
+        ],
+        "prompt": "Nilai efektivitas dan keberlanjutan program, dukungan pihak terkait, integrasi PPEPP, pembelajaran dan rencana periode berikutnya."
+      }
+    ],
+    "indicators": [
+      {
+        "id": "55",
+        "title": "Tujuan strategis pengembangan",
+        "group": 7,
+        "needs": [
+          "SWOT",
+          "RENJA"
+        ],
+        "page": 37
+      },
+      {
+        "id": "56",
+        "title": "Program pengembangan berkelanjutan",
+        "group": 7,
+        "needs": [
+          "RENJA",
+          "DANA",
+          "RTM"
+        ],
+        "page": 37
+      }
+    ],
+    "attachments": [
+      "Renstra/SWOT dan rencana disahkan",
+      "Rincian anggaran/sumber daya",
+      "Pemantauan serta evaluasi keberlanjutan"
+    ],
+    "dataRule": "Pisahkan target, komitmen sumber daya, realisasi, dan hasil. Perubahan program memiliki dasar keputusan dan jejak versi.",
+    "columns": [
+      "Tujuan/program",
+      "Baseline/target/ukuran",
+      "Waktu dan PIC",
+      "Biaya/sumber daya",
+      "Progres/bukti/risiko"
+    ]
+  }
+]

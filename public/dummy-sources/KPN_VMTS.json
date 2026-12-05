@@ -1,0 +1,90 @@
+{
+  "notice": "DATA DUMMY - seluruh fakta dan status fiktif untuk simulasi alur. Bukan dokumen sumber institusi.",
+  "version": 1,
+  "dummy": true,
+  "id": "DUMMY-KPN-VMTS",
+  "title": "DUMMY - Kebijakan VMTS dan Renstra - D3 KPN",
+  "type": "VMTS",
+  "scope": "D3 KPN",
+  "kind": "Berlaku",
+  "dataStart": "2026-01-01",
+  "dataEnd": "2026-06-30",
+  "validFrom": "2026-01-01",
+  "validUntil": "2026-12-31",
+  "nextReview": "2026-12-31",
+  "fields": {
+    "VMTS-S1": "DATA DUMMY - D3 KPN. SK DUMMY-VMTS/2025 ditetapkan 15 Januari 2025 untuk 2025-2029. Unit contoh: UPPS Kemaritiman dan prodi. Dokumen ini sepenuhnya fiktif.",
+    "VMTS-S2": "DATA DUMMY - D3 KPN. Visi contoh: menghasilkan lulusan vokasi kemaritiman yang kompeten, beretika dan mampu mengembangkan layanan pelayaran. Misi contoh mencakup pendidikan terapan, riset keselamatan, pengabdian dan kemitraan industri.",
+    "VMTS-S3": "DATA DUMMY - D3 KPN. Tujuan PPM contoh: lulusan bekerja profesional dalam tiga tahun setelah lulus. Sasaran 2026: CPL minimal 75%, sertifikasi dosen 80%, respons tracer 60%. Kurikulum menghubungkan sasaran dengan CPL dan mata kuliah.",
+    "VMTS-S4": "DATA DUMMY - D3 KPN. Penyusunan contoh melibatkan 8 dosen, 2 taruna, 3 alumni dan 2 mitra. Masukan tentang komunikasi maritim diterima; perubahan dicatat dalam risalah DUMMY-FGD/01.",
+    "VMTS-S5": "DATA DUMMY - D3 KPN. Tinjauan contoh 20 Juni 2026 mempertahankan visi dan memperkuat program simulasi. Kaprodi memantau CPL setiap semester; Kajur meninjau kemitraan paling lambat 30 September 2026."
+  },
+  "sources": [
+    {
+      "label": "Arsip sumber DUMMY TPL-VMTS D3 KPN",
+      "url": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_VMTS.json",
+      "version": "DUMMY-COMPLETE-2026-1-v1"
+    }
+  ],
+  "facts": [],
+  "links": [
+    {
+      "indicatorId": "1",
+      "prodi": "D3 KPN",
+      "types": [
+        "VMTS"
+      ],
+      "locator": "VMTS-S1, VMTS-S2, VMTS-S3, VMTS-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 1; sumber fiktif dapat dibaca pada arsip JSON."
+    },
+    {
+      "indicatorId": "2",
+      "prodi": "D3 KPN",
+      "types": [
+        "VMTS"
+      ],
+      "locator": "VMTS-S1, VMTS-S4, VMTS-S5",
+      "rationale": "DUMMY: kontribusi data sesuai petunjuk bagian untuk butir 2; sumber fiktif dapat dibaca pada arsip JSON."
+    }
+  ],
+  "fulfilments": {
+    "VMTS-S1": {
+      "state": "Tersedia",
+      "locator": "Objek fields.VMTS-S1 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_VMTS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "VMTS-S2": {
+      "state": "Tersedia",
+      "locator": "Objek fields.VMTS-S2 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_VMTS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "VMTS-S3": {
+      "state": "Tersedia",
+      "locator": "Objek fields.VMTS-S3 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_VMTS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "VMTS-S4": {
+      "state": "Tersedia",
+      "locator": "Objek fields.VMTS-S4 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_VMTS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    },
+    "VMTS-S5": {
+      "state": "Tersedia",
+      "locator": "Objek fields.VMTS-S5 dan facts pada arsip sumber dummy",
+      "sourceUrl": "https://simpadu-kemaritiman-polbeng.dryoctopus32.chatgpt.site/dummy-sources/KPN_VMTS.json",
+      "note": "DUMMY: seluruh komponen petunjuk ditelaah dalam skenario simulasi; bukan verifikasi institusi."
+    }
+  },
+  "owner": "kajur@contoh.invalid",
+  "authors": [
+    "kajur@contoh.invalid"
+  ],
+  "status": "Diverifikasi",
+  "reviewer": "penelaah-upps@contoh.invalid",
+  "reviewNote": "DUMMY: verifikasi simulasi atas isian, sumber, periode dan pemetaan; bukan pengesahan institusi.",
+  "updated": "2026-07-05T03:00:00Z"
+}

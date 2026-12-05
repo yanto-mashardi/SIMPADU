@@ -1,0 +1,36 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: vps/Dockerfile
+      args:
+        SIMPADU_PUBLIC_ORIGIN: https://${SIMPADU_DOMAIN:?Isi domain}
+    restart: unless-stopped
+    environment:
+      SIMPADU_PUBLIC_ORIGIN: https://${SIMPADU_DOMAIN:?Isi domain}
+      SIMPADU_ADMIN_EMAIL: ${SIMPADU_ADMIN_EMAIL:?Isi email administrator}
+      SIMPADU_ADMIN_NAME: ${SIMPADU_ADMIN_NAME:-Administrator SIMPADU}
+      SIMPADU_PROXY_SECRET: ${SIMPADU_PROXY_SECRET:?Isi rahasia proxy}
+    ports:
+      - "127.0.0.1:3300:3000"
+    volumes:
+      - simpadu_data:/data
+  gateway:
+    image: caddy:2
+    profiles: [gateway]
+    restart: unless-stopped
+    depends_on: [app]
+    ports: ["80:80", "443:443", "443:443/udp"]
+    environment:
+      SIMPADU_DOMAIN: ${SIMPADU_DOMAIN:?Isi domain}
+      SIMPADU_ADMIN_EMAIL: ${SIMPADU_ADMIN_EMAIL:?Isi email administrator}
+      SIMPADU_PASSWORD_HASH: ${SIMPADU_PASSWORD_HASH:?Isi hash password}
+      SIMPADU_PROXY_SECRET: ${SIMPADU_PROXY_SECRET:?Isi rahasia proxy}
+    volumes:
+      - ./vps/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+volumes:
+  simpadu_data:
+  caddy_data:
+  caddy_config:

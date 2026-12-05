@@ -1,0 +1,96 @@
+﻿Kode template,Versi,Judul,Koordinator usulan,Butir,Indikator,Bagian template,Halaman PDF matriks,Tautan DOCX
+TPL-VMTS,1.0.0,Kebijakan VMTS dan Renstra,Kajur,1,Kekhasan VMTS,VMTS-S1; VMTS-S2; VMTS-S3; VMTS-S5,2,/templates/TPL_VMTS_v1_0_0.docx
+TPL-VMTS,1.0.0,Kebijakan VMTS dan Renstra,Kajur,2,Penyusunan VMTS,VMTS-S1; VMTS-S4; VMTS-S5,2,/templates/TPL_VMTS_v1_0_0.docx
+TPL-FGD,1.0.0,Risalah pelibatan pemangku kepentingan,Kaprodi,2,Penyusunan VMTS,FGD-S1; FGD-S2; FGD-S3; FGD-S4; FGD-S5,2,/templates/TPL_FGD_v1_0_0.docx
+TPL-FGD,1.0.0,Risalah pelibatan pemangku kepentingan,Kaprodi,12,Pemutakhiran kurikulum,FGD-S1; FGD-S2; FGD-S3; FGD-S4; FGD-S5,9,/templates/TPL_FGD_v1_0_0.docx
+TPL-FGD,1.0.0,Risalah pelibatan pemangku kepentingan,Kaprodi,14,Kesesuaian dan tinjauan CPL,FGD-S1; FGD-S2; FGD-S3; FGD-S4; FGD-S5,10,/templates/TPL_FGD_v1_0_0.docx
+TPL-SOS,1.0.0,Sosialisasi dan pemahaman VMTS,Kaprodi,3,Pemahaman dan capaian VMTS,SOS-S1; SOS-S2; SOS-S3; SOS-S4; SOS-S5,3,/templates/TPL_SOS_v1_0_0.docx
+TPL-ORG,1.0.0,Struktur organisasi dan penugasan,Kajur,4,Sistem tata pamong,ORG-S1; ORG-S2; ORG-S3; ORG-S5,4,/templates/TPL_ORG_v1_0_0.docx
+TPL-ORG,1.0.0,Struktur organisasi dan penugasan,Kajur,5,Kepemimpinan dan manajemen,ORG-S2; ORG-S3; ORG-S4,5,/templates/TPL_ORG_v1_0_0.docx
+TPL-ORG,1.0.0,Struktur organisasi dan penugasan,Kajur,49,Unit mutu dan perangkat SPMI,ORG-S1; ORG-S2; ORG-S5,30,/templates/TPL_ORG_v1_0_0.docx
+TPL-RTM,1.0.0,Rapat tinjauan manajemen,Kajur,3,Pemahaman dan capaian VMTS,RTM-S1; RTM-S2,3,/templates/TPL_RTM_v1_0_0.docx
+TPL-RTM,1.0.0,Rapat tinjauan manajemen,Kajur,4,Sistem tata pamong,RTM-S1; RTM-S3,4,/templates/TPL_RTM_v1_0_0.docx
+TPL-RTM,1.0.0,Rapat tinjauan manajemen,Kajur,5,Kepemimpinan dan manajemen,RTM-S1; RTM-S3,5,/templates/TPL_RTM_v1_0_0.docx
+TPL-RTM,1.0.0,Rapat tinjauan manajemen,Kajur,8,Pengelolaan keuangan,RTM-S3,8,/templates/TPL_RTM_v1_0_0.docx
+TPL-RTM,1.0.0,Rapat tinjauan manajemen,Kajur,50,Indikator kinerja tambahan,RTM-S2; RTM-S5,31,/templates/TPL_RTM_v1_0_0.docx
+TPL-RTM,1.0.0,Rapat tinjauan manajemen,Kajur,51,PPEPP dan audit internal,RTM-S1; RTM-S4; RTM-S5,32,/templates/TPL_RTM_v1_0_0.docx
+TPL-RTM,1.0.0,Rapat tinjauan manajemen,Kajur,52,Evaluasi capaian kinerja,RTM-S2; RTM-S4,33,/templates/TPL_RTM_v1_0_0.docx
+TPL-RTM,1.0.0,Rapat tinjauan manajemen,Kajur,56,Program pengembangan berkelanjutan,RTM-S5,37,/templates/TPL_RTM_v1_0_0.docx
+TPL-MITRA,1.0.0,Portofolio kerja sama dan manfaat,Kaprodi,6,Relevansi dan tingkat kerja sama,MITRA-S1; MITRA-S5,6,/templates/TPL_MITRA_v1_0_0.docx
+TPL-MITRA,1.0.0,Portofolio kerja sama dan manfaat,Kaprodi,7,Pelaksanaan kerja sama,MITRA-S2; MITRA-S5,7,/templates/TPL_MITRA_v1_0_0.docx
+TPL-MITRA,1.0.0,Portofolio kerja sama dan manfaat,Kaprodi,27,Dosen industri/praktisi,MITRA-S3; MITRA-S5,18,/templates/TPL_MITRA_v1_0_0.docx
+TPL-MITRA,1.0.0,Portofolio kerja sama dan manfaat,Kaprodi,34,Produk/jasa DTPS teradopsi,MITRA-S4; MITRA-S5,22,/templates/TPL_MITRA_v1_0_0.docx
+TPL-MITRA,1.0.0,Portofolio kerja sama dan manfaat,Kaprodi,41,Karya mahasiswa teradopsi,MITRA-S4; MITRA-S5,27,/templates/TPL_MITRA_v1_0_0.docx
+TPL-DANA,1.0.0,Anggaran dan realisasi tridharma,Kajur,8,Pengelolaan keuangan,DANA-S1; DANA-S4,8,/templates/TPL_DANA_v1_0_0.docx
+TPL-DANA,1.0.0,Anggaran dan realisasi tridharma,Kajur,9,Biaya operasional pendidikan,DANA-S2,8,/templates/TPL_DANA_v1_0_0.docx
+TPL-DANA,1.0.0,Anggaran dan realisasi tridharma,Kajur,10,Pendanaan penelitian,DANA-S3,8,/templates/TPL_DANA_v1_0_0.docx
+TPL-DANA,1.0.0,Anggaran dan realisasi tridharma,Kajur,11,Pendanaan PkM,DANA-S3,8,/templates/TPL_DANA_v1_0_0.docx
+TPL-DANA,1.0.0,Anggaran dan realisasi tridharma,Kajur,56,Program pengembangan berkelanjutan,DANA-S5,37,/templates/TPL_DANA_v1_0_0.docx
+TPL-KUR,1.0.0,Kurikulum dan pemetaan OBE,Kaprodi,1,Kekhasan VMTS,KUR-S1,2,/templates/TPL_KUR_v1_0_0.docx
+TPL-KUR,1.0.0,Kurikulum dan pemetaan OBE,Kaprodi,12,Pemutakhiran kurikulum,KUR-S1; KUR-S5,9,/templates/TPL_KUR_v1_0_0.docx
+TPL-KUR,1.0.0,Kurikulum dan pemetaan OBE,Kaprodi,13,Profil lulusan dan CPL,KUR-S2; KUR-S3,9,/templates/TPL_KUR_v1_0_0.docx
+TPL-KUR,1.0.0,Kurikulum dan pemetaan OBE,Kaprodi,14,Kesesuaian dan tinjauan CPL,KUR-S2; KUR-S3; KUR-S5,10,/templates/TPL_KUR_v1_0_0.docx
+TPL-KUR,1.0.0,Kurikulum dan pemetaan OBE,Kaprodi,18,Pembelajaran praktik,KUR-S4,14,/templates/TPL_KUR_v1_0_0.docx
+TPL-KUR,1.0.0,Kurikulum dan pemetaan OBE,Kaprodi,27,Dosen industri/praktisi,KUR-S5,18,/templates/TPL_KUR_v1_0_0.docx
+TPL-RPS,1.0.0,RPS dan hasil peninjauannya,Dosen,15,RPS dan peninjauannya,RPS-S1; RPS-S2; RPS-S3; RPS-S5,11,/templates/TPL_RPS_v1_0_0.docx
+TPL-RPS,1.0.0,RPS dan hasil peninjauannya,Dosen,17,Integrasi penelitian/PkM,RPS-S4,14,/templates/TPL_RPS_v1_0_0.docx
+TPL-AJAR,1.0.0,Pelaksanaan pembelajaran dan praktik,Dosen,16,Proses pembelajaran,AJAR-S1; AJAR-S2; AJAR-S4; AJAR-S5,13,/templates/TPL_AJAR_v1_0_0.docx
+TPL-AJAR,1.0.0,Pelaksanaan pembelajaran dan praktik,Dosen,18,Pembelajaran praktik,AJAR-S3,14,/templates/TPL_AJAR_v1_0_0.docx
+TPL-OBE,1.0.0,Pengukuran CPL dan evaluasi pembelajaran,Kaprodi,13,Profil lulusan dan CPL,OBE-S1; OBE-S2; OBE-S3,9,/templates/TPL_OBE_v1_0_0.docx
+TPL-OBE,1.0.0,Pengukuran CPL dan evaluasi pembelajaran,Kaprodi,14,Kesesuaian dan tinjauan CPL,OBE-S1; OBE-S3; OBE-S5,10,/templates/TPL_OBE_v1_0_0.docx
+TPL-OBE,1.0.0,Pengukuran CPL dan evaluasi pembelajaran,Kaprodi,16,Proses pembelajaran,OBE-S2; OBE-S3; OBE-S5,13,/templates/TPL_OBE_v1_0_0.docx
+TPL-OBE,1.0.0,Pengukuran CPL dan evaluasi pembelajaran,Kaprodi,52,Evaluasi capaian kinerja,OBE-S4; OBE-S5,33,/templates/TPL_OBE_v1_0_0.docx
+TPL-RISET,1.0.0,Portofolio penelitian dan luaran,Dosen,10,Pendanaan penelitian,RISET-S2,8,/templates/TPL_RISET_v1_0_0.docx
+TPL-RISET,1.0.0,Portofolio penelitian dan luaran,Dosen,17,Integrasi penelitian/PkM,RISET-S4,14,/templates/TPL_RISET_v1_0_0.docx
+TPL-RISET,1.0.0,Portofolio penelitian dan luaran,Dosen,20,Kesesuaian penelitian,RISET-S1; RISET-S5,15,/templates/TPL_RISET_v1_0_0.docx
+TPL-RISET,1.0.0,Portofolio penelitian dan luaran,Dosen,30,Kegiatan penelitian DTPS,RISET-S2; RISET-S5,19,/templates/TPL_RISET_v1_0_0.docx
+TPL-RISET,1.0.0,Portofolio penelitian dan luaran,Dosen,32,Publikasi dan presentasi DTPS,RISET-S3; RISET-S5,21,/templates/TPL_RISET_v1_0_0.docx
+TPL-RISET,1.0.0,Portofolio penelitian dan luaran,Dosen,33,Luaran penelitian/PkM,RISET-S3; RISET-S5,22,/templates/TPL_RISET_v1_0_0.docx
+TPL-RISET,1.0.0,Portofolio penelitian dan luaran,Dosen,34,Produk/jasa DTPS teradopsi,RISET-S4; RISET-S5,22,/templates/TPL_RISET_v1_0_0.docx
+TPL-PKM,1.0.0,Portofolio pengabdian dan dampak,Dosen,11,Pendanaan PkM,PKM-S2,8,/templates/TPL_PKM_v1_0_0.docx
+TPL-PKM,1.0.0,Portofolio pengabdian dan dampak,Dosen,17,Integrasi penelitian/PkM,PKM-S4,14,/templates/TPL_PKM_v1_0_0.docx
+TPL-PKM,1.0.0,Portofolio pengabdian dan dampak,Dosen,21,Kesesuaian PkM,PKM-S1; PKM-S5,16,/templates/TPL_PKM_v1_0_0.docx
+TPL-PKM,1.0.0,Portofolio pengabdian dan dampak,Dosen,22,Pelibatan mahasiswa pada PkM,PKM-S3; PKM-S5,16,/templates/TPL_PKM_v1_0_0.docx
+TPL-PKM,1.0.0,Portofolio pengabdian dan dampak,Dosen,31,Kegiatan PkM DTPS,PKM-S2; PKM-S5,20,/templates/TPL_PKM_v1_0_0.docx
+TPL-PKM,1.0.0,Portofolio pengabdian dan dampak,Dosen,33,Luaran penelitian/PkM,PKM-S4,22,/templates/TPL_PKM_v1_0_0.docx
+TPL-PKM,1.0.0,Portofolio pengabdian dan dampak,Dosen,34,Produk/jasa DTPS teradopsi,PKM-S4,22,/templates/TPL_PKM_v1_0_0.docx
+TPL-SDM,1.0.0,Data dosen dan tenaga kependidikan,Kaprodi,23,Kecukupan DTPS,SDM-S1; SDM-S5,17,/templates/TPL_SDM_v1_0_0.docx
+TPL-SDM,1.0.0,Data dosen dan tenaga kependidikan,Kaprodi,24,Kualifikasi akademik DTPS,SDM-S2,17,/templates/TPL_SDM_v1_0_0.docx
+TPL-SDM,1.0.0,Data dosen dan tenaga kependidikan,Kaprodi,25,Jabatan akademik DTPS,SDM-S2,18,/templates/TPL_SDM_v1_0_0.docx
+TPL-SDM,1.0.0,Data dosen dan tenaga kependidikan,Kaprodi,26,Sertifikasi DTPS,SDM-S2,18,/templates/TPL_SDM_v1_0_0.docx
+TPL-SDM,1.0.0,Data dosen dan tenaga kependidikan,Kaprodi,27,Dosen industri/praktisi,SDM-S3,18,/templates/TPL_SDM_v1_0_0.docx
+TPL-SDM,1.0.0,Data dosen dan tenaga kependidikan,Kaprodi,28,Kecukupan tenaga kependidikan,SDM-S1; SDM-S2; SDM-S5,19,/templates/TPL_SDM_v1_0_0.docx
+TPL-SDM,1.0.0,Data dosen dan tenaga kependidikan,Kaprodi,29,Beban kerja DTPS,SDM-S3,19,/templates/TPL_SDM_v1_0_0.docx
+TPL-SDM,1.0.0,Data dosen dan tenaga kependidikan,Kaprodi,30,Kegiatan penelitian DTPS,SDM-S4,19,/templates/TPL_SDM_v1_0_0.docx
+TPL-SDM,1.0.0,Data dosen dan tenaga kependidikan,Kaprodi,31,Kegiatan PkM DTPS,SDM-S4,20,/templates/TPL_SDM_v1_0_0.docx
+TPL-SDM,1.0.0,Data dosen dan tenaga kependidikan,Kaprodi,35,Rekognisi DTPS,SDM-S4,23,/templates/TPL_SDM_v1_0_0.docx
+TPL-SDM,1.0.0,Data dosen dan tenaga kependidikan,Kaprodi,38,Rasio mahasiswa–DTPS,SDM-S1; SDM-S5,25,/templates/TPL_SDM_v1_0_0.docx
+TPL-LAB,1.0.0,Inventaris dan kelayakan laboratorium,Kalab,28,Kecukupan tenaga kependidikan,LAB-S4; LAB-S5,19,/templates/TPL_LAB_v1_0_0.docx
+TPL-LAB,1.0.0,Inventaris dan kelayakan laboratorium,Kalab,36,Kecukupan sarana/prasarana,LAB-S1; LAB-S2; LAB-S3; LAB-S5,23,/templates/TPL_LAB_v1_0_0.docx
+TPL-K3L,1.0.0,Keselamatan dan lingkungan,Kalab,37,Penerapan K3L,K3L-S1; K3L-S2; K3L-S3; K3L-S4; K3L-S5,25,/templates/TPL_K3L_v1_0_0.docx
+TPL-AKAD,1.0.0,Kegiatan akademik dan prestasi,Dosen,19,Suasana akademik,AKAD-S1; AKAD-S2; AKAD-S4; AKAD-S5,14,/templates/TPL_AKAD_v1_0_0.docx
+TPL-AKAD,1.0.0,Kegiatan akademik dan prestasi,Dosen,40,Prestasi mahasiswa,AKAD-S3; AKAD-S4,26,/templates/TPL_AKAD_v1_0_0.docx
+TPL-MHS,1.0.0,Data mahasiswa dan kelulusan,Kaprodi,9,Biaya operasional pendidikan,MHS-S1; MHS-S5,8,/templates/TPL_MHS_v1_0_0.docx
+TPL-MHS,1.0.0,Data mahasiswa dan kelulusan,Kaprodi,38,Rasio mahasiswa–DTPS,MHS-S1; MHS-S5,25,/templates/TPL_MHS_v1_0_0.docx
+TPL-MHS,1.0.0,Data mahasiswa dan kelulusan,Kaprodi,39,IPK lulusan,MHS-S2; MHS-S5,25,/templates/TPL_MHS_v1_0_0.docx
+TPL-MHS,1.0.0,Data mahasiswa dan kelulusan,Kaprodi,40,Prestasi mahasiswa,MHS-S4; MHS-S5,26,/templates/TPL_MHS_v1_0_0.docx
+TPL-MHS,1.0.0,Data mahasiswa dan kelulusan,Kaprodi,41,Karya mahasiswa teradopsi,MHS-S4; MHS-S5,27,/templates/TPL_MHS_v1_0_0.docx
+TPL-MHS,1.0.0,Data mahasiswa dan kelulusan,Kaprodi,42,Masa studi,MHS-S2; MHS-S5,27,/templates/TPL_MHS_v1_0_0.docx
+TPL-MHS,1.0.0,Data mahasiswa dan kelulusan,Kaprodi,43,Kelulusan tepat waktu,MHS-S3; MHS-S5,27,/templates/TPL_MHS_v1_0_0.docx
+TPL-TRACER,1.0.0,Tracer study dan data karier,Kaprodi,44,Pelaksanaan tracer study,TRACER-S1; TRACER-S5,28,/templates/TPL_TRACER_v1_0_0.docx
+TPL-TRACER,1.0.0,Tracer study dan data karier,Kaprodi,45,Waktu tunggu lulusan,TRACER-S2; TRACER-S5,28,/templates/TPL_TRACER_v1_0_0.docx
+TPL-TRACER,1.0.0,Tracer study dan data karier,Kaprodi,46,Kesesuaian bidang kerja,TRACER-S3; TRACER-S5,29,/templates/TPL_TRACER_v1_0_0.docx
+TPL-TRACER,1.0.0,Tracer study dan data karier,Kaprodi,47,Tingkat/ukuran tempat kerja,TRACER-S4; TRACER-S5,29,/templates/TPL_TRACER_v1_0_0.docx
+TPL-PENGGUNA,1.0.0,Survei pengguna lulusan,Kaprodi,13,Profil lulusan dan CPL,PENGGUNA-S4; PENGGUNA-S5,9,/templates/TPL_PENGGUNA_v1_0_0.docx
+TPL-PENGGUNA,1.0.0,Survei pengguna lulusan,Kaprodi,48,Kepuasan pengguna lulusan,PENGGUNA-S1; PENGGUNA-S2; PENGGUNA-S3; PENGGUNA-S5,29,/templates/TPL_PENGGUNA_v1_0_0.docx
+TPL-SPMI,1.0.0,Perangkat SPMI dan indikator kinerja,Kajur,49,Unit mutu dan perangkat SPMI,SPMI-S1; SPMI-S2; SPMI-S5,30,/templates/TPL_SPMI_v1_0_0.docx
+TPL-SPMI,1.0.0,Perangkat SPMI dan indikator kinerja,Kajur,50,Indikator kinerja tambahan,SPMI-S3; SPMI-S5,31,/templates/TPL_SPMI_v1_0_0.docx
+TPL-SPMI,1.0.0,Perangkat SPMI dan indikator kinerja,Kajur,51,PPEPP dan audit internal,SPMI-S4; SPMI-S5,32,/templates/TPL_SPMI_v1_0_0.docx
+TPL-AMI,1.0.0,Audit mutu dan tindakan perbaikan,Kaprodi,51,PPEPP dan audit internal,AMI-S1; AMI-S2; AMI-S3; AMI-S4; AMI-S5,32,/templates/TPL_AMI_v1_0_0.docx
+TPL-AMI,1.0.0,Audit mutu dan tindakan perbaikan,Kaprodi,52,Evaluasi capaian kinerja,AMI-S3; AMI-S4; AMI-S5,33,/templates/TPL_AMI_v1_0_0.docx
+TPL-PUAS,1.0.0,Survei kepuasan dan evaluasi layanan,Kaprodi,7,Pelaksanaan kerja sama,PUAS-S1; PUAS-S3; PUAS-S4,7,/templates/TPL_PUAS_v1_0_0.docx
+TPL-PUAS,1.0.0,Survei kepuasan dan evaluasi layanan,Kaprodi,53,Kepuasan pemangku kepentingan,PUAS-S1; PUAS-S2; PUAS-S3; PUAS-S4; PUAS-S5,33,/templates/TPL_PUAS_v1_0_0.docx
+TPL-SWOT,1.0.0,Analisis lingkungan dan SWOT,Kaprodi,54,Lingkungan eksternal dan SWOT,SWOT-S1; SWOT-S2; SWOT-S3; SWOT-S4,35,/templates/TPL_SWOT_v1_0_0.docx
+TPL-SWOT,1.0.0,Analisis lingkungan dan SWOT,Kaprodi,55,Tujuan strategis pengembangan,SWOT-S4; SWOT-S5,37,/templates/TPL_SWOT_v1_0_0.docx
+TPL-RENJA,1.0.0,Rencana pengembangan dan pemantauan,Kajur,55,Tujuan strategis pengembangan,RENJA-S1; RENJA-S2; RENJA-S5,37,/templates/TPL_RENJA_v1_0_0.docx
+TPL-RENJA,1.0.0,Rencana pengembangan dan pemantauan,Kajur,56,Program pengembangan berkelanjutan,RENJA-S2; RENJA-S3; RENJA-S4; RENJA-S5,37,/templates/TPL_RENJA_v1_0_0.docx

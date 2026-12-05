@@ -1,0 +1,1608 @@
+{
+  "source_commit": "dcec363bafefda292e1d8e77b81a9a622d5d67a8",
+  "original_file_count": 267,
+  "files": [
+    {
+      "path": ".gitignore",
+      "source_sha": "505d1524ebb34cf902f9f28e25ba9ad95ce64cb5",
+      "export_sha": "ffdd75696c4f58e953213b0e8f1772a86e64676b",
+      "identical_to_sites": false
+    },
+    {
+      "path": ".npmrc",
+      "source_sha": "9f274d6425b9792ae0a70cb0b96a29fd98ec6ed6",
+      "export_sha": "9f274d6425b9792ae0a70cb0b96a29fd98ec6ed6",
+      "identical_to_sites": true
+    },
+    {
+      "path": ".openai/hosting.json",
+      "source_sha": "ff6847ad96ef370b7f97fff75ae1e6245510de47",
+      "export_sha": "ff6847ad96ef370b7f97fff75ae1e6245510de47",
+      "identical_to_sites": true
+    },
+    {
+      "path": "README.md",
+      "source_sha": "a20697cb3323c166384a4939e88446322db2b6f0",
+      "export_sha": "cb48364317bf2e3f28ac110feda51cbd7930ea11",
+      "identical_to_sites": false
+    },
+    {
+      "path": "app/api/accreditation/route.ts",
+      "source_sha": "8dc440cf68633ee3b6244bbccbef4b7c76831379",
+      "export_sha": "8dc440cf68633ee3b6244bbccbef4b7c76831379",
+      "identical_to_sites": true
+    },
+    {
+      "path": "app/api/semester/route.ts",
+      "source_sha": "a0c47504d0b5201af1cb65cf7e814773ca0a2a34",
+      "export_sha": "a0c47504d0b5201af1cb65cf7e814773ca0a2a34",
+      "identical_to_sites": true
+    },
+    {
+      "path": "app/api/workspace/route.ts",
+      "source_sha": "3b5c0b0a83b1754f8f0f172524f3a3d590fa2266",
+      "export_sha": "3b5c0b0a83b1754f8f0f172524f3a3d590fa2266",
+      "identical_to_sites": true
+    },
+    {
+      "path": "app/audit/page.tsx",
+      "source_sha": "c5695ba6ab9a9806f076e242b519041bab4ce336",
+      "export_sha": "c5695ba6ab9a9806f076e242b519041bab4ce336",
+      "identical_to_sites": true
+    },
+    {
+      "path": "app/chatgpt-auth.ts",
+      "source_sha": "a0ae2ed9a9771b5fc36a06af554a05c18b2a13b3",
+      "export_sha": "a0ae2ed9a9771b5fc36a06af554a05c18b2a13b3",
+      "identical_to_sites": true
+    },
+    {
+      "path": "app/evadi/page.tsx",
+      "source_sha": "5c254c2b5d09a246ac0c64d051d88b1238a87b27",
+      "export_sha": "5c254c2b5d09a246ac0c64d051d88b1238a87b27",
+      "identical_to_sites": true
+    },
+    {
+      "path": "app/forms/page.tsx",
+      "source_sha": "d5da74aa0d5119c99b58ae3741fd60f176b973a5",
+      "export_sha": "d5da74aa0d5119c99b58ae3741fd60f176b973a5",
+      "identical_to_sites": true
+    },
+    {
+      "path": "app/globals.css",
+      "source_sha": "8158521b9d7c0fbb253b03d2cc982eccefe1722e",
+      "export_sha": "8158521b9d7c0fbb253b03d2cc982eccefe1722e",
+      "identical_to_sites": true
+    },
+    {
+      "path": "app/layout.tsx",
+      "source_sha": "a8338c16c5b05afdfae7ad73d47bdff4ad542d84",
+      "export_sha": "a8338c16c5b05afdfae7ad73d47bdff4ad542d84",
+      "identical_to_sites": true
+    },
+    {
+      "path": "app/page.tsx",
+      "source_sha": "db31df18711cab0390edee0ac865561c205c8eb8",
+      "export_sha": "db31df18711cab0390edee0ac865561c205c8eb8",
+      "identical_to_sites": true
+    },
+    {
+      "path": "app/portal.tsx",
+      "source_sha": "7f576445d1b9acb7202d878994ad5de6a86fb03a",
+      "export_sha": "7f576445d1b9acb7202d878994ad5de6a86fb03a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "app/templates/page.tsx",
+      "source_sha": "bd06ff60aaaf3e7b13564e7c8df76a69f1e70143",
+      "export_sha": "bd06ff60aaaf3e7b13564e7c8df76a69f1e70143",
+      "identical_to_sites": true
+    },
+    {
+      "path": "cloudflare-env.d.ts",
+      "source_sha": "856e090c902917b4e1cebee0e08ea1d398fd01c3",
+      "export_sha": "856e090c902917b4e1cebee0e08ea1d398fd01c3",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components.json",
+      "source_sha": "c8f5bb16f79ed774f67415a8dc2b4a38243e3e90",
+      "export_sha": "c8f5bb16f79ed774f67415a8dc2b4a38243e3e90",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/connector-error.tsx",
+      "source_sha": "3c994dc58811e4b02250092fec54b0b788edcc2c",
+      "export_sha": "3c994dc58811e4b02250092fec54b0b788edcc2c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/evidence-template-catalog.tsx",
+      "source_sha": "589e4cc4dda60dae7a8743280a85933ef723cf64",
+      "export_sha": "589e4cc4dda60dae7a8743280a85933ef723cf64",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/indicator-audit.tsx",
+      "source_sha": "130616a5fdc1efe0c4852c164b3075403b56e41c",
+      "export_sha": "130616a5fdc1efe0c4852c164b3075403b56e41c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/requirement-inputs.tsx",
+      "source_sha": "2bad309fa9e29a388aea0a9689044168ef52ebea",
+      "export_sha": "2bad309fa9e29a388aea0a9689044168ef52ebea",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/semester-workbench.tsx",
+      "source_sha": "4bba3a8bbb8ee290ae31e9581f886ab96d8ecefe",
+      "export_sha": "4bba3a8bbb8ee290ae31e9581f886ab96d8ecefe",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/accordion.tsx",
+      "source_sha": "91e3a250ce6ee0797b0258454d774800650adcc8",
+      "export_sha": "91e3a250ce6ee0797b0258454d774800650adcc8",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/alert-dialog.tsx",
+      "source_sha": "dad327341382f200b84d5f833eb1b7a74b0e7469",
+      "export_sha": "dad327341382f200b84d5f833eb1b7a74b0e7469",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/alert.tsx",
+      "source_sha": "f99164ed4b320790482f514342dab5e72f284aca",
+      "export_sha": "f99164ed4b320790482f514342dab5e72f284aca",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/aspect-ratio.tsx",
+      "source_sha": "57e38fa96f9c0cb767d7b8de0d6dbc171d1b921a",
+      "export_sha": "57e38fa96f9c0cb767d7b8de0d6dbc171d1b921a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/attachment.tsx",
+      "source_sha": "5bdd1ce7db5800eb55198cd0291a1e47dc67fb0d",
+      "export_sha": "5bdd1ce7db5800eb55198cd0291a1e47dc67fb0d",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/avatar.tsx",
+      "source_sha": "ea658505703a577fe93341e5e1a0b478c27245f7",
+      "export_sha": "ea658505703a577fe93341e5e1a0b478c27245f7",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/badge.tsx",
+      "source_sha": "6eb2a057aae0e23a74368cc4daf9657210e9a740",
+      "export_sha": "6eb2a057aae0e23a74368cc4daf9657210e9a740",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/breadcrumb.tsx",
+      "source_sha": "004bb63a4c92229e612b6126d79fb7b078aa7565",
+      "export_sha": "004bb63a4c92229e612b6126d79fb7b078aa7565",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/bubble.tsx",
+      "source_sha": "792146e61d80ef595d032d5d09a3d572d50f1374",
+      "export_sha": "792146e61d80ef595d032d5d09a3d572d50f1374",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/button-group.tsx",
+      "source_sha": "cd550d7afca6562548afe3f595b352406f7f3951",
+      "export_sha": "cd550d7afca6562548afe3f595b352406f7f3951",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "source_sha": "4d38506cee5430d95a59ec6a2a0cef2b79217e7a",
+      "export_sha": "4d38506cee5430d95a59ec6a2a0cef2b79217e7a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/calendar.tsx",
+      "source_sha": "5d31419b130a18c52320f5a21546a9236123b6bf",
+      "export_sha": "5d31419b130a18c52320f5a21546a9236123b6bf",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/card.tsx",
+      "source_sha": "acf57dc5a534792273b8fb86227e92e001f3dc53",
+      "export_sha": "acf57dc5a534792273b8fb86227e92e001f3dc53",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/carousel.tsx",
+      "source_sha": "0e05a77ea155fde6af5d9a4848b1d3953df6ea5a",
+      "export_sha": "0e05a77ea155fde6af5d9a4848b1d3953df6ea5a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/chart.tsx",
+      "source_sha": "9813c584e125847d88e9e7e7f9edff7e9ba45a97",
+      "export_sha": "9813c584e125847d88e9e7e7f9edff7e9ba45a97",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/checkbox.tsx",
+      "source_sha": "f5a7e433f3795b82a00c5c06a1fc6decf116a84a",
+      "export_sha": "f5a7e433f3795b82a00c5c06a1fc6decf116a84a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/collapsible.tsx",
+      "source_sha": "2f7a4e7fc64a8874373c1584646a63f28cd63c47",
+      "export_sha": "2f7a4e7fc64a8874373c1584646a63f28cd63c47",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/combobox.tsx",
+      "source_sha": "2415bd801031a16bbcee8343058825feecfaea69",
+      "export_sha": "2415bd801031a16bbcee8343058825feecfaea69",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/command.tsx",
+      "source_sha": "8fe3ccb406be52d28961b0c0220e87ecd19596ca",
+      "export_sha": "8fe3ccb406be52d28961b0c0220e87ecd19596ca",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/context-menu.tsx",
+      "source_sha": "5aaca76552cf0468b1def03c9e2c42f1f0b60734",
+      "export_sha": "5aaca76552cf0468b1def03c9e2c42f1f0b60734",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/dialog.tsx",
+      "source_sha": "84bdef4bb307087da1bfaf3cadf7be5dbda73f24",
+      "export_sha": "84bdef4bb307087da1bfaf3cadf7be5dbda73f24",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/direction.tsx",
+      "source_sha": "22e165774bd595fbf41d0c45efef1cf996897983",
+      "export_sha": "22e165774bd595fbf41d0c45efef1cf996897983",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/drawer.tsx",
+      "source_sha": "ad08671442203fe345093f364696bdf43528e0b7",
+      "export_sha": "ad08671442203fe345093f364696bdf43528e0b7",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/dropdown-menu.tsx",
+      "source_sha": "ae1fcf62f1e3b648554789b8fe02943d92bf00fc",
+      "export_sha": "ae1fcf62f1e3b648554789b8fe02943d92bf00fc",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/empty.tsx",
+      "source_sha": "ce4b0095f6d19d2eae2e465060e9060b0c210856",
+      "export_sha": "ce4b0095f6d19d2eae2e465060e9060b0c210856",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/field.tsx",
+      "source_sha": "ec849dae4d3dd06a973ba22e4b2248a25cf18148",
+      "export_sha": "ec849dae4d3dd06a973ba22e4b2248a25cf18148",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/form.tsx",
+      "source_sha": "f371fea1bc35380d28678c6cf53df8f65deb2776",
+      "export_sha": "f371fea1bc35380d28678c6cf53df8f65deb2776",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/hover-card.tsx",
+      "source_sha": "91e869c0d3091cbeddf5cb0266e82ddf56f829a6",
+      "export_sha": "91e869c0d3091cbeddf5cb0266e82ddf56f829a6",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/input-group.tsx",
+      "source_sha": "a7652d936fffd9c5bca4b88e6b9715bf559e667d",
+      "export_sha": "a7652d936fffd9c5bca4b88e6b9715bf559e667d",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/input-otp.tsx",
+      "source_sha": "6a556afacd71996bf0e385ff2b04869fb2ee4523",
+      "export_sha": "6a556afacd71996bf0e385ff2b04869fb2ee4523",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/input.tsx",
+      "source_sha": "f1124aea14eee062fc2f4c55dad5f0d9de0ccc1a",
+      "export_sha": "f1124aea14eee062fc2f4c55dad5f0d9de0ccc1a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/item.tsx",
+      "source_sha": "d5dbb1a9c2e70456e45a39887a4b7cc56d484a45",
+      "export_sha": "d5dbb1a9c2e70456e45a39887a4b7cc56d484a45",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/kbd.tsx",
+      "source_sha": "2459224fbc531f6306b73aaeb22e9022d9985332",
+      "export_sha": "2459224fbc531f6306b73aaeb22e9022d9985332",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/label.tsx",
+      "source_sha": "1ac80f701ebfe9dc02d632c08cafade732e46625",
+      "export_sha": "1ac80f701ebfe9dc02d632c08cafade732e46625",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/marker.tsx",
+      "source_sha": "cfa76c6c014ab342befcbf7571eb932917406522",
+      "export_sha": "cfa76c6c014ab342befcbf7571eb932917406522",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/menubar.tsx",
+      "source_sha": "4af16a428377f81cbb3f66adfe518308e0b690d8",
+      "export_sha": "4af16a428377f81cbb3f66adfe518308e0b690d8",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/message-scroller.tsx",
+      "source_sha": "0b05011259c026a357380c3834bce0ead8565d22",
+      "export_sha": "0b05011259c026a357380c3834bce0ead8565d22",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/message.tsx",
+      "source_sha": "53437e8db2b0fad1da06a7499e54ddaf116295c2",
+      "export_sha": "53437e8db2b0fad1da06a7499e54ddaf116295c2",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/native-select.tsx",
+      "source_sha": "3058398399ad6c029ad527052475b360b114715b",
+      "export_sha": "3058398399ad6c029ad527052475b360b114715b",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/navigation-menu.tsx",
+      "source_sha": "0a673f513c97fbeaae0872403b7582ab2ba7e3c3",
+      "export_sha": "0a673f513c97fbeaae0872403b7582ab2ba7e3c3",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/pagination.tsx",
+      "source_sha": "1dcfb0cc050c5f2bdd930522d627313d03d3690c",
+      "export_sha": "1dcfb0cc050c5f2bdd930522d627313d03d3690c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/popover.tsx",
+      "source_sha": "30058c4ec284ca9cad1ed1162d084ce3cd94e2b0",
+      "export_sha": "30058c4ec284ca9cad1ed1162d084ce3cd94e2b0",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/progress.tsx",
+      "source_sha": "b3ae25089ad549b7f13125e482f99b43dd895bd2",
+      "export_sha": "b3ae25089ad549b7f13125e482f99b43dd895bd2",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/radio-group.tsx",
+      "source_sha": "fe514536ed771f7adef0a6b9e4d1aeadc2c95481",
+      "export_sha": "fe514536ed771f7adef0a6b9e4d1aeadc2c95481",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/resizable.tsx",
+      "source_sha": "a76832a10b4c5c2a137e25c16478567ba86daf0d",
+      "export_sha": "a76832a10b4c5c2a137e25c16478567ba86daf0d",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/scroll-area.tsx",
+      "source_sha": "73c4eb1cdcd4a699b150a9ddc3e87bfb90b63d09",
+      "export_sha": "73c4eb1cdcd4a699b150a9ddc3e87bfb90b63d09",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/select.tsx",
+      "source_sha": "c0dc7120b4f78008ae5efc6d1c8b7ec8205c35d5",
+      "export_sha": "c0dc7120b4f78008ae5efc6d1c8b7ec8205c35d5",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/separator.tsx",
+      "source_sha": "cd873e3631b571060f166897b7b62e033e87c18f",
+      "export_sha": "cd873e3631b571060f166897b7b62e033e87c18f",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/sheet.tsx",
+      "source_sha": "cb53bb28b6850745c9519e8e7462e05f85a50c93",
+      "export_sha": "cb53bb28b6850745c9519e8e7462e05f85a50c93",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/sidebar.tsx",
+      "source_sha": "f5f6c5aefc88ffa2e999e284b299472215c05161",
+      "export_sha": "f5f6c5aefc88ffa2e999e284b299472215c05161",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/skeleton.tsx",
+      "source_sha": "3ec6be770b846170b8e7f8916e5f165e2d1730df",
+      "export_sha": "3ec6be770b846170b8e7f8916e5f165e2d1730df",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/slider.tsx",
+      "source_sha": "46ebc4b4df1e9baf1f3997a4b6c08ef80c84a9c9",
+      "export_sha": "46ebc4b4df1e9baf1f3997a4b6c08ef80c84a9c9",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/sonner.tsx",
+      "source_sha": "9b20afe2e10fd9b94d1abc1ae732054b2fb9821c",
+      "export_sha": "9b20afe2e10fd9b94d1abc1ae732054b2fb9821c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/spinner.tsx",
+      "source_sha": "a70e713c5b4ecb2af186efe3fadea51805f26ba5",
+      "export_sha": "a70e713c5b4ecb2af186efe3fadea51805f26ba5",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/switch.tsx",
+      "source_sha": "8baa844fdb17d668b3ce07cfbd6a7ef52e2eb5eb",
+      "export_sha": "8baa844fdb17d668b3ce07cfbd6a7ef52e2eb5eb",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/table.tsx",
+      "source_sha": "7add5f1a22db954ac6cb3446f1bf8c8a9fc5c335",
+      "export_sha": "7add5f1a22db954ac6cb3446f1bf8c8a9fc5c335",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/tabs.tsx",
+      "source_sha": "b463afd170637df477e36184aa27d2ad1bd3c3e0",
+      "export_sha": "b463afd170637df477e36184aa27d2ad1bd3c3e0",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/textarea.tsx",
+      "source_sha": "e67d8fefe50c41dfa2deed9a5096d5be7691581a",
+      "export_sha": "e67d8fefe50c41dfa2deed9a5096d5be7691581a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/toggle-group.tsx",
+      "source_sha": "9894607b212ff7182bf2024f4262da03df0a8973",
+      "export_sha": "9894607b212ff7182bf2024f4262da03df0a8973",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/toggle.tsx",
+      "source_sha": "5250c98ff7f11f531af38c227230a76b7d25bf19",
+      "export_sha": "5250c98ff7f11f531af38c227230a76b7d25bf19",
+      "identical_to_sites": true
+    },
+    {
+      "path": "components/ui/tooltip.tsx",
+      "source_sha": "ec65c1e4255f050d9555c6cdade90a5f8a6c0c29",
+      "export_sha": "ec65c1e4255f050d9555c6cdade90a5f8a6c0c29",
+      "identical_to_sites": true
+    },
+    {
+      "path": "db/index.ts",
+      "source_sha": "19b379900d94124b674f07ffe2dbba8f70bd8d6d",
+      "export_sha": "19b379900d94124b674f07ffe2dbba8f70bd8d6d",
+      "identical_to_sites": true
+    },
+    {
+      "path": "db/schema.ts",
+      "source_sha": "c05324d069ec043b048a1c4362c3172d8cc82d5c",
+      "export_sha": "c05324d069ec043b048a1c4362c3172d8cc82d5c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "docs/LEGACY_ANNUAL_MODEL.md",
+      "source_sha": "53b0c783f8d61ac08b243d58e7f1d41337047a02",
+      "export_sha": "53b0c783f8d61ac08b243d58e7f1d41337047a02",
+      "identical_to_sites": true
+    },
+    {
+      "path": "docs/SYSTEM_MODEL.md",
+      "source_sha": "f7d947d50709fad17390db91a08cc0ba1d343fbb",
+      "export_sha": "f7d947d50709fad17390db91a08cc0ba1d343fbb",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle.config.ts",
+      "source_sha": "c2b2f34376984744343453838ce66658ad9d9b6a",
+      "export_sha": "c2b2f34376984744343453838ce66658ad9d9b6a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/0000_brave_thunderball.sql",
+      "source_sha": "ccfbfa8c15bfe05cd45c355f56824f8109f44f67",
+      "export_sha": "ccfbfa8c15bfe05cd45c355f56824f8109f44f67",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/0001_nappy_silverclaw.sql",
+      "source_sha": "18b0b6acb6148b793d72d5f583e918c3142b1d30",
+      "export_sha": "18b0b6acb6148b793d72d5f583e918c3142b1d30",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/0002_stormy_ikaris.sql",
+      "source_sha": "ab311f87a808cc02940f57e85391ebd3b58ad92f",
+      "export_sha": "ab311f87a808cc02940f57e85391ebd3b58ad92f",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/0003_fluffy_silver_centurion.sql",
+      "source_sha": "4f33a8d301cb55251c5e31a15fd87eec4870e7aa",
+      "export_sha": "4f33a8d301cb55251c5e31a15fd87eec4870e7aa",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/0004_slippery_jack_murdock.sql",
+      "source_sha": "d6a0705ec79bd103cb75971d47a49bec018befd2",
+      "export_sha": "d6a0705ec79bd103cb75971d47a49bec018befd2",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/0005_brown_spacker_dave.sql",
+      "source_sha": "ba1acc1f48000e50691102951f72150f11056638",
+      "export_sha": "ba1acc1f48000e50691102951f72150f11056638",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/0006_old_tigra.sql",
+      "source_sha": "31b0e4bab5c8d0411f4181d0202493e8c1a70c13",
+      "export_sha": "31b0e4bab5c8d0411f4181d0202493e8c1a70c13",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/0007_dummy_complete.sql",
+      "source_sha": "4a6ea5157dd776f1fa572ea266935172121249b3",
+      "export_sha": "4a6ea5157dd776f1fa572ea266935172121249b3",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/meta/0000_snapshot.json",
+      "source_sha": "595c113d3ceb1af0cb731ff53c84201c58b3cc48",
+      "export_sha": "595c113d3ceb1af0cb731ff53c84201c58b3cc48",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/meta/0001_snapshot.json",
+      "source_sha": "771b01648c0b3f66c35ffd050ccf6fe6b8688ee9",
+      "export_sha": "771b01648c0b3f66c35ffd050ccf6fe6b8688ee9",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/meta/0002_snapshot.json",
+      "source_sha": "fc13050a71711ca15100654286fbb749d6ed4b1e",
+      "export_sha": "fc13050a71711ca15100654286fbb749d6ed4b1e",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/meta/0003_snapshot.json",
+      "source_sha": "6be91c4b2af0a7a1c7b0fe99683a6d46e83b7d84",
+      "export_sha": "6be91c4b2af0a7a1c7b0fe99683a6d46e83b7d84",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/meta/0004_snapshot.json",
+      "source_sha": "bae6ba9ef8a4096193c032257ca21e6137d96215",
+      "export_sha": "bae6ba9ef8a4096193c032257ca21e6137d96215",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/meta/0005_snapshot.json",
+      "source_sha": "3085287cc1c931df87a877bdfe078cc19517d81c",
+      "export_sha": "3085287cc1c931df87a877bdfe078cc19517d81c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/meta/0006_snapshot.json",
+      "source_sha": "7a417aaab45d1e06abff629c8a8daae2826212e7",
+      "export_sha": "7a417aaab45d1e06abff629c8a8daae2826212e7",
+      "identical_to_sites": true
+    },
+    {
+      "path": "drizzle/meta/_journal.json",
+      "source_sha": "42ae9a0a84db1cf13ddad1f92c048141b7060fb4",
+      "export_sha": "42ae9a0a84db1cf13ddad1f92c048141b7060fb4",
+      "identical_to_sites": true
+    },
+    {
+      "path": "eslint.config.mjs",
+      "source_sha": "6600a56ae006c77b1143fcddc8e8ded4e724309b",
+      "export_sha": "6600a56ae006c77b1143fcddc8e8ded4e724309b",
+      "identical_to_sites": true
+    },
+    {
+      "path": "examples/d1/app/api/notes/route.ts",
+      "source_sha": "07f8318c3c290d68163e95aa3e170ad92a235f27",
+      "export_sha": "07f8318c3c290d68163e95aa3e170ad92a235f27",
+      "identical_to_sites": true
+    },
+    {
+      "path": "examples/d1/db/schema.ts",
+      "source_sha": "7bb0c157110799b9b53c767517e0d192b7201f2e",
+      "export_sha": "7bb0c157110799b9b53c767517e0d192b7201f2e",
+      "identical_to_sites": true
+    },
+    {
+      "path": "hooks/use-mobile.ts",
+      "source_sha": "2b0fe1dfef3b17850bbac040665f514a8ffd0f15",
+      "export_sha": "2b0fe1dfef3b17850bbac040665f514a8ffd0f15",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/accreditation.ts",
+      "source_sha": "8fb4e73df866d2f5b530ac399c10ed7ff691391e",
+      "export_sha": "8fb4e73df866d2f5b530ac399c10ed7ff691391e",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/connector-context.ts",
+      "source_sha": "6cdeac72bf2df63e0a73159af25e0b4564ed1d43",
+      "export_sha": "6cdeac72bf2df63e0a73159af25e0b4564ed1d43",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/connector-contract.mts",
+      "source_sha": "f146418508b4c272a4495ec5498b6f0554b1f966",
+      "export_sha": "f146418508b4c272a4495ec5498b6f0554b1f966",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/connector-errors.mts",
+      "source_sha": "c9d2fe845ec965062d3724fd28a0892b4fbf5a9b",
+      "export_sha": "c9d2fe845ec965062d3724fd28a0892b4fbf5a9b",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/connector-preview.d.ts",
+      "source_sha": "bb3f498b67e3dfd93601626aa2675af07dfe711c",
+      "export_sha": "bb3f498b67e3dfd93601626aa2675af07dfe711c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/connectors.ts",
+      "source_sha": "30b85c0dd699e7236ec1694e03466b03caa2a7dc",
+      "export_sha": "30b85c0dd699e7236ec1694e03466b03caa2a7dc",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/evidence-templates.ts",
+      "source_sha": "404dad97dcf8411b5bfde02d971e00395bfcef55",
+      "export_sha": "404dad97dcf8411b5bfde02d971e00395bfcef55",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/general-roles.ts",
+      "source_sha": "48fd2c27386b37222676357210e5ee1ba784ce6a",
+      "export_sha": "48fd2c27386b37222676357210e5ee1ba784ce6a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/indicator-requirements.ts",
+      "source_sha": "79f4c7ba1a4af4496631957449faf13d0f130f8c",
+      "export_sha": "79f4c7ba1a4af4496631957449faf13d0f130f8c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/instrument.ts",
+      "source_sha": "7018e3dcc11895e5dc144a44b2d4328bb1f2e46c",
+      "export_sha": "7018e3dcc11895e5dc144a44b2d4328bb1f2e46c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/sample-workspace.json",
+      "source_sha": "b4438c609e5610846115e4097d11f67b467a9be7",
+      "export_sha": "b4438c609e5610846115e4097d11f67b467a9be7",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/sample-workspace.ts",
+      "source_sha": "22de9c15bd48e5b2626d1f5c8d23ffa60302ad44",
+      "export_sha": "22de9c15bd48e5b2626d1f5c8d23ffa60302ad44",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/sample/contents.ts",
+      "source_sha": "553bdf83cca140bcf44418a3775af85905369d32",
+      "export_sha": "553bdf83cca140bcf44418a3775af85905369d32",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/sample/generate.ts",
+      "source_sha": "68367b6c21a18c86a4b45a03278943146c676330",
+      "export_sha": "68367b6c21a18c86a4b45a03278943146c676330",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/semester.ts",
+      "source_sha": "676efaf566ad32e4ea7df3d29e2bc0182668b71e",
+      "export_sha": "676efaf566ad32e4ea7df3d29e2bc0182668b71e",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/template-catalog.json",
+      "source_sha": "a954193557ec45bac1c80773e955f6c997e499a3",
+      "export_sha": "a954193557ec45bac1c80773e955f6c997e499a3",
+      "identical_to_sites": true
+    },
+    {
+      "path": "lib/utils.ts",
+      "source_sha": "b500fb167fdaa78785feb0ff03b51f8a182a44ae",
+      "export_sha": "b500fb167fdaa78785feb0ff03b51f8a182a44ae",
+      "identical_to_sites": true
+    },
+    {
+      "path": "next.config.ts",
+      "source_sha": "e9ffa3083ad279ecf95fd8eae59cb253e9a539c4",
+      "export_sha": "e9ffa3083ad279ecf95fd8eae59cb253e9a539c4",
+      "identical_to_sites": true
+    },
+    {
+      "path": "package-lock.json",
+      "source_sha": "0c8fdaec7500eb3dc16d88807e4269b0685d61e4",
+      "export_sha": "0c8fdaec7500eb3dc16d88807e4269b0685d61e4",
+      "identical_to_sites": true
+    },
+    {
+      "path": "package.json",
+      "source_sha": "170db67a0667359eae3ea4433a51b25760357b7c",
+      "export_sha": "8bf612170dbd48c34f872931600ff9ebd111bd62",
+      "identical_to_sites": false
+    },
+    {
+      "path": "postcss.config.mjs",
+      "source_sha": "61e36849cf7cfa9f1f71b4a3964a4953e3e243d3",
+      "export_sha": "61e36849cf7cfa9f1f71b4a3964a4953e3e243d3",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_AJAR.json",
+      "source_sha": "fd64e5579d09d7b9d6b7c07e6c1ebaf086c37f39",
+      "export_sha": "fd64e5579d09d7b9d6b7c07e6c1ebaf086c37f39",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_AKAD.json",
+      "source_sha": "4af75a3fd23dd07a93023c4a811e9a20156e7869",
+      "export_sha": "4af75a3fd23dd07a93023c4a811e9a20156e7869",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_AMI.json",
+      "source_sha": "7072f2d8ee434e3143ba5e5ccf852bf95c4517ba",
+      "export_sha": "7072f2d8ee434e3143ba5e5ccf852bf95c4517ba",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_DANA.json",
+      "source_sha": "2937e3cf1e9ef875166d45fece1fd476379fc3d2",
+      "export_sha": "2937e3cf1e9ef875166d45fece1fd476379fc3d2",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_FGD.json",
+      "source_sha": "66c8429b103101271ae1e628f3f4222b68d8c81c",
+      "export_sha": "66c8429b103101271ae1e628f3f4222b68d8c81c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_K3L.json",
+      "source_sha": "0374ac191defa9fd8121de1e067e148d2894956a",
+      "export_sha": "0374ac191defa9fd8121de1e067e148d2894956a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_KUR.json",
+      "source_sha": "5a600d0b510719ba45fc3baadb571853c817674e",
+      "export_sha": "5a600d0b510719ba45fc3baadb571853c817674e",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_LAB.json",
+      "source_sha": "3602e1ed7560e37748ad48d573e7f025b2a87e69",
+      "export_sha": "3602e1ed7560e37748ad48d573e7f025b2a87e69",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_MHS.json",
+      "source_sha": "f46753d535a87c683da8dc46b53d994662497603",
+      "export_sha": "f46753d535a87c683da8dc46b53d994662497603",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_MITRA.json",
+      "source_sha": "319cadd175b2b074f63ebd6bf90ed526d1f26551",
+      "export_sha": "319cadd175b2b074f63ebd6bf90ed526d1f26551",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_OBE.json",
+      "source_sha": "5739e2fb73b09a836205b0b04b0da085ccfbdeee",
+      "export_sha": "5739e2fb73b09a836205b0b04b0da085ccfbdeee",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_ORG.json",
+      "source_sha": "bcab6dc18fb2b2bc650558a11c5b3c66d71847ab",
+      "export_sha": "bcab6dc18fb2b2bc650558a11c5b3c66d71847ab",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_PENGGUNA.json",
+      "source_sha": "6aa75909b33bae377fbd82a87b8c7a65cab766f8",
+      "export_sha": "6aa75909b33bae377fbd82a87b8c7a65cab766f8",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_PKM.json",
+      "source_sha": "1c95eeb20c3a18814cafef452c9480d47c1341c5",
+      "export_sha": "1c95eeb20c3a18814cafef452c9480d47c1341c5",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_PUAS.json",
+      "source_sha": "dc7b9622fe837489133ea19f845e69acff32a46e",
+      "export_sha": "dc7b9622fe837489133ea19f845e69acff32a46e",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_RENJA.json",
+      "source_sha": "1d70831911a3e6cef1e61a79e02ecfde460d5a2b",
+      "export_sha": "1d70831911a3e6cef1e61a79e02ecfde460d5a2b",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_RISET.json",
+      "source_sha": "915868d694956b3e7abae41972b8a890a65966cc",
+      "export_sha": "915868d694956b3e7abae41972b8a890a65966cc",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_RPS.json",
+      "source_sha": "3cda1a9aa93e55e5ae54968beb936dbd0654cec1",
+      "export_sha": "3cda1a9aa93e55e5ae54968beb936dbd0654cec1",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_RTM.json",
+      "source_sha": "898cf3f5c1dd522fb3c91d2cc9aa902329c6993c",
+      "export_sha": "898cf3f5c1dd522fb3c91d2cc9aa902329c6993c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_SDM.json",
+      "source_sha": "7215231774688f8fa648bfc28bfb435e7dbbdf6c",
+      "export_sha": "7215231774688f8fa648bfc28bfb435e7dbbdf6c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_SOS.json",
+      "source_sha": "5baf699136bce0147ce0c4020d927e92c313c50f",
+      "export_sha": "5baf699136bce0147ce0c4020d927e92c313c50f",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_SPMI.json",
+      "source_sha": "3162ea9c788c5dab1f5745a10bf141d57df9adb3",
+      "export_sha": "3162ea9c788c5dab1f5745a10bf141d57df9adb3",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_SWOT.json",
+      "source_sha": "c21398bf380b193a33d902a23742e76806d346a1",
+      "export_sha": "c21398bf380b193a33d902a23742e76806d346a1",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_TRACER.json",
+      "source_sha": "ab745b620de7c97217275ad9a983efaa5568a8b5",
+      "export_sha": "ab745b620de7c97217275ad9a983efaa5568a8b5",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/KPN_VMTS.json",
+      "source_sha": "7b09a52228a2ee562855057c82cb47f308005fb0",
+      "export_sha": "7b09a52228a2ee562855057c82cb47f308005fb0",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_AJAR.json",
+      "source_sha": "1d05f56deaa2d455f8f08ca6aaa01b4c547f200d",
+      "export_sha": "1d05f56deaa2d455f8f08ca6aaa01b4c547f200d",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_AKAD.json",
+      "source_sha": "04c378b72f49a1948a70ab59f4b144e47af4a20d",
+      "export_sha": "04c378b72f49a1948a70ab59f4b144e47af4a20d",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_AMI.json",
+      "source_sha": "7ea17ac3f74eb8eaae9ad98269970c61d2fca250",
+      "export_sha": "7ea17ac3f74eb8eaae9ad98269970c61d2fca250",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_DANA.json",
+      "source_sha": "584fc63a9aad6cce77fb8c58957748c9320a4836",
+      "export_sha": "584fc63a9aad6cce77fb8c58957748c9320a4836",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_FGD.json",
+      "source_sha": "cae349fcfe469a74c662b424ba0d488bfdd2fe19",
+      "export_sha": "cae349fcfe469a74c662b424ba0d488bfdd2fe19",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_K3L.json",
+      "source_sha": "69b59688e53f6fb6ac50b5aed6c414574079ce9f",
+      "export_sha": "69b59688e53f6fb6ac50b5aed6c414574079ce9f",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_KUR.json",
+      "source_sha": "2a99402c7292a3eb7bec0bb65e28c306888bed44",
+      "export_sha": "2a99402c7292a3eb7bec0bb65e28c306888bed44",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_LAB.json",
+      "source_sha": "6f4ce1b1946656643d91d172e22daeca50c998ca",
+      "export_sha": "6f4ce1b1946656643d91d172e22daeca50c998ca",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_MHS.json",
+      "source_sha": "781fb15f00b71a439457176b64e34ee229f1816a",
+      "export_sha": "781fb15f00b71a439457176b64e34ee229f1816a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_MITRA.json",
+      "source_sha": "758d2b98828e1a438a34accf460bd179af85084c",
+      "export_sha": "758d2b98828e1a438a34accf460bd179af85084c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_OBE.json",
+      "source_sha": "244ca4055d1a4f9700dbfdae621ac24fd3f098c6",
+      "export_sha": "244ca4055d1a4f9700dbfdae621ac24fd3f098c6",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_ORG.json",
+      "source_sha": "ca36eb2e743106bccfa3950bac48f7fa2cfca39c",
+      "export_sha": "ca36eb2e743106bccfa3950bac48f7fa2cfca39c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_PENGGUNA.json",
+      "source_sha": "7e83091d6f6a0176815c31499e28cddd38f207f8",
+      "export_sha": "7e83091d6f6a0176815c31499e28cddd38f207f8",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_PKM.json",
+      "source_sha": "7ca4bf178de57c60ebc0e3bb91a6e03b4cb45c70",
+      "export_sha": "7ca4bf178de57c60ebc0e3bb91a6e03b4cb45c70",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_PUAS.json",
+      "source_sha": "a846e04b4d619bf6b3fde240fb5dc2c106213ddc",
+      "export_sha": "a846e04b4d619bf6b3fde240fb5dc2c106213ddc",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_RENJA.json",
+      "source_sha": "1bd26033ef88f3ae82bebad63c96cf0daae8b50a",
+      "export_sha": "1bd26033ef88f3ae82bebad63c96cf0daae8b50a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_RISET.json",
+      "source_sha": "cfcbebc25a33783dc689d4985e7406df680e5b57",
+      "export_sha": "cfcbebc25a33783dc689d4985e7406df680e5b57",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_RPS.json",
+      "source_sha": "48271afb229956b4c8d184f7b054902793cddde3",
+      "export_sha": "48271afb229956b4c8d184f7b054902793cddde3",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_RTM.json",
+      "source_sha": "a447715560a67ef5c7fbf70789c7b64b5bb2af37",
+      "export_sha": "a447715560a67ef5c7fbf70789c7b64b5bb2af37",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_SDM.json",
+      "source_sha": "1034c4af248d63066fc4f51efd3589ff072185e5",
+      "export_sha": "1034c4af248d63066fc4f51efd3589ff072185e5",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_SOS.json",
+      "source_sha": "a243942cadfbab623014c49929df845638b9ad20",
+      "export_sha": "a243942cadfbab623014c49929df845638b9ad20",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_SPMI.json",
+      "source_sha": "cb7541039c5eab98c9794a94587330172e9c26b8",
+      "export_sha": "cb7541039c5eab98c9794a94587330172e9c26b8",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_SWOT.json",
+      "source_sha": "8d6b4a1ad6ede5300b3a951492f2cce7d1a76115",
+      "export_sha": "8d6b4a1ad6ede5300b3a951492f2cce7d1a76115",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_TRACER.json",
+      "source_sha": "2884a1018fc54e53ceedc55277d93c4320d7329a",
+      "export_sha": "2884a1018fc54e53ceedc55277d93c4320d7329a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/dummy-sources/NAUTIKA_VMTS.json",
+      "source_sha": "21e4f9a309992b2c870c2f884c3a7df43c1a7196",
+      "export_sha": "21e4f9a309992b2c870c2f884c3a7df43c1a7196",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/favicon.svg",
+      "source_sha": "ca747cb66b233fedec5ff0c84f97bb4631c05dbf",
+      "export_sha": "ca747cb66b233fedec5ff0c84f97bb4631c05dbf",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/Katalog_Template.html",
+      "source_sha": "b61084e5f2834079b1f57e73e51d1d9c4a669152",
+      "export_sha": "b61084e5f2834079b1f57e73e51d1d9c4a669152",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/Matriks_Template_Indikator.csv",
+      "source_sha": "8d480bc3d9b345f1dd1bcc02f061387b75c2a997",
+      "export_sha": "8d480bc3d9b345f1dd1bcc02f061387b75c2a997",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/Paket_25_Template_Eviden_SIMPADU_v1_0_0.zip",
+      "source_sha": "a836e3948f241ccd9294d66e0f175a35fea3e239",
+      "export_sha": "a836e3948f241ccd9294d66e0f175a35fea3e239",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/Panduan_Alur_Semester.md",
+      "source_sha": "fa5843d23025caeaffb971f45e9d7b0dfdf7c0f9",
+      "export_sha": "fa5843d23025caeaffb971f45e9d7b0dfdf7c0f9",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/Petunjuk_Penggunaan.md",
+      "source_sha": "af8c7c372e2927dde4f6588ffcbbdae8ded02407",
+      "export_sha": "af8c7c372e2927dde4f6588ffcbbdae8ded02407",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_AJAR_v1_0_0.docx",
+      "source_sha": "663f1c78f0c02d1fca644aee5d6e34d04e2137ef",
+      "export_sha": "663f1c78f0c02d1fca644aee5d6e34d04e2137ef",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_AJAR_v1_0_0.html",
+      "source_sha": "da86bf91bdf9c5d47e70114760f0bb7743dc8036",
+      "export_sha": "da86bf91bdf9c5d47e70114760f0bb7743dc8036",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_AKAD_v1_0_0.docx",
+      "source_sha": "c7bdf1c8cb3748aa66c5c65e1cac840922cc1969",
+      "export_sha": "c7bdf1c8cb3748aa66c5c65e1cac840922cc1969",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_AKAD_v1_0_0.html",
+      "source_sha": "2f5475c1a52da56a38ea85ebdf7962c1f0eb8686",
+      "export_sha": "2f5475c1a52da56a38ea85ebdf7962c1f0eb8686",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_AMI_v1_0_0.docx",
+      "source_sha": "d460b29a29abb332fab1b6a4951762a90bcd3bfa",
+      "export_sha": "d460b29a29abb332fab1b6a4951762a90bcd3bfa",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_AMI_v1_0_0.html",
+      "source_sha": "0c2589206ddaef38b627ecd8bd8e06a66b2822d8",
+      "export_sha": "0c2589206ddaef38b627ecd8bd8e06a66b2822d8",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_DANA_v1_0_0.docx",
+      "source_sha": "ea4787e98ff1119678b97ebb79b7a4b90896ca51",
+      "export_sha": "ea4787e98ff1119678b97ebb79b7a4b90896ca51",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_DANA_v1_0_0.html",
+      "source_sha": "8bf05fe7821f362dbca8835beba2ea3dbb1976ba",
+      "export_sha": "8bf05fe7821f362dbca8835beba2ea3dbb1976ba",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_FGD_v1_0_0.docx",
+      "source_sha": "1c01b299977990684e8a92fe835d37dc5e253963",
+      "export_sha": "1c01b299977990684e8a92fe835d37dc5e253963",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_FGD_v1_0_0.html",
+      "source_sha": "4dd5ebbe913ff1b70dc80874e57d62f5cd7ef4e4",
+      "export_sha": "4dd5ebbe913ff1b70dc80874e57d62f5cd7ef4e4",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_K3L_v1_0_0.docx",
+      "source_sha": "818cc866af4d351f27c360fa4bec55d1ec3b6358",
+      "export_sha": "818cc866af4d351f27c360fa4bec55d1ec3b6358",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_K3L_v1_0_0.html",
+      "source_sha": "47576d7260c521933127dc6dcbaafb2e34abd4be",
+      "export_sha": "47576d7260c521933127dc6dcbaafb2e34abd4be",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_KUR_v1_0_0.docx",
+      "source_sha": "ab425881b39051c2bbeca1dbd80e29e7e401f8c2",
+      "export_sha": "ab425881b39051c2bbeca1dbd80e29e7e401f8c2",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_KUR_v1_0_0.html",
+      "source_sha": "f15e7a6d4e8427c451878be22003fe20cbc777a9",
+      "export_sha": "f15e7a6d4e8427c451878be22003fe20cbc777a9",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_LAB_v1_0_0.docx",
+      "source_sha": "0b63e10ee9dab391bd8a3e16e422f58040d4b0fb",
+      "export_sha": "0b63e10ee9dab391bd8a3e16e422f58040d4b0fb",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_LAB_v1_0_0.html",
+      "source_sha": "16e55f515f96f2288cb9a57b545de205884e8726",
+      "export_sha": "16e55f515f96f2288cb9a57b545de205884e8726",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_MHS_v1_0_0.docx",
+      "source_sha": "97b2b8806d5d22ce8fbe8b11029d4efda4ed02a0",
+      "export_sha": "97b2b8806d5d22ce8fbe8b11029d4efda4ed02a0",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_MHS_v1_0_0.html",
+      "source_sha": "d7f340dc16af5370ac25735d78f473f4dd94d806",
+      "export_sha": "d7f340dc16af5370ac25735d78f473f4dd94d806",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_MITRA_v1_0_0.docx",
+      "source_sha": "ec16989d1681d0ae38bdc0c55b1556881bb3ad8e",
+      "export_sha": "ec16989d1681d0ae38bdc0c55b1556881bb3ad8e",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_MITRA_v1_0_0.html",
+      "source_sha": "cd5fdbd49a58278136929b923e821aedab5ed6a8",
+      "export_sha": "cd5fdbd49a58278136929b923e821aedab5ed6a8",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_OBE_v1_0_0.docx",
+      "source_sha": "f982f5fb307fc6b7d9ca53607ed1abb4e9091e7d",
+      "export_sha": "f982f5fb307fc6b7d9ca53607ed1abb4e9091e7d",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_OBE_v1_0_0.html",
+      "source_sha": "f2941ddea5ad49c12bbb3f89081545be0d6a949f",
+      "export_sha": "f2941ddea5ad49c12bbb3f89081545be0d6a949f",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_ORG_v1_0_0.docx",
+      "source_sha": "43a011dee1d72a9a01e7f6692fd1e99ed72130d2",
+      "export_sha": "43a011dee1d72a9a01e7f6692fd1e99ed72130d2",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_ORG_v1_0_0.html",
+      "source_sha": "691b39e67e3c0cd5aabdacff6b05d869827b72a7",
+      "export_sha": "691b39e67e3c0cd5aabdacff6b05d869827b72a7",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_PENGGUNA_v1_0_0.docx",
+      "source_sha": "1cebea9303e40406c40a916087f9ee25546f51ca",
+      "export_sha": "1cebea9303e40406c40a916087f9ee25546f51ca",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_PENGGUNA_v1_0_0.html",
+      "source_sha": "e873e316d667c017a447a392908dc4e851365207",
+      "export_sha": "e873e316d667c017a447a392908dc4e851365207",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_PKM_v1_0_0.docx",
+      "source_sha": "88df23d17a98ebad8a3e293d3aad3ee83ba4dadd",
+      "export_sha": "88df23d17a98ebad8a3e293d3aad3ee83ba4dadd",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_PKM_v1_0_0.html",
+      "source_sha": "09ad516996c8dfcda8089258b889bbb6a8fb263c",
+      "export_sha": "09ad516996c8dfcda8089258b889bbb6a8fb263c",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_PUAS_v1_0_0.docx",
+      "source_sha": "74126ecdd29dc15dc9f10775161f7afe37ffee06",
+      "export_sha": "74126ecdd29dc15dc9f10775161f7afe37ffee06",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_PUAS_v1_0_0.html",
+      "source_sha": "001bf1d5d478792bbdb5f37b33e2eb34f6f270ed",
+      "export_sha": "001bf1d5d478792bbdb5f37b33e2eb34f6f270ed",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_RENJA_v1_0_0.docx",
+      "source_sha": "86eba7a9c859212a89445bf8d6e2e21afa1484c5",
+      "export_sha": "86eba7a9c859212a89445bf8d6e2e21afa1484c5",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_RENJA_v1_0_0.html",
+      "source_sha": "d0f3f203d1b94cf04b284c247a3b42d5d0bd8539",
+      "export_sha": "d0f3f203d1b94cf04b284c247a3b42d5d0bd8539",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_RISET_v1_0_0.docx",
+      "source_sha": "e69000a54cce98179590476c3be709cbb7fd1d04",
+      "export_sha": "e69000a54cce98179590476c3be709cbb7fd1d04",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_RISET_v1_0_0.html",
+      "source_sha": "e93dc9d4d68ab56a3d85314c51e05dd69734669f",
+      "export_sha": "e93dc9d4d68ab56a3d85314c51e05dd69734669f",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_RPS_v1_0_0.docx",
+      "source_sha": "dfec45a714411d67541c1896adcb8e6318be1d1f",
+      "export_sha": "dfec45a714411d67541c1896adcb8e6318be1d1f",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_RPS_v1_0_0.html",
+      "source_sha": "a43b3bf099336036c8c8884638515034e6bb9006",
+      "export_sha": "a43b3bf099336036c8c8884638515034e6bb9006",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_RTM_v1_0_0.docx",
+      "source_sha": "b59d8107693c13f03f62791970b1abd03ee12bb9",
+      "export_sha": "b59d8107693c13f03f62791970b1abd03ee12bb9",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_RTM_v1_0_0.html",
+      "source_sha": "1baa95efb4f364714b35aba226edea100171bc85",
+      "export_sha": "1baa95efb4f364714b35aba226edea100171bc85",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_SDM_v1_0_0.docx",
+      "source_sha": "2624c537c0bb2e37c6b96daa27f192b8b5587611",
+      "export_sha": "2624c537c0bb2e37c6b96daa27f192b8b5587611",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_SDM_v1_0_0.html",
+      "source_sha": "96d8db0853e8cd948f88bc91c931b69de5be2b64",
+      "export_sha": "96d8db0853e8cd948f88bc91c931b69de5be2b64",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_SOS_v1_0_0.docx",
+      "source_sha": "5726087f5fbdb178951a03cffdec8ae7788bf6d8",
+      "export_sha": "5726087f5fbdb178951a03cffdec8ae7788bf6d8",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_SOS_v1_0_0.html",
+      "source_sha": "ac5497660f9e7351316f6b6f11633ea1ed36ef55",
+      "export_sha": "ac5497660f9e7351316f6b6f11633ea1ed36ef55",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_SPMI_v1_0_0.docx",
+      "source_sha": "627ba45999befb8af4d64f0d8aadbbe0df8270a8",
+      "export_sha": "627ba45999befb8af4d64f0d8aadbbe0df8270a8",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_SPMI_v1_0_0.html",
+      "source_sha": "d80885b27ebe5cea1c8e0970c79009a6fef1ef0a",
+      "export_sha": "d80885b27ebe5cea1c8e0970c79009a6fef1ef0a",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_SWOT_v1_0_0.docx",
+      "source_sha": "7c1e025c32f89e0b8e2b29a6081347e958d3c582",
+      "export_sha": "7c1e025c32f89e0b8e2b29a6081347e958d3c582",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_SWOT_v1_0_0.html",
+      "source_sha": "53568c31f58d94c010467bc683a8cee2ddc9e171",
+      "export_sha": "53568c31f58d94c010467bc683a8cee2ddc9e171",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_TRACER_v1_0_0.docx",
+      "source_sha": "3b729c4a32d3ec3f43e6cd70aeacf03646f3b5f7",
+      "export_sha": "3b729c4a32d3ec3f43e6cd70aeacf03646f3b5f7",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_TRACER_v1_0_0.html",
+      "source_sha": "fd96542e495083cfc6a320151d77cdd89a32bb14",
+      "export_sha": "fd96542e495083cfc6a320151d77cdd89a32bb14",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_VMTS_v1_0_0.docx",
+      "source_sha": "c5010062bedc7eba14343fd0f1d7e6a3d17656e9",
+      "export_sha": "c5010062bedc7eba14343fd0f1d7e6a3d17656e9",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/TPL_VMTS_v1_0_0.html",
+      "source_sha": "74cfbb7922f67f750ef410b3c469800d94ddc356",
+      "export_sha": "74cfbb7922f67f750ef410b3c469800d94ddc356",
+      "identical_to_sites": true
+    },
+    {
+      "path": "public/templates/catalog.json",
+      "source_sha": "a954193557ec45bac1c80773e955f6c997e499a3",
+      "export_sha": "a954193557ec45bac1c80773e955f6c997e499a3",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/build-verified.sh",
+      "source_sha": "6c69cf3ad6855c25c312b67f02fd1afffb97b63d",
+      "export_sha": "6c69cf3ad6855c25c312b67f02fd1afffb97b63d",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/connector-preview/connector-preview-session.mjs",
+      "source_sha": "aa2d2d92f663e547e4af956e3f0475a6198b1bf2",
+      "export_sha": "aa2d2d92f663e547e4af956e3f0475a6198b1bf2",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/connector-preview/host-binding.mjs",
+      "source_sha": "88e6efb56e6ceb044dd3c9127d26960b5bb9c5e9",
+      "export_sha": "88e6efb56e6ceb044dd3c9127d26960b5bb9c5e9",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/connector-preview/protocol.mjs",
+      "source_sha": "6476ba302de4ee408ba549fc0d790861185dd919",
+      "export_sha": "6476ba302de4ee408ba549fc0d790861185dd919",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/connector-preview/worker.mjs",
+      "source_sha": "5ab638e8b4e34767e39a1d224cc9f3dd9c28c4c9",
+      "export_sha": "5ab638e8b4e34767e39a1d224cc9f3dd9c28c4c9",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/execution-profile.mjs",
+      "source_sha": "f27aec211320d9a5fd0dbbb07f5c508222b2b8d4",
+      "export_sha": "f27aec211320d9a5fd0dbbb07f5c508222b2b8d4",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/generate-dummy.mjs",
+      "source_sha": "742c8da054109d160a45bfe2da3f35d2151015a4",
+      "export_sha": "742c8da054109d160a45bfe2da3f35d2151015a4",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/install-ci.mjs",
+      "source_sha": "22bd7d555c8f2a996d5bfe5be0ba9a5a43a1bf7f",
+      "export_sha": "22bd7d555c8f2a996d5bfe5be0ba9a5a43a1bf7f",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/install-ci.sh",
+      "source_sha": "7b4a810e1663afb4572d167eb78e09b3db07be10",
+      "export_sha": "7b4a810e1663afb4572d167eb78e09b3db07be10",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/install-pnpm.sh",
+      "source_sha": "573ecdb89461a5922386ec9ccf5a83504fa9caae",
+      "export_sha": "573ecdb89461a5922386ec9ccf5a83504fa9caae",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/npm-install.mjs",
+      "source_sha": "64ade63f6092ed209b1a76718145d80de38b34f2",
+      "export_sha": "64ade63f6092ed209b1a76718145d80de38b34f2",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/pnpm-install.mjs",
+      "source_sha": "ae92c9fe150ee780e46f590947ceacd03b7226ad",
+      "export_sha": "ae92c9fe150ee780e46f590947ceacd03b7226ad",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/run-framework.mjs",
+      "source_sha": "166b0c2487819135ddfb30c9267e790ebb8c498f",
+      "export_sha": "166b0c2487819135ddfb30c9267e790ebb8c498f",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/sites-env.mjs",
+      "source_sha": "a90ace6dff612ac554fe710d8212d5222bcf9e9b",
+      "export_sha": "a90ace6dff612ac554fe710d8212d5222bcf9e9b",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/sites-env.sh",
+      "source_sha": "d656010b7e14323be160dd4ecbac6760d1789000",
+      "export_sha": "d656010b7e14323be160dd4ecbac6760d1789000",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/templates/build_templates.py",
+      "source_sha": "e33511f646d793196f825e3ce8c6d3f38c561fa2",
+      "export_sha": "e33511f646d793196f825e3ce8c6d3f38c561fa2",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/templates/content.py",
+      "source_sha": "5b80fbc6e68589a4eea0b04bb6e2b6cbd59f7050",
+      "export_sha": "5b80fbc6e68589a4eea0b04bb6e2b6cbd59f7050",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/tool-environment.mjs",
+      "source_sha": "66d5f0ebd083f922be28c983e0a6d5de06e60e46",
+      "export_sha": "66d5f0ebd083f922be28c983e0a6d5de06e60e46",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/vite/connector-preview-plugin.mjs",
+      "source_sha": "f29e9953bdac6f25be5f1b58e5a02ef0457bafbe",
+      "export_sha": "f29e9953bdac6f25be5f1b58e5a02ef0457bafbe",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/vite/sites-vite-plugin.LICENSE",
+      "source_sha": "4243cb4a9aaa50f954498e54c850773e9ba13eea",
+      "export_sha": "4243cb4a9aaa50f954498e54c850773e9ba13eea",
+      "identical_to_sites": true
+    },
+    {
+      "path": "scripts/vite/sites-vite-plugin.ts",
+      "source_sha": "2ece1b96530b40a7ea4981e6341b52771a07813e",
+      "export_sha": "2ece1b96530b40a7ea4981e6341b52771a07813e",
+      "identical_to_sites": true
+    },
+    {
+      "path": "tests/accreditation.mjs",
+      "source_sha": "73236962b842455399e99171a61474b1be2b8fbf",
+      "export_sha": "73236962b842455399e99171a61474b1be2b8fbf",
+      "identical_to_sites": true
+    },
+    {
+      "path": "tests/dummy.mjs",
+      "source_sha": "ac5d786d74dd013177541b7a095d9c98542d64f8",
+      "export_sha": "ac5d786d74dd013177541b7a095d9c98542d64f8",
+      "identical_to_sites": true
+    },
+    {
+      "path": "tests/semester.mjs",
+      "source_sha": "ab8f02a90b82e13eda600713573a773ba32e7d31",
+      "export_sha": "ab8f02a90b82e13eda600713573a773ba32e7d31",
+      "identical_to_sites": true
+    },
+    {
+      "path": "tests/workspace.mjs",
+      "source_sha": "f22b4b6f163970458a93c8a7b92166a33617379d",
+      "export_sha": "f22b4b6f163970458a93c8a7b92166a33617379d",
+      "identical_to_sites": true
+    },
+    {
+      "path": "tsconfig.json",
+      "source_sha": "b96b030395279e33ceb96d41da84e734b5a93078",
+      "export_sha": "b96b030395279e33ceb96d41da84e734b5a93078",
+      "identical_to_sites": true
+    },
+    {
+      "path": "vendor/shadcn-tailwind-4.13.0.LICENSE.md",
+      "source_sha": "fad4d887a681dd49233e5ed01ee2c7a1513089a0",
+      "export_sha": "fad4d887a681dd49233e5ed01ee2c7a1513089a0",
+      "identical_to_sites": true
+    },
+    {
+      "path": "vendor/shadcn-tailwind-4.13.0.css",
+      "source_sha": "7807c58eb94de8b764b9b6b7b5d8cde6d012b17f",
+      "export_sha": "7807c58eb94de8b764b9b6b7b5d8cde6d012b17f",
+      "identical_to_sites": true
+    },
+    {
+      "path": "vite.config.ts",
+      "source_sha": "c4b4b73f5d91840732a55c776eb601215e0b7b38",
+      "export_sha": "c4b4b73f5d91840732a55c776eb601215e0b7b38",
+      "identical_to_sites": true
+    },
+    {
+      "path": "worker/index.ts",
+      "source_sha": "f72ddaf88049e3359a20c50d2d692925895543e0",
+      "export_sha": "f72ddaf88049e3359a20c50d2d692925895543e0",
+      "identical_to_sites": true
+    }
+  ]
+}
