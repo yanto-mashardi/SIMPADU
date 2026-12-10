@@ -13,4 +13,5 @@ function save(actor,b){if(actor?.role!=='Super Admin'&&!(actor?.role==='Kajur'&&
 const keys=['intro','vision','mission','goals','strategy'];
 function vmts(id,mode){const r=read(id),row=mode==='demo'?db.prepare('SELECT content FROM demo_portal_vmts WHERE unit=?').get(id):null;const source=mode==='demo'?(row?JSON.parse(row.content):{}):r;return Object.fromEntries(keys.map(k=>[k,source[k]||'']));}
 function saveVMTS(actor,id,mode,b){if(actor?.role!=='Kajur'||actor.unit!==id)throw Error('VMTS hanya dapat diubah Kajur pada jurusan sendiri');read(id);const content=Object.fromEntries(keys.map(k=>[k,clean(b[k])]));if(mode==='demo'){db.prepare('INSERT INTO demo_portal_vmts VALUES(?,?) ON CONFLICT(unit) DO UPDATE SET content=excluded.content').run(id,JSON.stringify(content));}else if(mode==='actual'){const old=read(id);save(actor,{...old,...content,unit:id});}else throw Error('Mode tidak valid');return vmts(id,mode);}
-return {directory,read,save,resolveHost,setHost,vmts,saveVMTS};}
+function publicView(id,mode){const r=read(id);return mode==='demo'?{...r,...vmts(id,'demo'),documents:[],alumni:'',community:'',mode:'demo'}:{...r,mode:'actual'};}
+return {directory,read,save,resolveHost,setHost,vmts,saveVMTS,publicView};}
