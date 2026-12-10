@@ -1,0 +1,20 @@
+[Unit]
+Description=SIMPADU production
+After=network.target
+[Service]
+Type=simple
+User=simpadu
+Group=simpadu
+WorkingDirectory=/opt/simpadu
+EnvironmentFile=/etc/simpadu/production.env
+ExecStart=/usr/bin/node /opt/simpadu/server.mjs
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/simpadu
+[Install]
+WantedBy=multi-user.target

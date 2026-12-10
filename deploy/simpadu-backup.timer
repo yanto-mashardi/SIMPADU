@@ -1,0 +1,7 @@
+[Unit]
+Description=Daily SIMPADU backup
+[Timer]
+OnCalendar=daily
+Persistent=true
+[Install]
+WantedBy=timers.target
