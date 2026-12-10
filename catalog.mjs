@@ -5,7 +5,7 @@ const s=(key,label,options)=>field(key,label,'select',options);
 const t=(key,label)=>field(key,label,'textarea');
 const form=(id,title,role,reports,fields)=>({id,title,role,reports,fields});
 export const programs=['D3 Nautika','D3 KPN'];
-export const roles=['Admin','Kajur','Sekjur','Kaprodi','Kalab','Dosen'];
+export const roles=['Super Admin','Kajur','Sekjur','Kaprodi','Kalab','Dosen'];
 export const reports={L01:'Kinerja dan Penjaminan Mutu',L02:'Kerja Sama',L03:'Kemahasiswaan',L04:'Sumber Daya Manusia',L05:'Keuangan dan Sarana Prasarana',L06:'Pendidikan',L07:'Penelitian dan PkM',L08:'Tracer Study dan Kepuasan Pengguna'};
 export const forms=[
 form('mutu','Capaian indikator kinerja','Kajur',['L01'],[field('title','Nama indikator kinerja'),n('target','Target'),n('actual','Realisasi'),field('unit','Satuan'),t('note','Catatan capaian')]),
