@@ -34,7 +34,7 @@ else if(action==='editUnit'){if(!exists('SELECT 1 FROM units WHERE id=?',b.unit)
 else if(action==='deleteUnit'){if(!exists('SELECT 1 FROM units WHERE id=?',b.unit))throw Error('UPPS tidak ditemukan');if(exists('SELECT 1 FROM prodi WHERE unit=?',b.unit)||exists('SELECT 1 FROM staff WHERE unit=?',b.unit))throw Error('UPPS masih memiliki Prodi atau pelaksana. Hapus atau pindahkan terlebih dahulu.');db.prepare('DELETE FROM units WHERE id=?').run(b.unit);}
 else if(action==='editProgram'||action==='deleteProgram'){
  const old=scope(b.oldName);if(!old)throw Error('Prodi tidak ditemukan');
- const related=['records','rtl','duties','self_assessment','assessment_history','assessment_rtl','form_indicator_map','form_mapping_saved','assignment_reports','work_periods'].filter(t=>exists("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",t));
+ const related=['records','rtl','duties','self_assessment','assessment_history','assessment_rtl','form_indicator_map','form_mapping_saved','assignment_reports','work_periods','prodi_profiles','annual_work'].filter(t=>exists("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",t));
  if(action==='deleteProgram'){
  if(db.prepare('SELECT COUNT(*) AS n FROM prodi').get().n<=1)throw Error('Minimal satu Prodi harus tersedia');
  if(related.some(t=>exists('SELECT 1 FROM '+t+' WHERE program=?',old.name)))throw Error('Prodi memiliki data atau riwayat. Penghapusan diblokir untuk menjaga data.');
