@@ -1,0 +1,2 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
+test('notification banners removed and application dialog used',()=>{const html=readFileSync(new URL('../public/index.html',import.meta.url),'utf8'),js=readFileSync(new URL('../public/app.js',import.meta.url),'utf8');assert.doesNotMatch(html,/id="(?:banner|notice)"/);assert.doesNotMatch(js,/\$\('#(?:banner|notice)'\)/);assert.match(js,/const notify=m=>\{if\(m\)void appAlert\(m\)/);assert.match(js,/modal\.showModal\(\)/);});
