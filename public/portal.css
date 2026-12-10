@@ -25,3 +25,5 @@ dialog[open]{animation:portal-text-in .3s ease-out both}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.scroll-reveal{opacity:1;transform:none}}
 @media(max-width:700px){header{position:static}main>section{scroll-margin-top:20px}.hero{min-height:240px}}
+
+@media screen and (max-width:700px){header{padding:12px 14px;gap:10px}.identity{gap:9px;min-width:0}.identity img{width:40px;height:40px}.identity strong{font-size:16px;line-height:1.3}.identity small{font-size:9px}nav{width:100%;display:flex;gap:8px;flex-wrap:wrap;align-items:center}nav a{font-size:12px;flex:1;text-align:center;min-width:58px}nav button{font-size:13px;padding:8px 12px}main{padding:14px 12px 30px}.hero{padding:24px 18px;min-height:200px}.hero h1{font-size:clamp(26px,8vw,36px)}.hero p{font-size:14px}.vm{gap:10px;margin:14px 0}.vm article,main>section:not(.hero):not(.vm){padding:16px}.vm article h2,main>section h2{font-size:18px}.cards{grid-template-columns:minmax(0,1fr)}dialog{padding:18px;width:calc(100vw - 24px);max-height:88dvh}dialog input{font-size:16px}}
