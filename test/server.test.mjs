@@ -27,6 +27,8 @@ await post('/api/governance',{action:'assignForm',form:'programkerja',rows:[{cod
 await post('/api/year',{action:'advance'});
 const first=await post('/api/save',save);let v=await state();assert.equal(v.records.length,1);assert.equal(v.summary.reports.L01.count,1);const period=v.calendar.periods[0];
 assert.equal(v.records[0].period_id,period.id);
+for(const code of ['L01','L02','L03','L04','L05','L06','L07','L08']){const q=new URLSearchParams({...c,role:'Kaprodi',code});const rr=await fetch(url+'/api/report?'+q);assert.equal(rr.status,200);const report=await rr.json();assert.equal(report.code,code);const dr=await fetch(url+'/api/report/docx?'+q);assert.equal(dr.status,200);assert.match(dr.headers.get('content-type'),/wordprocessingml/);const bytes=Buffer.from(await dr.arrayBuffer());assert.equal(bytes.readUInt32LE(0),0x04034b50);assert.ok(bytes.includes(Buffer.from('BAB III. TINDAK LANJUT')));}
+
 await post('/api/calendar',{action:'closeUppsPeriod',group:v.calendar.groups[0].id});
 v=await state();assert.equal(v.calendar.periods[0].archived,true);assert.equal(v.records.length,0);
 await post('/api/save',save,400);
