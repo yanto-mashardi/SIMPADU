@@ -14,3 +14,5 @@
 .linked-program-row td{background:#e5f2ff!important;color:#183d62;border-top:1px solid #a9c9e8}.linked-program-row td:first-child{border-left:3px solid #3576b4}
 
 .year-workflow{margin-bottom:20px}.year-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}.year-step{padding:14px;border:1px solid #dce5e8;border-radius:8px;background:#f7f9fa}.year-step strong,.year-step small{display:block}.year-step.current{border-color:#126b68;background:#e4f2ef}.year-step.done{border-color:#9dbdb6}.year-workflow .toolbar{flex-wrap:wrap;align-items:center}@media(max-width:700px){.year-steps{grid-template-columns:1fr}}
+
+button:disabled{opacity:.45;cursor:not-allowed;pointer-events:none}
