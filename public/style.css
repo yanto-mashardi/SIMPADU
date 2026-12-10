@@ -34,3 +34,5 @@ dialog.app-message-dialog{width:min(440px,calc(100vw - 32px));max-width:440px;pa
 
 /* Monitoring keeps navigation and viewing available; server rejects impersonated writes. */
 .monitoring #content button:not([data-page]):not([data-print]):not([data-list]):not([data-open-report]):not([data-report]):not([data-evidence-detail]):not(#report-back):not(#report-docx):not(#led-word):not([data-unit-detail]){display:none}.monitoring #content input,.monitoring #content textarea,.monitoring #content select{pointer-events:none}.monitoring #heading:after{content:' · Monitoring (baca saja)';font-size:14px;color:#52636a}
+
+.vmts-panel{margin:16px 0 22px}.vmts-panel .reporthead h2{font-size:17px;margin:0}.vmts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 26px;margin-top:12px}.vmts-item h3{margin:0 0 6px;font-size:14px}.vmts-item p,.vmts-item li{white-space:pre-wrap;line-height:1.65;overflow-wrap:anywhere}.vmts-item ol{padding-left:20px;margin:0}.vmts-item p{margin:0}@media(max-width:700px){.vmts-grid{grid-template-columns:1fr}}
