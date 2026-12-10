@@ -10,3 +10,5 @@
 .linked-program{border-left:3px solid #126b68;background:#f4f8f8;margin-top:10px;padding:9px 12px;border-radius:4px}.linked-program small,.linked-program strong{display:block}.linked-program button{margin-top:7px;font-size:12px}
 
 .linked-program-row td{background:#f4f8f8}.linked-program-row td:first-child{padding-left:24px}.linked-program-row small{display:inline;color:#526b73}
+
+.linked-program-row td{background:#e5f2ff!important;color:#183d62;border-top:1px solid #a9c9e8}.linked-program-row td:first-child{border-left:3px solid #3576b4}
