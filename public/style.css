@@ -84,3 +84,6 @@ dialog .right{flex-wrap:wrap}.matrix-detail-scroll{max-height:50dvh}.load-row{gr
 @media screen and (max-width:360px){main{padding-inline:9px}.grid{grid-template-columns:minmax(0,1fr)}#context{gap:5px}.mobile-record-table td{grid-template-columns:minmax(74px,.75fr) minmax(0,1.25fr)}}
 
 .portal-brand-preview{display:block;max-width:100%;max-height:180px;object-fit:contain;margin:12px 0;border-radius:8px}.portal-brand-settings>.panel{margin:10px 0}
+
+/* Form actions stay visible during long data entry. */
+#dialog .entry-heading{position:sticky;top:0;background:white;z-index:3;padding:10px 0;margin-top:0;}#dialog .entry-actions{position:sticky;bottom:0;z-index:3;background:white;border-top:1px solid #dce5e8;padding:12px 0;display:flex;flex-wrap:wrap;gap:8px;}@media(max-width:600px){#dialog .entry-actions button{flex:1 1 42%;}}
