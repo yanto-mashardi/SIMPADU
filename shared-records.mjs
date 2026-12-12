@@ -11,3 +11,10 @@ export function recordReports(record,view,instrument){
 }
 export function assignedForm(tasks,form,instrument){return tasks.some(t=>t.form===form&&t.instrument===instrument);}
 export function recordMatches(record,form,code,instrument,view){return record.form===form&&recordCodes(record,view,instrument).includes(code);}
+
+ // Work-group progress counts unique form–indicator relations, never duplicate assignees.
+export function workGroupProgress(forms,view,instrument,records,tasks=view.duties||[]){
+ const active=forms.filter(f=>f.id!=='programkerja'&&(view.individualTemplate?!!f.family:!f.family));
+ const valid=new Set(active.map(f=>f.id)),relations=[...new Map(tasks.filter(t=>valid.has(t.form)).map(t=>[t.form+'|'+t.code,t])).values()];
+ return Array.from({length:8},(_,i)=>{const code='L0'+(i+1),fs=active.filter(f=>(view.primaryGroups?.[f.id]||f.primaryReport||f.reports?.[0])===code),ids=new Set(fs.map(f=>f.id)),assigned=relations.filter(t=>ids.has(t.form)),rs=records.filter(r=>ids.has(r.form)&&(!instrument||r.instrument===instrument)),matches=(r,t)=>r.form===t.form&&recordCodes(r,view,instrument).includes(t.code);return {code,forms:fs.length,assignedForms:new Set(assigned.map(t=>t.form)).size,assigned:assigned.length,filled:assigned.filter(t=>rs.some(r=>matches(r,t))).length,verified:assigned.filter(t=>rs.some(r=>r.status==='verified'&&matches(r,t))).length,records:rs.length};});
+}
