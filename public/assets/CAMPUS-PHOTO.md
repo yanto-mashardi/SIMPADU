@@ -1,0 +1,1 @@
+Place an authorized, real Politeknik Negeri Bengkalis campus photograph at campus-polbeng.jpg. No generated campus image is included. The portal uses a teal gradient fallback until the photograph is available. Source candidate: https://polbeng.ac.id/fasilitas/\n
