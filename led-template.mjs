@@ -6,7 +6,7 @@ export const ledSections=['Latar Belakang dan Kebijakan','Strategi, Pelaksanaan 
 export function prepareLED(reports){
  const by=new Map(reports.map(r=>[r.code,r]));
  return ledCriteria.map(([code,title,sources,forms])=>{
- const rows=sources.flatMap(s=>(by.get(s)?.evaluation||[]).filter(r=>!forms||forms.includes(r.form)));
+ const rows=sources.flatMap(s=>(by.get(s)?.evaluation||[]).filter(r=>!forms||forms.includes(r.form)||(forms.includes('riset')&&['F07.1','F07.3','F07.4'].includes(r.form))||(forms.includes('pkm')&&r.form==='F07.2')));
  return {code,title,sources,sections:code.startsWith('C.')?ledSections:[],records:[...new Map(rows.map(r=>[r.id,r])).values()],sourceNotes:sources.map(s=>({code:s,available:!!by.get(s)}))};
  });
 }

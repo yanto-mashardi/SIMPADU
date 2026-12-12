@@ -134,7 +134,7 @@ const template=templates[code];if(!template)throw Error('Laporan tidak dikenal')
 const years=[year-2,year-1,year],current=unique(series[year]||[]),verified=current.filter(r=>r.status==='verified');
 const evidence=current.filter(r=>r.evidence).map((r,i)=>({id:r.id,code:evidenceCode(code,r.id),title:r.values.title,period:year,periodId:r.period_id||'',indicator:r.indicator||'',version:r.version||0,form:r.form,owner:r.owner,url:r.evidence,status:r.status}));
 const evid=id=>evidence.find(e=>e.id===id)?.code||'Belum tersedia';
-const trends=metrics[code].map(([label,unit,form,key])=>({label,unit,values:years.map(y=>{const rows=unique(series[y]||[]).filter(r=>metricFamily(r.form)===form&&r.status==='verified');return key?sum(rows,key):rows.length||null;}),source:'Catatan terverifikasi '+(forms.find(f=>f.id===form)?.title||form)}));
+const trends=metrics[code].map(([label,unit,form,key])=>({label,unit,values:years.map(y=>{const rows=unique(series[y]||[]).filter(r=>metricFamily(r.form)===form&&r.status==='verified'&&(!key||r.values[key]!=null)&&(key!=='intake'||r.form!=='F03.2'));return key?sum(rows,key):rows.length||null;}),source:'Catatan terverifikasi '+(forms.find(f=>f.id===form)?.title||form)}));
 const narratives=trends.map(t=>{const [a,b,c]=t.values;if(c==null)return t.label+': belum terukur pada '+year+'.';if(b==null)return t.label+' tercatat '+nf(c)+' '+t.unit+' pada '+year+'; pembanding belum tersedia.';return t.label+' berubah dari '+nf(b)+' menjadi '+nf(c)+' '+t.unit+(b>0?' ('+nf((c-b)/b*100)+'%).':'. Persentase perubahan tidak dapat dihitung dari baseline nol.');});
 const evaluation=current.map(r=>evaluateRecord(r,notes,rtl,code));
 const review=summarizeEvaluation(evaluation,requirementStatus(code,current),evidence);

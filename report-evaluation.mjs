@@ -1,14 +1,15 @@
+import {metricFamily} from './catalog.mjs';
 import {createHash,randomUUID} from 'node:crypto';
 const num=v=>typeof v==='number'&&Number.isFinite(v);
 const text=v=>String(v??'').trim().slice(0,5000);
 const fmt=v=>num(v)?v.toLocaleString('id-ID',{maximumFractionDigits:2}):'belum terukur';
 export const evidenceCode=(code,id)=>code+'-E-'+createHash('sha256').update(String(id)).digest('hex').slice(0,16).toUpperCase();
 export function evaluateRecord(r,notes={},rtl=[],code='L01'){
- const v=r.values;let target=null,actual=null,unit=v.unit||'',direction='higher';
- if(r.form==='mutu'||r.form==='cpl'){target=v.target;actual=v.actual;if(r.form==='cpl')unit='%';}
- if(r.form==='dana'){target=v.budget;actual=v.actual;unit='Rp';direction='review';}
- if(r.form==='ajar'){target=v.planned;actual=v.actual;unit='pertemuan';}
- if(r.form==='lab'){target=v.quantity;actual=v.good;unit='unit';}
+ const v=r.values,form=metricFamily(r.form);let target=null,actual=null,unit=v.unit||'',direction='higher';
+ if(form==='mutu'||form==='cpl'){target=v.target;actual=v.actual;if(form==='cpl')unit='%';}
+ if(form==='dana'){target=v.budget;actual=v.actual;unit='Rp';direction='review';}
+ if(form==='ajar'){target=v.planned;actual=v.actual;unit='pertemuan';}
+ if(form==='lab'){target=v.quantity;actual=v.good;unit='unit';}
  const measured=num(target)&&num(actual),verified=r.status==='verified',gap=measured?actual-target:null,ratio=measured&&target>0?100*actual/target:null;
  const status=!verified?'Draf':!measured||direction==='review'?'Perlu penelaahan':gap>=0?'Tercapai':'Belum tercapai';
  const cause=notes.causes?.[r.id]||'',actions=rtl.filter(x=>x.record_id===r.id);
