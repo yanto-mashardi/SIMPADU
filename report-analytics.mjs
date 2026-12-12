@@ -1,3 +1,4 @@
+import {metricFamily} from './catalog.mjs';
 // R04: descriptive operational metrics. Not official accreditation scores.
 const numeric=v=>typeof v==='number'&&Number.isFinite(v)&&v>=0;
 const filled=v=>v!==null&&v!==undefined&&String(v).trim()!=='';
@@ -5,7 +6,7 @@ const normalize=v=>String(v??'').trim().toLowerCase();
 const format=v=>v==null?'Belum terukur':v.toLocaleString('id-ID',{maximumFractionDigits:2});
 const dedup=rs=>[...new Map(rs.map(r=>[r.id,r])).values()];
 const valid=rs=>dedup(rs).filter(r=>r.status==='verified');
-const rows=(rs,form)=>valid(rs).filter(r=>r.form===form);
+const rows=(rs,form)=>valid(rs).filter(r=>metricFamily(r.form)===form);
 function distinct(rs,key){const groups=new Map();for(const r of rs){const k=normalize(r.values[key]);if(k){if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r);}}return groups;}
 function calcRatio(rs,n,d){const complete=rs.filter(r=>numeric(r.values[n])&&numeric(r.values[d])&&r.values[d]>0);const numerator=complete.reduce((s,r)=>s+r.values[n],0),denominator=complete.reduce((s,r)=>s+r.values[d],0);return {value:denominator?100*numerator/denominator:null,numerator:denominator?numerator:null,denominator:denominator||null,used:complete.length,total:rs.length};}
 function groupCount(rs,key){const m=new Map();for(const r of rs){const label=String(r.values[key]??'').trim()||'Belum diklasifikasikan';m.set(label,(m.get(label)||0)+1);}return [...m].sort((a,b)=>a[0].localeCompare(b[0],'id'));}
