@@ -4,6 +4,8 @@ import {DatabaseSync} from 'node:sqlite';
 import {governance} from '../governance.mjs';
 import {allForms} from '../catalog.mjs';
 import {zip} from '../report-export.mjs';
+import {instrumentTemplate} from '../instrument-template.mjs';
+import {workbookReader,parseWorkbook} from '../xlsx-import.mjs';
 
 function workbook(count=56){
  const sheet=(rows)=>'<worksheet><sheetData>'+rows.map((r,i)=>'<row r="'+(i+1)+'">'+r.map((v,j)=>'<c r="'+String.fromCharCode(65+j)+(i+1)+'" t="inlineStr"><is><t>'+v+'</t></is></c>').join('')+'</row>').join('')+'</sheetData></worksheet>';
@@ -23,3 +25,5 @@ test('Excel preview, new instrument binding and reimport activate D3 mappings wi
  }finally{db.close();}
 });
 test('unrecognized or incomplete instruments do not activate D3 mappings',()=>{const db=new DatabaseSync(':memory:');try{const gov=governance(db,allForms,['D3']),c={role:'Super Admin',program:'D3',year:2026};const payload={lam:'LAM Teknik',name:'Diploma Tiga',version:'2025',source:'https://example.org',xlsx:workbook(55)};assert.equal(gov.write(c,{...payload,action:'previewNewExcel'}).defaultMapping.length,0);gov.write(c,{...payload,action:'createInstrumentExcel'});gov.write(c,{action:'bind',program:'D3',instrument:gov.list().instruments[0].id});assert.equal(gov.read(c).individualTemplate,false);}finally{db.close();}});
+
+test('downloaded workbook contains guide, headers and all D3 mappings',()=>{const r=workbookReader(instrumentTemplate(true).toString('base64'));assert.ok(r.sheet('Panduan').rows.length>34);assert.equal(r.sheet('Indikator').rows.length,56);assert.equal(new Set(r.sheet('Pemetaan').rows.map(x=>x.kode_indikator)).size,56);assert.equal(r.sheet('Komponen').headers.length,10);assert.equal(workbookReader(instrumentTemplate(false).toString('base64')).sheet('Pemetaan').rows.length,0);});
